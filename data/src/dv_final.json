@@ -1,0 +1,3096 @@
+[
+ {
+  "t": "Midterm Review",
+  "T": "Perception",
+  "s": "Midterm-style review (from the graded midterm)",
+  "q": "A gray square looks lighter on a dark background than the same gray square on a light background. What is this called?",
+  "a": "Simultaneous contrast",
+  "w": [
+   "Pre-attentive popout",
+   "The Weber–Fechner effect",
+   "Figure/ground reversal"
+  ],
+  "e": "Simultaneous contrast: the look of a color or brightness changes with the colors around it."
+ },
+ {
+  "t": "Midterm Review",
+  "T": "Perception",
+  "s": "Midterm-style review (from the graded midterm)",
+  "q": "On a choropleth, two counties have the exact same gray value, but one sits next to dark counties and one next to light ones. What could a reader wrongly conclude?",
+  "a": "That the two counties have different values",
+  "w": [
+   "That the map uses a diverging colormap",
+   "That the counties are in the same group",
+   "That the legend is missing a category"
+  ],
+  "e": "Equal-valued cells can look darker or lighter depending on their neighbors, suggesting a false data difference."
+ },
+ {
+  "t": "Midterm Review",
+  "T": "Gestalt",
+  "s": "Midterm-style review (from the graded midterm)",
+  "q": "Two circles and two squares are laid out in a 2×2 grid with nothing else. You see the circles as one group. Which Gestalt principle?",
+  "a": "Similarity",
+  "w": [
+   "Connection",
+   "Enclosure",
+   "Proximity"
+  ],
+  "e": "Same shape = perceived as related. (Midterm Q2, first picture.)"
+ },
+ {
+  "t": "Midterm Review",
+  "T": "Gestalt",
+  "s": "Midterm-style review (from the graded midterm)",
+  "q": "Same 2×2 grid, but now each circle is joined by a line to the square next to it. Order the principles at work by strength.",
+  "a": "Connection > Similarity",
+  "w": [
+   "Similarity > Connection",
+   "Enclosure > Connection",
+   "Connection only"
+  ],
+  "e": "The line (connection) overrides the shared shape (similarity), but similarity is still there. (Midterm Q2, second picture.)"
+ },
+ {
+  "t": "Midterm Review",
+  "T": "Gestalt",
+  "s": "Midterm-style review (from the graded midterm)",
+  "q": "Same picture again, plus a box drawn around a square and the circle it's NOT connected to. Order by strength.",
+  "a": "Enclosure > Connection > Similarity",
+  "w": [
+   "Connection > Enclosure > Similarity",
+   "Similarity > Enclosure > Connection",
+   "Enclosure > Similarity > Connection"
+  ],
+  "e": "Enclosure is the strongest grouping cue, then connection, then similarity. (Midterm Q2, third picture.)"
+ },
+ {
+  "t": "Midterm Review",
+  "T": "Accessibility",
+  "s": "Midterm-style review (from the graded midterm)",
+  "q": "How might low vision hurt someone's experience of a visualization?",
+  "a": "Small, thin or low-contrast details become hard to read",
+  "w": [
+   "Red and green categories start to look the same",
+   "Animations and transitions can cause motion sickness",
+   "They can't use a mouse to hover over tooltips"
+  ],
+  "e": "Low vision = trouble with small, thin or low-contrast elements. (Red/green confusion is colorblindness.)"
+ },
+ {
+  "t": "Midterm Review",
+  "T": "Accessibility",
+  "s": "Midterm-style review (from the graded midterm)",
+  "q": "Which is the best mitigation for low-vision users?",
+  "a": "High contrast, large fonts, and allowing zoom",
+  "w": [
+   "Use a rainbow colormap for every chart",
+   "Remove all text labels to reduce clutter",
+   "Use pastel colors on a white background"
+  ],
+  "e": "Make things big and high-contrast; scalable vector graphics and zooming help too."
+ },
+ {
+  "t": "Midterm Review",
+  "T": "Accessibility",
+  "s": "Midterm-style review (from the graded midterm)",
+  "q": "Which is the best mitigation for colorblind users?",
+  "a": "Colorblind-safe palettes plus labels or shapes",
+  "w": [
+   "Pure red for bad values and pure green for good",
+   "Raise the saturation of every color in the chart",
+   "Swap position encodings for color hue instead"
+  ],
+  "e": "Use palettes like ColorBrewer's colorblind-safe sets, add patterns/labels/shapes, and test in grayscale."
+ },
+ {
+  "t": "Midterm Review",
+  "T": "Color spaces",
+  "s": "Midterm-style review (from the graded midterm)",
+  "q": "Match: which color space best fits the way computers display color?",
+  "a": "RGB",
+  "w": [
+   "CMYK",
+   "CIE LAB",
+   "HSV"
+  ],
+  "e": "RGB is additive light, like a screen. (Midterm Q4.)"
+ },
+ {
+  "t": "Midterm Review",
+  "T": "Color spaces",
+  "s": "Midterm-style review (from the graded midterm)",
+  "q": "Match: which color space is the most intuitive for humans?",
+  "a": "HSV / HSB",
+  "w": [
+   "RGB",
+   "CMYK",
+   "CIE LAB"
+  ],
+  "e": "Hue, saturation, value map to how people think about picking a color. (Midterm Q4 — this was one you missed.)"
+ },
+ {
+  "t": "Midterm Review",
+  "T": "Color spaces",
+  "s": "Midterm-style review (from the graded midterm)",
+  "q": "Match: which color space is perceptually linear?",
+  "a": "CIE LAB",
+  "w": [
+   "HSV / HSB",
+   "RGB",
+   "CMYK"
+  ],
+  "e": "In LAB, equal distances ≈ equal perceived differences. (Midterm Q4 — this was one you missed.)"
+ },
+ {
+  "t": "Midterm Review",
+  "T": "Color spaces",
+  "s": "Midterm-style review (from the graded midterm)",
+  "q": "Match: which color space best fits the way printers use color?",
+  "a": "CMYK",
+  "w": [
+   "RGB",
+   "HSV / HSB",
+   "CIE LAB"
+  ],
+  "e": "Printers mix inks subtractively: cyan, magenta, yellow, plus black."
+ },
+ {
+  "t": "Midterm Review",
+  "T": "Data types",
+  "s": "Midterm-style review (from the graded midterm)",
+  "q": "An 'Order ID' column (3, 6, 32, 35, …). What attribute type?",
+  "a": "Categorical",
+  "w": [
+   "Quantitative",
+   "Ordinal",
+   "Diverging"
+  ],
+  "e": "IDs are labels. Arithmetic on them (average Order ID) means nothing. (Midterm Q8.)"
+ },
+ {
+  "t": "Midterm Review",
+  "T": "Data types",
+  "s": "Midterm-style review (from the graded midterm)",
+  "q": "An 'Order Date' column (10/14/06, 2/21/08, …). What attribute type, per the midterm key?",
+  "a": "Quantitative",
+  "w": [
+   "Categorical",
+   "Ordinal",
+   "Nominal"
+  ],
+  "e": "Dates have meaningful differences (days between them), so they're quantitative. Ordinal was accepted only with justification. (Midterm Q8 — you said categorical.)"
+ },
+ {
+  "t": "Midterm Review",
+  "T": "Data types",
+  "s": "Midterm-style review (from the graded midterm)",
+  "q": "An 'Order Priority' column: 1-Urgent, 2-High, 3-Medium, 5-Low, 4-Not Specified. What type?",
+  "a": "Ordinal",
+  "w": [
+   "Quantitative",
+   "Categorical with no order",
+   "Cyclic"
+  ],
+  "e": "There's a clear order, but the numbers aren't real magnitudes."
+ },
+ {
+  "t": "Midterm Review",
+  "T": "Data types",
+  "s": "Midterm-style review (from the graded midterm)",
+  "q": "A 'Product Container' column: Wrap Bag, Small Pack, Small Box, Medium Box, Large Box, Jumbo Box. What type, per the key?",
+  "a": "Ordinal",
+  "w": [
+   "Quantitative",
+   "Diverging",
+   "Temporal"
+  ],
+  "e": "The sizes have a natural order. Categorical was accepted only with a strong reason it's not ordered."
+ },
+ {
+  "t": "Midterm Review",
+  "T": "Data types",
+  "s": "Midterm-style review (from the graded midterm)",
+  "q": "A 'Ship Date' column. What type, per the midterm key?",
+  "a": "Quantitative",
+  "w": [
+   "Categorical",
+   "Nominal",
+   "Ordinal only"
+  ],
+  "e": "Same as Order Date: you can subtract dates. (Midterm Q8 — you said categorical.)"
+ },
+ {
+  "t": "Midterm Review",
+  "T": "Encodings",
+  "s": "Midterm-style review (from the graded midterm)",
+  "q": "Bar chart 1 has bars on a shared baseline; bar chart 2 has bars floating at different heights. Which encodes value with aligned position AND length?",
+  "a": "Chart 1, the shared baseline",
+  "w": [
+   "Chart 2, the floating bars",
+   "Both equally",
+   "Neither; both use area only"
+  ],
+  "e": "Chart 1: horizontal position + labels → category; length, aligned vertical position and area → value. Chart 2 loses aligned position."
+ },
+ {
+  "t": "Midterm Review",
+  "T": "Encodings",
+  "s": "Midterm-style review (from the graded midterm)",
+  "q": "Why is the bar chart with a common baseline more effective?",
+  "a": "Aligned position is the most accurate channel",
+  "w": [
+   "It uses more colors than the floating version",
+   "Floating bars can't show categories at all",
+   "Length is an identity channel, not magnitude"
+  ],
+  "e": "A common baseline lets you compare tops directly."
+ },
+ {
+  "t": "Midterm Review",
+  "T": "Encodings",
+  "s": "Midterm-style review (from the graded midterm)",
+  "q": "Map 1 uses circles sized by value on each city; map 2 colors each state by luminance. Which channel does map 1 add that map 2 lacks?",
+  "a": "Circle area",
+  "w": [
+   "Geographic position",
+   "Fill luminance",
+   "State shape"
+  ],
+  "e": "Map 1: geographic position, circle area, fill luminance. Map 2: geographic position, state shape, fill luminance. (Midterm Q10.)"
+ },
+ {
+  "t": "Midterm Review",
+  "T": "Encodings",
+  "s": "Midterm-style review (from the graded midterm)",
+  "q": "Between the circle map and the luminance choropleth, which is more effective for comparing magnitudes, and why?",
+  "a": "Circles: area ranks above luminance",
+  "w": [
+   "Choropleth: luminance ranks above area",
+   "Choropleth: shape is the best channel",
+   "They are equally effective"
+  ],
+  "e": "Area is higher in the effectiveness ranking than color luminance/saturation."
+ },
+ {
+  "t": "Midterm Review",
+  "T": "Colormaps",
+  "s": "Midterm-style review (from the graded midterm)",
+  "q": "A colormap of 12 colors in light/dark pairs (light blue, dark blue, light green, dark green, …). Categorical or ordered? Univariate or bivariate?",
+  "a": "Categorical, univariate",
+  "w": [
+   "Categorical, bivariate",
+   "Ordered, univariate",
+   "Ordered, bivariate"
+  ],
+  "e": "It's one categorical variable (like ColorBrewer 'Paired'). Bivariate means two data variables. (Midterm Q11 — you marked it B.)"
+ },
+ {
+  "t": "Midterm Review",
+  "T": "Colormaps",
+  "s": "Midterm-style review (from the graded midterm)",
+  "q": "Yellow → light blue → dark blue in steps. Which description fits?",
+  "a": "Ordered, sequential, segmented, univariate",
+  "w": [
+   "Ordered, diverging, continuous, univariate",
+   "Categorical, N/A, N/A, univariate",
+   "Ordered, sequential, continuous, bivariate"
+  ],
+  "e": "One hue path from light to dark with distinct steps."
+ },
+ {
+  "t": "Midterm Review",
+  "T": "Colormaps",
+  "s": "Midterm-style review (from the graded midterm)",
+  "q": "Red → orange → yellow → light blue → dark blue in steps. Which description fits?",
+  "a": "Ordered, diverging, segmented, univariate",
+  "w": [
+   "Ordered, sequential, segmented, bivariate",
+   "Categorical, diverging, continuous, univariate",
+   "Ordered, diverging, continuous, bivariate"
+  ],
+  "e": "Two hues meeting at a light middle = diverging. Steps = segmented. (Midterm Q11 — you marked it bivariate.)"
+ },
+ {
+  "t": "Midterm Review",
+  "T": "Colormaps",
+  "s": "Midterm-style review (from the graded midterm)",
+  "q": "Red smoothly fading to white then blue (no steps). Which description fits?",
+  "a": "Ordered, diverging, continuous, univariate",
+  "w": [
+   "Ordered, diverging, segmented, univariate",
+   "Ordered, sequential, continuous, bivariate",
+   "Categorical, N/A, continuous, univariate"
+  ],
+  "e": "Smooth gradient = continuous. Still only one data variable = univariate."
+ },
+ {
+  "t": "Midterm Review",
+  "T": "Colormaps",
+  "s": "Midterm-style review (from the graded midterm)",
+  "q": "A 2×3 grid of colors: greens to blues across, light to dark down. Univariate or bivariate?",
+  "a": "Bivariate",
+  "w": [
+   "Univariate",
+   "Neither; it's categorical",
+   "Diverging"
+  ],
+  "e": "Two variables mapped at once, one per direction (C horizontally, O vertically in the key)."
+ },
+ {
+  "t": "Midterm Review",
+  "T": "Colormaps",
+  "s": "Midterm-style review (from the graded midterm)",
+  "q": "What does 'univariate vs bivariate' mean for a colormap?",
+  "a": "How many data variables the colors encode",
+  "w": [
+   "How many different hues the colormap uses",
+   "Whether it has a neutral color at its midpoint",
+   "Whether its steps are smooth or segmented"
+  ],
+  "e": "Hue count doesn't matter: a 12-hue categorical map is still univariate."
+ },
+ {
+  "t": "Midterm Review",
+  "T": "Marks & channels",
+  "s": "Midterm-style review (from the graded midterm)",
+  "q": "A plain bar chart of 3 blue bars. Marks and channels, per the midterm key?",
+  "a": "2D marks; length",
+  "w": [
+   "0D marks; position",
+   "1D marks; color",
+   "2D marks; color and size"
+  ],
+  "e": "The midterm key counted bars as 2D (area) marks with the length channel."
+ },
+ {
+  "t": "Midterm Review",
+  "T": "Marks & channels",
+  "s": "Midterm-style review (from the graded midterm)",
+  "q": "A scatterplot with 3 same-size, same-color dots. Marks and channels?",
+  "a": "0D points; position",
+  "w": [
+   "1D lines; length",
+   "2D areas; size",
+   "0D points; size and color"
+  ],
+  "e": "Only position varies."
+ },
+ {
+  "t": "Midterm Review",
+  "T": "Marks & channels",
+  "s": "Midterm-style review (from the graded midterm)",
+  "q": "A scatterplot with dots in two colors (orange, blue), same size. Marks and channels?",
+  "a": "0D points; position, color",
+  "w": [
+   "0D points; position only",
+   "2D areas; color, size",
+   "1D lines; position, color"
+  ],
+  "e": "Color hue is added as a channel."
+ },
+ {
+  "t": "Midterm Review",
+  "T": "Marks & channels",
+  "s": "Midterm-style review (from the graded midterm)",
+  "q": "A scatterplot where dots differ in color AND size. Marks and channels?",
+  "a": "0D points; position, color, size",
+  "w": [
+   "2D areas; position, color, size",
+   "0D points; position and size only",
+   "2D areas; color and size only"
+  ],
+  "e": "Points are still 0D marks even when their size varies — size is a channel, not a new mark type. (Midterm Q12 — you said 2D.)"
+ },
+ {
+  "t": "Midterm Review",
+  "T": "Marks & channels",
+  "s": "Midterm-style review (from the graded midterm)",
+  "q": "'20 Years of Internet Giants' ranks the top 20 sites for 1998, 2003, 2008, 2013, 2018 in columns, with lines linking the same company. Which attributes are shown?",
+  "a": "Company name, rank, and year",
+  "w": [
+   "Revenue, users, and year",
+   "Rank and color only",
+   "Company size and stock price"
+  ],
+  "e": "Year → horizontal position, rank → vertical position, company → label/logo. (Midterm Q13 — you missed this part.)"
+ },
+ {
+  "t": "Midterm Review",
+  "T": "Marks & channels",
+  "s": "Midterm-style review (from the graded midterm)",
+  "q": "In the 'Internet Giants' chart, which marks are used?",
+  "a": "Rectangles, lines, text, points",
+  "w": [
+   "Lines and points, nothing else",
+   "Text labels and nothing else",
+   "Areas, volumes, arcs and wedges"
+  ],
+  "e": "Rectangles (company boxes), lines (links over time), text (names), points."
+ },
+ {
+  "t": "D3 & Vega-Lite",
+  "T": "Selections",
+  "s": "D3 / Vega-Lite basics (homework & midterm)",
+  "q": "What does d3.select(\"#chart\") select?",
+  "a": "The first element with id \"chart\"",
+  "w": [
+   "All elements with id \"chart\"",
+   "All elements with class \"chart\"",
+   "The first element of type <chart>"
+  ],
+  "e": "select = first match only; # = id. (Midterm Q5a — you missed this.)"
+ },
+ {
+  "t": "D3 & Vega-Lite",
+  "T": "Selections",
+  "s": "D3 / Vega-Lite basics (homework & midterm)",
+  "q": "What does d3.selectAll(\".bar\") select?",
+  "a": "All elements with class \"bar\"",
+  "w": [
+   "The first element with class \"bar\"",
+   "All <bar> elements",
+   "All elements with id \"bar\""
+  ],
+  "e": "selectAll = every match; . = class."
+ },
+ {
+  "t": "D3 & Vega-Lite",
+  "T": "Selections",
+  "s": "D3 / Vega-Lite basics (homework & midterm)",
+  "q": "What does d3.select(\"svg\") select?",
+  "a": "The first <svg> element",
+  "w": [
+   "All <svg> elements",
+   "An element with class \"svg\"",
+   "A new <svg> element it creates"
+  ],
+  "e": "A bare word is an element type (tag). select doesn't create anything — append does."
+ },
+ {
+  "t": "D3 & Vega-Lite",
+  "T": "Selections",
+  "s": "D3 / Vega-Lite basics (homework & midterm)",
+  "q": "What does d3.selectAll(\"circle\") select?",
+  "a": "All <circle> elements",
+  "w": [
+   "The first <circle> element",
+   "All elements with class \"circle\"",
+   "All data bound to circles"
+  ],
+  "e": "It selects DOM elements (not data)."
+ },
+ {
+  "t": "D3 & Vega-Lite",
+  "T": "Selections",
+  "s": "D3 / Vega-Lite basics (homework & midterm)",
+  "q": "What does d3.select(\".axis\") select?",
+  "a": "The first element with class \"axis\"",
+  "w": [
+   "All elements with class \"axis\"",
+   "The first <axis> element",
+   "An element with id \"axis\""
+  ],
+  "e": "select + class → only the first match. (Midterm Q5e — you missed this.)"
+ },
+ {
+  "t": "D3 & Vega-Lite",
+  "T": "Selections",
+  "s": "D3 / Vega-Lite basics (homework & midterm)",
+  "q": "What does d3.selectAll(\"#plot\") select?",
+  "a": "All elements with id \"plot\"",
+  "w": [
+   "Only the first <plot> element",
+   "All elements with class \"plot\"",
+   "All data inside the plot"
+  ],
+  "e": "selectAll returns every match. (Ids should be unique, but selectAll would still return all of them.)"
+ },
+ {
+  "t": "D3 & Vega-Lite",
+  "T": "Selections",
+  "s": "D3 / Vega-Lite basics (homework & midterm)",
+  "q": "What's the difference between .append(\"rect\") and .select(\"rect\")?",
+  "a": "append creates an element; select finds one",
+  "w": [
+   "They do exactly the same thing in D3",
+   "select creates an element; append finds one",
+   "append removes the element that select found"
+  ],
+  "e": "append adds a child to each selected element."
+ },
+ {
+  "t": "D3 & Vega-Lite",
+  "T": "Data join",
+  "s": "D3 / Vega-Lite basics (homework & midterm)",
+  "q": "There are 3 <rect>s on the page. You call rects.data([4,5,6,7,8]) (no key). How many are update, enter, exit?",
+  "a": "3 update, 2 enter, 0 exit",
+  "w": [
+   "5 enter, 0 update, 0 exit",
+   "3 enter, 2 update, 0 exit",
+   "2 update, 3 enter, 0 exit"
+  ],
+  "e": "Index join: the first 3 data items match the 3 existing rects (update); the 2 extra data items have no rect (enter). (Midterm Q6a — you marked all 5 enter.)"
+ },
+ {
+  "t": "D3 & Vega-Lite",
+  "T": "Data join",
+  "s": "D3 / Vega-Lite basics (homework & midterm)",
+  "q": "There are 5 <rect>s. You call rects.data([3,4,5]). Update / enter / exit?",
+  "a": "3 update, 0 enter, 2 exit",
+  "w": [
+   "1 enter, 2 update, 3 exit",
+   "3 update, 2 enter, 0 exit",
+   "5 update, 0 enter, 0 exit"
+  ],
+  "e": "3 data items match the first 3 rects; the 2 leftover rects have no data → exit."
+ },
+ {
+  "t": "D3 & Vega-Lite",
+  "T": "Data join",
+  "s": "D3 / Vega-Lite basics (homework & midterm)",
+  "q": "There are 4 <rect>s. You call rects.data([5,6,7,8]). Update / enter / exit?",
+  "a": "4 update, 0 enter, 0 exit",
+  "w": [
+   "1 update, 3 enter, 0 exit",
+   "0 update, 4 enter, 4 exit",
+   "4 enter, 0 update, 0 exit"
+  ],
+  "e": "Same count, no key function → every rect is updated with new data. (Midterm Q6c — you marked 3 enter.)"
+ },
+ {
+  "t": "D3 & Vega-Lite",
+  "T": "Data join",
+  "s": "D3 / Vega-Lite basics (homework & midterm)",
+  "q": "There are 2 <rect>s. You call rects.data([6,7,8,9]). Update / enter / exit?",
+  "a": "2 update, 2 enter, 0 exit",
+  "w": [
+   "1 exit, 3 update, 1 enter",
+   "4 enter, 0 update, 2 exit",
+   "2 update, 0 enter, 2 exit"
+  ],
+  "e": "min(2,4)=2 update; 4−2=2 enter."
+ },
+ {
+  "t": "D3 & Vega-Lite",
+  "T": "Data join",
+  "s": "D3 / Vega-Lite basics (homework & midterm)",
+  "q": "General rule for an index (no key) join with n existing elements and m data items:",
+  "a": "update = min(n,m); enter = m−n; exit = n−m",
+  "w": [
+   "update = 0; enter = m; exit = n always",
+   "update = n; enter = m; exit = 0 always",
+   "update = m; enter = n−m; exit = 0 always"
+  ],
+  "e": "Matching is by position (index) when there's no key function."
+ },
+ {
+  "t": "D3 & Vega-Lite",
+  "T": "Data join",
+  "s": "D3 / Vega-Lite basics (homework & midterm)",
+  "q": "Rects are bound to [1,2,3] with key d => d. You call .data([2,3,4], d => d). Update / enter / exit?",
+  "a": "2 update, 1 enter, 1 exit",
+  "w": [
+   "3 update, 0 enter, 0 exit",
+   "1 update, 2 enter, 2 exit",
+   "0 update, 3 enter, 3 exit"
+  ],
+  "e": "With a key function, matching is by key, not index."
+ },
+ {
+  "t": "D3 & Vega-Lite",
+  "T": "Data join",
+  "s": "D3 / Vega-Lite basics (homework & midterm)",
+  "q": "Where do new elements for the enter selection come from?",
+  "a": "You call .append() on the enter selection",
+  "w": [
+   "D3 creates them automatically on .data()",
+   "They are moved from the exit selection",
+   "They come from .select()"
+  ],
+  "e": "enter() holds placeholders; .enter().append(\"rect\") creates the real elements. exit().remove() deletes leftovers."
+ },
+ {
+  "t": "D3 & Vega-Lite",
+  "T": "Scales",
+  "s": "D3 / Vega-Lite basics (homework & midterm)",
+  "q": "x = d3.scaleLinear().domain([0,100]).range([300,0]). What is x(25)?",
+  "a": "225",
+  "w": [
+   "75",
+   "25",
+   "300"
+  ],
+  "e": "300 − 25% of 300 = 225. The range is flipped (y-axis style). (Midterm Q7a — you missed this.)"
+ },
+ {
+  "t": "D3 & Vega-Lite",
+  "T": "Scales",
+  "s": "D3 / Vega-Lite basics (homework & midterm)",
+  "q": "Same x scale (domain [0,100], range [300,0]). What is x(125)?",
+  "a": "−75",
+  "w": [
+   "0",
+   "375",
+   "300"
+  ],
+  "e": "Linear scales extrapolate past the domain unless you call .clamp(true). 300 − 1.25×300 = −75."
+ },
+ {
+  "t": "D3 & Vega-Lite",
+  "T": "Scales",
+  "s": "D3 / Vega-Lite basics (homework & midterm)",
+  "q": "y = d3.scaleLinear().domain([0,10,20,30]).range([0,100,120,220]). What is y(15)?",
+  "a": "110",
+  "w": [
+   "150",
+   "60",
+   "120"
+  ],
+  "e": "Piecewise: 15 is halfway between 10→100 and 20→120, so 110."
+ },
+ {
+  "t": "D3 & Vega-Lite",
+  "T": "Scales",
+  "s": "D3 / Vega-Lite basics (homework & midterm)",
+  "q": "Same piecewise y scale. What is y(25)?",
+  "a": "170",
+  "w": [
+   "220",
+   "250",
+   "125"
+  ],
+  "e": "Halfway between 20→120 and 30→220 = 170."
+ },
+ {
+  "t": "D3 & Vega-Lite",
+  "T": "Scales",
+  "s": "D3 / Vega-Lite basics (homework & midterm)",
+  "q": "Same piecewise y scale. What is y(5)?",
+  "a": "50",
+  "w": [
+   "100",
+   "5",
+   "25"
+  ],
+  "e": "Halfway between 0→0 and 10→100."
+ },
+ {
+  "t": "D3 & Vega-Lite",
+  "T": "Scales",
+  "s": "D3 / Vega-Lite basics (homework & midterm)",
+  "q": "color = d3.scaleOrdinal().domain([\"new\",\"review\",\"approved\"]).range([\"purple\",\"gold\",\"teal\"]).unknown(\"gray\"). color(\"review\")?",
+  "a": "\"gold\"",
+  "w": [
+   "\"purple\"",
+   "\"teal\"",
+   "\"gray\""
+  ],
+  "e": "The 2nd domain value maps to the 2nd range value. (Midterm Q7e — you missed this.)"
+ },
+ {
+  "t": "D3 & Vega-Lite",
+  "T": "Scales",
+  "s": "D3 / Vega-Lite basics (homework & midterm)",
+  "q": "Same ordinal scale. color(\"approved\")?",
+  "a": "\"teal\"",
+  "w": [
+   "\"gold\"",
+   "\"gray\"",
+   "\"purple\""
+  ],
+  "e": "3rd domain value → 3rd range value."
+ },
+ {
+  "t": "D3 & Vega-Lite",
+  "T": "Scales",
+  "s": "D3 / Vega-Lite basics (homework & midterm)",
+  "q": "Same ordinal scale WITH .unknown(\"gray\"). color(\"pending\")?",
+  "a": "\"gray\"",
+  "w": [
+   "\"purple\"",
+   "undefined",
+   "\"teal\""
+  ],
+  "e": "Values not in the domain return the unknown value."
+ },
+ {
+  "t": "D3 & Vega-Lite",
+  "T": "Scales",
+  "s": "D3 / Vega-Lite basics (homework & midterm)",
+  "q": "Same ordinal scale but WITHOUT .unknown(). color(\"pending\")?",
+  "a": "\"purple\"",
+  "w": [
+   "\"gray\"",
+   "undefined",
+   "An error is thrown"
+  ],
+  "e": "By default, ordinal scales add unknown values to the domain and recycle the range: 'pending' becomes the 4th value → range[3 % 3] = 'purple'."
+ },
+ {
+  "t": "D3 & Vega-Lite",
+  "T": "Scales",
+  "s": "D3 / Vega-Lite basics (homework & midterm)",
+  "q": "x = d3.scaleLinear().domain([0,10]).range([0,500]). x(4)?",
+  "a": "200",
+  "w": [
+   "40",
+   "400",
+   "250"
+  ],
+  "e": "4/10 of the way to 500."
+ },
+ {
+  "t": "D3 & Vega-Lite",
+  "T": "Scales",
+  "s": "D3 / Vega-Lite basics (homework & midterm)",
+  "q": "x = d3.scaleLinear().domain([0,10]).range([0,500]). What does x.invert(100) return?",
+  "a": "2",
+  "w": [
+   "5000",
+   "100",
+   "0.2"
+  ],
+  "e": "invert maps from range back to domain: 100/500 × 10."
+ },
+ {
+  "t": "D3 & Vega-Lite",
+  "T": "Scales",
+  "s": "D3 / Vega-Lite basics (homework & midterm)",
+  "q": "Why do bar-chart y scales usually use .range([height, 0])?",
+  "a": "SVG's y grows downward; this puts 0 at the bottom",
+  "w": [
+   "It sorts the bars from the largest to the smallest",
+   "It clamps every value to stay inside the chart area",
+   "It makes the y-axis use a logarithmic scale instead"
+  ],
+  "e": "SVG's origin is the top-left; flipping the range makes larger values go up."
+ },
+ {
+  "t": "D3 & Vega-Lite",
+  "T": "Scales",
+  "s": "D3 / Vega-Lite basics (homework & midterm)",
+  "q": "Which d3 scale gives each category an equal-width slot and a .bandwidth() for bar widths?",
+  "a": "d3.scaleBand()",
+  "w": [
+   "d3.scaleLinear()",
+   "d3.scaleOrdinal()",
+   "d3.scaleLog()"
+  ],
+  "e": "scaleBand divides the range into bands for categorical bars."
+ },
+ {
+  "t": "D3 & Vega-Lite",
+  "T": "Scales",
+  "s": "D3 / Vega-Lite basics (homework & midterm)",
+  "q": "x = d3.scaleLinear().domain([0,100]).range([300,0]).clamp(true). x(125)?",
+  "a": "0",
+  "w": [
+   "−75",
+   "300",
+   "125"
+  ],
+  "e": "clamp keeps outputs inside the range."
+ },
+ {
+  "t": "D3 & Vega-Lite",
+  "T": "Vega-Lite",
+  "s": "D3 / Vega-Lite basics (homework & midterm)",
+  "q": "In a Vega-Lite spec, what are the three main parts you always need?",
+  "a": "data, mark, encoding",
+  "w": [
+   "svg, scale, axis",
+   "select, data, append",
+   "x, y, color"
+  ],
+  "e": "data says what to plot, mark says the shape, encoding maps fields to channels."
+ },
+ {
+  "t": "D3 & Vega-Lite",
+  "T": "Vega-Lite",
+  "s": "D3 / Vega-Lite basics (homework & midterm)",
+  "q": "In Vega-Lite, which field type would you give 'country'?",
+  "a": "nominal",
+  "w": [
+   "quantitative",
+   "temporal",
+   "ordinal"
+  ],
+  "e": "Vega-Lite types: nominal (categories), ordinal (ordered), quantitative (numbers), temporal (dates/times)."
+ },
+ {
+  "t": "D3 & Vega-Lite",
+  "T": "Vega-Lite",
+  "s": "D3 / Vega-Lite basics (homework & midterm)",
+  "q": "In Vega-Lite, which field type would you give 'T-shirt size: S, M, L, XL'?",
+  "a": "ordinal",
+  "w": [
+   "nominal",
+   "quantitative",
+   "temporal"
+  ],
+  "e": "Ordered categories = ordinal."
+ },
+ {
+  "t": "D3 & Vega-Lite",
+  "T": "Vega-Lite",
+  "s": "D3 / Vega-Lite basics (homework & midterm)",
+  "q": "In Vega-Lite, which field type would you give a 'date' column?",
+  "a": "temporal",
+  "w": [
+   "nominal",
+   "ordinal",
+   "quantitative"
+  ],
+  "e": "Dates and times are temporal."
+ },
+ {
+  "t": "D3 & Vega-Lite",
+  "T": "Vega-Lite",
+  "s": "D3 / Vega-Lite basics (homework & midterm)",
+  "q": "Which Vega-Lite encoding makes a histogram of 'rating'?",
+  "a": "x: rating, bin: true; y: count",
+  "w": [
+   "x: rating, nominal; y: rating",
+   "color: rating; size: count",
+   "x: count; y: rating, sorted"
+  ],
+  "e": "Binning x and counting on y is the standard histogram spec."
+ },
+ {
+  "t": "D3 & Vega-Lite",
+  "T": "Vega-Lite",
+  "s": "D3 / Vega-Lite basics (homework & midterm)",
+  "q": "In Vega-Lite, which encoding channel splits a chart into small multiples?",
+  "a": "column / row (facet)",
+  "w": [
+   "color / opacity",
+   "detail / tooltip",
+   "shape / size"
+  ],
+  "e": "Faceting by a field draws one panel per value."
+ },
+ {
+  "t": "D3 & Vega-Lite",
+  "T": "Vega-Lite",
+  "s": "D3 / Vega-Lite basics (homework & midterm)",
+  "q": "In Vega-Lite, how do you get the average of 'price' per category on y?",
+  "a": "\"aggregate\": \"mean\" on y",
+  "w": [
+   "\"bin\": true on the y field",
+   "\"type\": \"temporal\" on y",
+   "\"sort\": \"mean\" on the x field"
+  ],
+  "e": "aggregate can be count, sum, mean, median, min, max, etc."
+ },
+ {
+  "t": "D3 & Vega-Lite",
+  "T": "Vega-Lite",
+  "s": "D3 / Vega-Lite basics (homework & midterm)",
+  "q": "How is D3 different from Vega-Lite?",
+  "a": "D3 is low-level code; Vega-Lite is a declarative grammar",
+  "w": [
+   "D3 is a declarative grammar; Vega-Lite is low-level code",
+   "They are two names for the same JavaScript library",
+   "Vega-Lite only makes maps; D3 only makes bar charts"
+  ],
+  "e": "In D3 you write the steps (select, bind, append, attr). In Vega-Lite you describe the chart in JSON and it builds it."
+ },
+ {
+  "t": "15 – Tasks, Design & Evaluation",
+  "T": "Problem- vs technique-driven",
+  "s": "Data Viz 15 – Tasks, Design and Evaluation",
+  "q": "A team starts by interviewing biologists about a problem they can't solve, then builds a tool for them. What kind of work is this?",
+  "a": "Problem-driven",
+  "w": [
+   "Technique-driven",
+   "Algorithm-driven",
+   "Evaluation-driven"
+  ],
+  "e": "Problem-driven = top-down from a real user problem. Technique-driven = bottom-up, inventing a new technique and comparing it to others."
+ },
+ {
+  "t": "15 – Tasks, Design & Evaluation",
+  "T": "Problem- vs technique-driven",
+  "s": "Data Viz 15 – Tasks, Design and Evaluation",
+  "q": "A researcher invents a new edge-bundling algorithm and benchmarks it against older ones. What kind of work?",
+  "a": "Technique-driven",
+  "w": [
+   "Problem-driven",
+   "A design study",
+   "Domain characterization"
+  ],
+  "e": "Bottom-up: new technique first, then classify/compare."
+ },
+ {
+  "t": "15 – Tasks, Design & Evaluation",
+  "T": "Nested model",
+  "s": "Data Viz 15 – Tasks, Design and Evaluation",
+  "q": "What is the order of the nested model's levels, from the outside in?",
+  "a": "Domain → abstraction → encoding → algorithm",
+  "w": [
+   "Algorithm → encoding → abstraction → domain",
+   "Encoding → domain → algorithm → abstraction",
+   "Abstraction → algorithm → domain → encoding"
+  ],
+  "e": "Munzner 2009: each level's choices sit inside the level above it, so mistakes upstream cascade down."
+ },
+ {
+  "t": "15 – Tasks, Design & Evaluation",
+  "T": "Nested model",
+  "s": "Data Viz 15 – Tasks, Design and Evaluation",
+  "q": "Users say your tool is beautiful but it answers a question they don't actually have. Which nested-model level failed?",
+  "a": "Domain problem",
+  "w": [
+   "Encoding / interaction",
+   "Algorithm",
+   "Data/task abstraction"
+  ],
+  "e": "Wrong problem: you misunderstood what the users need."
+ },
+ {
+  "t": "15 – Tasks, Design & Evaluation",
+  "T": "Nested model",
+  "s": "Data Viz 15 – Tasks, Design and Evaluation",
+  "q": "The right task was identified, but you chose a pie chart with 30 slices for comparing values. Which level went wrong?",
+  "a": "Visual encoding / interaction",
+  "w": [
+   "Domain problem characterization",
+   "Data/task abstraction",
+   "Algorithm efficiency"
+  ],
+  "e": "The idiom (how it's shown) doesn't support the task well."
+ },
+ {
+  "t": "15 – Tasks, Design & Evaluation",
+  "T": "Nested model",
+  "s": "Data Viz 15 – Tasks, Design and Evaluation",
+  "q": "Your layout is correct but takes 40 seconds to draw for every filter change. Which level is the problem?",
+  "a": "Algorithm",
+  "w": [
+   "Domain problem",
+   "Data/task abstraction",
+   "Visual encoding"
+  ],
+  "e": "The innermost level: efficiency of the code that draws the idiom."
+ },
+ {
+  "t": "15 – Tasks, Design & Evaluation",
+  "T": "Nested model",
+  "s": "Data Viz 15 – Tasks, Design and Evaluation",
+  "q": "Why can't you just ask users what they do to characterize the domain?",
+  "a": "People can't fully describe their own work",
+  "w": [
+   "Users usually lie about the tasks they do",
+   "Each domain has only one task to support",
+   "Talking to users costs too much money"
+  ],
+  "e": "That's why observation, interviews and other methods are used, not just asking."
+ },
+ {
+  "t": "15 – Tasks, Design & Evaluation",
+  "T": "Task abstraction",
+  "s": "Data Viz 15 – Tasks, Design and Evaluation",
+  "q": "Geneticist: only some samples respond to the drug. What abstract task is 'separate responders from non-responders'?",
+  "a": "Derive two groups of samples",
+  "w": [
+   "Locate outliers in the network",
+   "Explore the topology",
+   "Summarize all genes"
+  ],
+  "e": "From the lecture's task abstraction exercise."
+ },
+ {
+  "t": "15 – Tasks, Design & Evaluation",
+  "T": "Task abstraction",
+  "s": "Data Viz 15 – Tasks, Design and Evaluation",
+  "q": "For comparing 30 genes across two groups of samples (30×30 table), which encoding did the lecture say works best?",
+  "a": "A heatmap",
+  "w": [
+   "Dimensionality reduction",
+   "A scatterplot matrix",
+   "A pie chart per gene"
+  ],
+  "e": "30×30 is still feasible as a heatmap, and it shows the raw data. Parallel coordinates also work with groups separated spatially."
+ },
+ {
+  "t": "15 – Tasks, Design & Evaluation",
+  "T": "Task abstraction",
+  "s": "Data Viz 15 – Tasks, Design and Evaluation",
+  "q": "Why was dimensionality reduction a poor choice in the gene exercise?",
+  "a": "It hides the raw data and is poor for groups",
+  "w": [
+   "It only works for network data, not tables",
+   "It needs more than 1,000 samples to run",
+   "It can't use color to show the two groups"
+  ],
+  "e": "The geneticist needs to see which specific genes differ."
+ },
+ {
+  "t": "15 – Tasks, Design & Evaluation",
+  "T": "Task abstraction",
+  "s": "Data Viz 15 – Tasks, Design and Evaluation",
+  "q": "Why was a scatterplot matrix a poor choice for 30 gene dimensions?",
+  "a": "It doesn't scale to 30 dimensions",
+  "w": [
+   "It can't show two groups of samples",
+   "It hides the raw values from the user",
+   "Scatterplots need categorical data"
+  ],
+  "e": "A 30×30 SPLOM is 900 plots."
+ },
+ {
+  "t": "15 – Tasks, Design & Evaluation",
+  "T": "Task abstraction",
+  "s": "Data Viz 15 – Tasks, Design and Evaluation",
+  "q": "For exploring the pathway network's topology (30 genes), which encoding works?",
+  "a": "A node-link diagram, linked by highlighting",
+  "w": [
+   "An adjacency matrix with clustered rows",
+   "A treemap of the pathway hierarchy",
+   "A stacked bar chart for every gene"
+  ],
+  "e": "Matrices are poor for topology/path tasks; treemaps only work for trees, not general networks."
+ },
+ {
+  "t": "15 – Tasks, Design & Evaluation",
+  "T": "Design",
+  "s": "Data Viz 15 – Tasks, Design and Evaluation",
+  "q": "Which is a 'wicked problem'?",
+  "a": "Designing a vis for a brand-new domain",
+  "w": [
+   "Solving a chess puzzle in three moves",
+   "Proving a theorem from a math textbook",
+   "Finishing a 1,000-piece jigsaw puzzle"
+  ],
+  "e": "Wicked problems have no clear definition and no true/false solution, only good-enough ones. Chess and math are 'tame'."
+ },
+ {
+  "t": "15 – Tasks, Design & Evaluation",
+  "T": "Design",
+  "s": "Data Viz 15 – Tasks, Design and Evaluation",
+  "q": "'Form follows function' means for vis design that:",
+  "a": "The tasks a vis supports constrain its look",
+  "w": [
+   "A vis should look good before it works",
+   "Function is decided after picking a form",
+   "Every vis should use the same visual form"
+  ],
+  "e": "The better defined the goals, the narrower the set of good forms."
+ },
+ {
+  "t": "15 – Tasks, Design & Evaluation",
+  "T": "Design",
+  "s": "Data Viz 15 – Tasks, Design and Evaluation",
+  "q": "A designer jumps straight to the technique they built last year for every new project. What pitfall is this?",
+  "a": "Premature design commitment",
+  "w": [
+   "A wicked problem",
+   "Parallel prototyping",
+   "Design-space exploration"
+  ],
+  "e": "Instead, consider a broad design space, propose several options, then select."
+ },
+ {
+  "t": "15 – Tasks, Design & Evaluation",
+  "T": "Design",
+  "s": "Data Viz 15 – Tasks, Design and Evaluation",
+  "q": "What does the 'think broad' design-space advice suggest?",
+  "a": "Consider many options before picking a few",
+  "w": [
+   "Pick the first good idea and refine it",
+   "Only consider techniques you already know",
+   "Choose the most novel technique you can find"
+  ],
+  "e": "Know → consider → propose → select. A broad search makes it more likely the good options are in your set."
+ },
+ {
+  "t": "15 – Tasks, Design & Evaluation",
+  "T": "Design methods",
+  "s": "Data Viz 15 – Tasks, Design and Evaluation",
+  "q": "Which method generates designs in parallel and compares them, rather than refining one at a time?",
+  "a": "Parallel prototyping",
+  "w": [
+   "Serial prototyping",
+   "Wizard of Oz",
+   "Log analysis"
+  ],
+  "e": "Dow et al. 2012: parallel prototyping led to better results, more variety, and more confidence."
+ },
+ {
+  "t": "15 – Tasks, Design & Evaluation",
+  "T": "Design methods",
+  "s": "Data Viz 15 – Tasks, Design and Evaluation",
+  "q": "In the Five Design-Sheet method, what happens on sheets 2–4?",
+  "a": "Three different principal designs",
+  "w": [
+   "Brainstorming ideas",
+   "The final design to implement",
+   "User testing results"
+  ],
+  "e": "Sheet 1: brainstorm. Sheets 2–4: alternative designs. Sheet 5: converge on the realization."
+ },
+ {
+  "t": "15 – Tasks, Design & Evaluation",
+  "T": "Design methods",
+  "s": "Data Viz 15 – Tasks, Design and Evaluation",
+  "q": "Which is a technique used in creativity workshops?",
+  "a": "Constraint removal",
+  "w": [
+   "Heuristic evaluation",
+   "Log analysis",
+   "Eye tracking"
+  ],
+  "e": "Others: wishful thinking, excursion, analogical reasoning, storyboarding."
+ },
+ {
+  "t": "15 – Tasks, Design & Evaluation",
+  "T": "Design methods",
+  "s": "Data Viz 15 – Tasks, Design and Evaluation",
+  "q": "Why was paper prototyping found useful compared with digital prototypes?",
+  "a": "Users gave more suggestions and ideas",
+  "w": [
+   "It is more precise than coded prototypes",
+   "It tests the performance of the design",
+   "It removes the need to involve users"
+  ],
+  "e": "Lloyd & Dykes 2011: paper seems to encourage creativity and interaction."
+ },
+ {
+  "t": "15 – Tasks, Design & Evaluation",
+  "T": "Evaluation",
+  "s": "Data Viz 15 – Tasks, Design and Evaluation",
+  "q": "Which evaluation method gives high certainty about what caused a difference, but low ecological validity?",
+  "a": "A controlled lab experiment",
+  "w": [
+   "Field observation",
+   "A case study",
+   "Log analysis in the wild"
+  ],
+  "e": "Controlled = you know what changed; not realistic."
+ },
+ {
+  "t": "15 – Tasks, Design & Evaluation",
+  "T": "Evaluation",
+  "s": "Data Viz 15 – Tasks, Design and Evaluation",
+  "q": "Which gives high ecological validity, but less certainty about causes?",
+  "a": "Field observation",
+  "w": [
+   "Controlled lab experiment",
+   "Algorithmic benchmark",
+   "Heuristic evaluation"
+  ],
+  "e": "Real setting, many uncontrolled variables."
+ },
+ {
+  "t": "15 – Tasks, Design & Evaluation",
+  "T": "Evaluation",
+  "s": "Data Viz 15 – Tasks, Design and Evaluation",
+  "q": "A person secretly plays the role of the system to test a feature before it's built. What method?",
+  "a": "Wizard of Oz",
+  "w": [
+   "Think-aloud",
+   "Heuristic evaluation",
+   "Eye tracking"
+  ],
+  "e": "A human simulates the system's response."
+ },
+ {
+  "t": "15 – Tasks, Design & Evaluation",
+  "T": "Evaluation",
+  "s": "Data Viz 15 – Tasks, Design and Evaluation",
+  "q": "Experts check a dashboard against a list of recognized usability guidelines. What method?",
+  "a": "Heuristic evaluation",
+  "w": [
+   "Controlled experiment",
+   "Insight-based evaluation",
+   "Wizard of Oz"
+  ],
+  "e": "Judging compliance with heuristics."
+ },
+ {
+  "t": "15 – Tasks, Design & Evaluation",
+  "T": "Evaluation",
+  "s": "Data Viz 15 – Tasks, Design and Evaluation",
+  "q": "Which is a SUBJECTIVE metric?",
+  "a": "Ease-of-use rating",
+  "w": [
+   "Task completion time",
+   "Number of errors",
+   "Heart rate"
+  ],
+  "e": "Subjective: ratings, rankings, satisfaction, comments. Objective: time, errors, success ratio, physiological data."
+ },
+ {
+  "t": "15 – Tasks, Design & Evaluation",
+  "T": "Evaluation",
+  "s": "Data Viz 15 – Tasks, Design and Evaluation",
+  "q": "Which is an OBJECTIVE metric?",
+  "a": "Task completion time",
+  "w": [
+   "User satisfaction",
+   "Perceived intuitiveness",
+   "Written comments"
+  ],
+  "e": "Measured, not judged."
+ },
+ {
+  "t": "15 – Tasks, Design & Evaluation",
+  "T": "Evaluation",
+  "s": "Data Viz 15 – Tasks, Design and Evaluation",
+  "q": "Qualitative evaluation focuses on:",
+  "a": "Descriptions, quotes and observed behavior",
+  "w": [
+   "Statistics computed on numeric measurements",
+   "Algorithm run time and memory measurements",
+   "Error counts recorded per task and per user"
+  ],
+  "e": "Qualitative = understanding how people make meaning of their experience."
+ },
+ {
+  "t": "15 – Tasks, Design & Evaluation",
+  "T": "Evaluation",
+  "s": "Data Viz 15 – Tasks, Design and Evaluation",
+  "q": "Internal validity means:",
+  "a": "Effects really come from your test conditions",
+  "w": [
+   "Results apply to real-world use of the tool",
+   "Every participant finished every single task",
+   "The system under test has no software bugs"
+  ],
+  "e": "High in controlled lab settings."
+ },
+ {
+  "t": "15 – Tasks, Design & Evaluation",
+  "T": "Evaluation",
+  "s": "Data Viz 15 – Tasks, Design and Evaluation",
+  "q": "External validity means:",
+  "a": "The results hold in real-world use",
+  "w": [
+   "The experiment had no confounds",
+   "The data was clean",
+   "Participants were experts"
+  ],
+  "e": "High in field studies. The trade-off: more realistic → more uncontrolled variation."
+ },
+ {
+  "t": "15 – Tasks, Design & Evaluation",
+  "T": "Evaluation",
+  "s": "Data Viz 15 – Tasks, Design and Evaluation",
+  "q": "Watching how analysts currently work, before any design exists, is which evaluation scope?",
+  "a": "Pre-design",
+  "w": [
+   "Deployment",
+   "Re-design",
+   "Prototype"
+  ],
+  "e": "Lam 2011 scopes: pre-design, design, prototype, deployment, re-design."
+ },
+ {
+  "t": "15 – Tasks, Design & Evaluation",
+  "T": "Evaluation",
+  "s": "Data Viz 15 – Tasks, Design and Evaluation",
+  "q": "Checking how a released tool changes people's workflow in the field is which scope?",
+  "a": "Deployment",
+  "w": [
+   "Pre-design",
+   "Prototype",
+   "Design"
+  ],
+  "e": "Evaluation after release, in real use."
+ },
+ {
+  "t": "15 – Tasks, Design & Evaluation",
+  "T": "Evaluation",
+  "s": "Data Viz 15 – Tasks, Design and Evaluation",
+  "q": "Testing whether size or angle is a better channel is which kind of evaluation?",
+  "a": "Perception study",
+  "w": [
+   "Technique/system study",
+   "Case study",
+   "Usability test"
+  ],
+  "e": "Evaluation dimensions: perception vs technique/system, unique vs comparison."
+ },
+ {
+  "t": "16 – Critiquing a Vis",
+  "T": "Critique steps",
+  "s": "Data Viz 16 – How to Critique a Vis",
+  "q": "What is the FIRST step in the lecture's critique process?",
+  "a": "Identify the data and the tasks",
+  "w": [
+   "Check the color scheme used",
+   "List the marks and channels",
+   "Suggest a redesign of the vis"
+  ],
+  "e": "1 data/tasks, 2 marks & channels, 3 effectiveness, 4 expressiveness, 5 scales, 6 context, 7 derived data, 8 other guidelines."
+ },
+ {
+  "t": "16 – Critiquing a Vis",
+  "T": "Critique steps",
+  "s": "Data Viz 16 – How to Critique a Vis",
+  "q": "Which question checks the EFFECTIVENESS principle?",
+  "a": "Is the best channel used for the key data?",
+  "w": [
+   "Does it show all the data and only it?",
+   "Are the scales and axes appropriate?",
+   "Is enough context shown for the data?"
+  ],
+  "e": "Effectiveness = match the most important attribute to the most effective channel."
+ },
+ {
+  "t": "16 – Critiquing a Vis",
+  "T": "Critique steps",
+  "s": "Data Viz 16 – How to Critique a Vis",
+  "q": "Which question checks the EXPRESSIVENESS principle?",
+  "a": "Does it show all the data, and only it?",
+  "w": [
+   "Is the best channel used for the key data?",
+   "Is the aspect ratio banked to 45°?",
+   "Is the color scheme colorblind-safe?"
+  ],
+  "e": "If there are extras (chart junk), are they justified?"
+ },
+ {
+  "t": "16 – Critiquing a Vis",
+  "T": "Critique steps",
+  "s": "Data Viz 16 – How to Critique a Vis",
+  "q": "An infographic scales circles by diameter to show values. What's the problem?",
+  "a": "Area grows as the square, exaggerating gaps",
+  "w": [
+   "Circles can never be used to show quantities",
+   "Diameter is an identity channel, not magnitude",
+   "It breaks the Gestalt law of closure for shapes"
+  ],
+  "e": "Doubling the diameter quadruples the area. Scale area, not diameter."
+ },
+ {
+  "t": "16 – Critiquing a Vis",
+  "T": "Critique steps",
+  "s": "Data Viz 16 – How to Critique a Vis",
+  "q": "A chart shows only the last 10 years of global temperature, making a dip look like cooling. Which critique step catches this?",
+  "a": "Context",
+  "w": [
+   "Expressiveness",
+   "Marks and channels",
+   "Derived data"
+  ],
+  "e": "Framing the data in a longer time range shows the real trend."
+ },
+ {
+  "t": "16 – Critiquing a Vis",
+  "T": "Critique steps",
+  "s": "Data Viz 16 – How to Critique a Vis",
+  "q": "A chart shows two countries' raw yearly GDP, but the story is about growth. What would the 'derived data' step suggest?",
+  "a": "Plot the growth rate instead of raw GDP",
+  "w": [
+   "Redraw it as a 3D bar chart instead",
+   "Add more colors to the two lines",
+   "Remove the axis labels to cut clutter"
+  ],
+  "e": "Sometimes a derived value (change, difference, distribution) answers the task better."
+ },
+ {
+  "t": "16 – Critiquing a Vis",
+  "T": "Critique steps",
+  "s": "Data Viz 16 – How to Critique a Vis",
+  "q": "Which is on the lecture's list of 'other guidelines'?",
+  "a": "No unjustified 3D",
+  "w": [
+   "Always use a pie chart for parts",
+   "Time can run in any direction",
+   "Use as many hues as possible"
+  ],
+  "e": "Others: time progresses linearly, colorblindness, gestalt, popout, interaction/animation, legends and labels."
+ },
+ {
+  "t": "16 – Critiquing a Vis",
+  "T": "Critique steps",
+  "s": "Data Viz 16 – How to Critique a Vis",
+  "q": "A COVID spiral chart wraps each year around a circle. Which critique question is specific to it?",
+  "a": "Is the spiral layout appropriate?",
+  "w": [
+   "Is the data quantitative or not?",
+   "Does the chart have a title?",
+   "Is it printed in full color?"
+  ],
+  "e": "Radial/spiral layouts make values hard to compare; the critique asks whether that's justified."
+ },
+ {
+  "t": "16 – Critiquing a Vis",
+  "T": "Critique steps",
+  "s": "Data Viz 16 – How to Critique a Vis",
+  "q": "A bar chart's axis starts at 74 so Japan's life expectancy (84.7) looks 3× Mexico's (75.1). Which step catches it?",
+  "a": "Scales",
+  "w": [
+   "Context",
+   "Expressiveness",
+   "Derived data"
+  ],
+  "e": "Bars encode length, so their axis must start at zero."
+ },
+ {
+  "t": "16 – Critiquing a Vis",
+  "T": "Critique steps",
+  "s": "Data Viz 16 – How to Critique a Vis",
+  "q": "In critique, what is a 'mark'?",
+  "a": "A graphical element that stands for an item",
+  "w": [
+   "A channel like color, size or position",
+   "A legend entry that explains a color",
+   "A data attribute such as a column"
+  ],
+  "e": "Marks: point, line, area. Channels: position, size, saturation, color, … encode magnitudes."
+ },
+ {
+  "t": "17 – Views",
+  "T": "Multiple views",
+  "s": "Data Viz 17 – Single View, Multiview & Focus+Context",
+  "q": "The main trade-off of using multiple views instead of one:",
+  "a": "Display space vs. working memory",
+  "w": [
+   "Color vs. shape",
+   "Speed vs. accuracy of the algorithm",
+   "2D vs. 3D"
+  ],
+  "e": "'Eyes over memory': more views use more space but spare memory."
+ },
+ {
+  "t": "17 – Views",
+  "T": "Multiple views",
+  "s": "Data Viz 17 – Single View, Multiview & Focus+Context",
+  "q": "What makes views 'linked'?",
+  "a": "Actions in one view affect the others",
+  "w": [
+   "They all use the same color scheme",
+   "They are placed side by side on screen",
+   "They share the same axes and scales"
+  ],
+  "e": "Linked = simultaneously visible and coordinated."
+ },
+ {
+  "t": "17 – Views",
+  "T": "Multiple views",
+  "s": "Data Viz 17 – Single View, Multiview & Focus+Context",
+  "q": "Different views use different visual encodings of the data. What's this called?",
+  "a": "Multiform",
+  "w": [
+   "Small multiples",
+   "Layering",
+   "Elision"
+  ],
+  "e": "Rationale: one view can only show so many attributes at once."
+ },
+ {
+  "t": "17 – Views",
+  "T": "Multiple views",
+  "s": "Data Viz 17 – Single View, Multiview & Focus+Context",
+  "q": "Each view uses the SAME encoding but shows a DIFFERENT subset of the data. What's this?",
+  "a": "Small multiples",
+  "w": [
+   "Overview + detail",
+   "Multiform",
+   "Redundant views"
+  ],
+  "e": "Compare parts by moving your eyes, not relying on memory."
+ },
+ {
+  "t": "17 – Views",
+  "T": "Multiple views",
+  "s": "Data Viz 17 – Single View, Multiview & Focus+Context",
+  "q": "One view shows a summary of all the data; another shows a zoomed-in part. What's this?",
+  "a": "Overview + detail",
+  "w": [
+   "Small multiples",
+   "Superimposed layers",
+   "Multiform with no sharing"
+  ],
+  "e": "For large/complex data, one view can't show the fine details."
+ },
+ {
+  "t": "17 – Views",
+  "T": "Multiple views",
+  "s": "Data Viz 17 – Single View, Multiview & Focus+Context",
+  "q": "What are the two 'how to interact' choices for linked views?",
+  "a": "Link highlighting? Share navigation?",
+  "w": [
+   "Filter the data? Sort the rows?",
+   "Zoom only? Pan only?",
+   "Animate it? Keep it static?"
+  ],
+  "e": "What to show: encoding (same/multiform) and dataset (all/subset/none). How to interact: highlighting and navigation."
+ },
+ {
+  "t": "17 – Views",
+  "T": "Multiple views",
+  "s": "Data Viz 17 – Single View, Multiview & Focus+Context",
+  "q": "Selecting points in a scatterplot turns the same items orange in a linked bar chart. What's this?",
+  "a": "Linked highlighting",
+  "w": [
+   "Linked navigation",
+   "Elision",
+   "Partitioning"
+  ],
+  "e": "Also called brushing and linking."
+ },
+ {
+  "t": "17 – Views",
+  "T": "Multiple views",
+  "s": "Data Viz 17 – Single View, Multiview & Focus+Context",
+  "q": "Scrolling a timeline in one view scrolls the other view to the same years. What's this?",
+  "a": "Linked navigation",
+  "w": [
+   "Linked highlighting",
+   "Layering",
+   "Distortion"
+  ],
+  "e": "Navigation (pan/zoom/scroll) is shared."
+ },
+ {
+  "t": "17 – Views",
+  "T": "Partitioning",
+  "s": "Data Viz 17 – Single View, Multiview & Focus+Context",
+  "q": "A trellis plot splits a scatterplot by gender and political affiliation. Those two attributes are called:",
+  "a": "Partitioning variables",
+  "w": [
+   "Panel variables",
+   "Glyph variables",
+   "Layering variables"
+  ],
+  "e": "Panel variables are encoded inside each view; partitioning variables decide the rows/columns/pages."
+ },
+ {
+  "t": "17 – Views",
+  "T": "Partitioning",
+  "s": "Data Viz 17 – Single View, Multiview & Focus+Context",
+  "q": "What type of attribute is usually used to partition data into views?",
+  "a": "Categorical",
+  "w": [
+   "Quantitative",
+   "Continuous time",
+   "Random IDs"
+  ],
+  "e": "Categories give natural groups for each view."
+ },
+ {
+  "t": "17 – Views",
+  "T": "Partitioning",
+  "s": "Data Viz 17 – Single View, Multiview & Focus+Context",
+  "q": "A scatterplot matrix (SPLOM) is an example of:",
+  "a": "Partitioning into a grid",
+  "w": [
+   "Layering in one view",
+   "Focus + context",
+   "Elision of items"
+  ],
+  "e": "Each cell is a pair of attributes."
+ },
+ {
+  "t": "17 – Views",
+  "T": "Layering",
+  "s": "Data Viz 17 – Single View, Multiview & Focus+Context",
+  "q": "Layering means:",
+  "a": "Stacking layers into one composite view",
+  "w": [
+   "Placing many views side by side",
+   "Removing data items from the view",
+   "Distorting the context around a focus"
+  ],
+  "e": "Trade-off: allows a big, detailed view, but limits encoding choices and the number of layers."
+ },
+ {
+  "t": "17 – Views",
+  "T": "Layering",
+  "s": "Data Viz 17 – Single View, Multiview & Focus+Context",
+  "q": "Minard's map of Napoleon's march overlays troop size, path and temperature. What technique?",
+  "a": "Layering",
+  "w": [
+   "Small multiples",
+   "Fisheye distortion",
+   "Partitioning"
+  ],
+  "e": "Several layers in one view."
+ },
+ {
+  "t": "17 – Views",
+  "T": "Layering",
+  "s": "Data Viz 17 – Single View, Multiview & Focus+Context",
+  "q": "A glyph is:",
+  "a": "An object built from several marks",
+  "w": [
+   "A single 0D point mark",
+   "A type of sequential colormap",
+   "A filter widget with a histogram"
+  ],
+  "e": "The line between a glyph and a small view is blurry."
+ },
+ {
+  "t": "17 – Views",
+  "T": "Layering",
+  "s": "Data Viz 17 – Single View, Multiview & Focus+Context",
+  "q": "A streamgraph is an example of:",
+  "a": "Item-level stacking",
+  "w": [
+   "Edge bundling",
+   "Elision",
+   "A scented widget"
+  ],
+  "e": "Layers stacked around a wavy center line."
+ },
+ {
+  "t": "17 – Views",
+  "T": "Focus + context",
+  "s": "Data Viz 17 – Single View, Multiview & Focus+Context",
+  "q": "Focus + context means:",
+  "a": "Detail and overview together in one view",
+  "w": [
+   "Only the selected items, nothing else",
+   "Two separate windows side by side",
+   "An overview with no details at all"
+  ],
+  "e": "Needs careful choice of what to show, plus hints at what's hidden."
+ },
+ {
+  "t": "17 – Views",
+  "T": "Focus + context",
+  "s": "Data Viz 17 – Single View, Multiview & Focus+Context",
+  "q": "In SpaceTree, focus nodes are shown in detail and other subtrees are summarized. What technique?",
+  "a": "Elision",
+  "w": [
+   "Fisheye distortion",
+   "Layering",
+   "Small multiples"
+  ],
+  "e": "Elision = suppression of non-focus items."
+ },
+ {
+  "t": "17 – Views",
+  "T": "Focus + context",
+  "s": "Data Viz 17 – Single View, Multiview & Focus+Context",
+  "q": "Degree of Interest (DOI) is based on the idea that people:",
+  "a": "Know nearby detail but only far-off landmarks",
+  "w": [
+   "Remember every place equally well, near or far",
+   "Prefer 3D perspective views over flat 2D views",
+   "Read only the largest items, ignoring the rest"
+  ],
+  "e": "Furnas 1986: balance local detail with global context."
+ },
+ {
+  "t": "17 – Views",
+  "T": "Focus + context",
+  "s": "Data Viz 17 – Single View, Multiview & Focus+Context",
+  "q": "A magnifying lens over one part of a map, leaving the rest unchanged, is:",
+  "a": "Superimpose",
+  "w": [
+   "Distort",
+   "Elision",
+   "Partition"
+  ],
+  "e": "The focus layer is limited to a local region."
+ },
+ {
+  "t": "17 – Views",
+  "T": "Focus + context",
+  "s": "Data Viz 17 – Single View, Multiview & Focus+Context",
+  "q": "A fisheye view enlarges the center and squishes the edges. What technique?",
+  "a": "Geometric distortion",
+  "w": [
+   "Superimposition",
+   "Elision",
+   "Aggregation"
+  ],
+  "e": "Hyperbolic geometry is another example."
+ },
+ {
+  "t": "17 – Views",
+  "T": "Focus + context",
+  "s": "Data Viz 17 – Single View, Multiview & Focus+Context",
+  "q": "Which is a known concern with distortion?",
+  "a": "It hurts relative spatial judgments",
+  "w": [
+   "It always hides the focus region",
+   "It requires a 3D display to work",
+   "It can't be made interactive"
+  ],
+  "e": "Others: overhead of tracking distortion, target acquisition problems, mixed results vs separate views."
+ },
+ {
+  "t": "18 – Filtering",
+  "T": "Filter vs aggregate",
+  "s": "Data Viz 18 – Reducing Data by Filtering",
+  "q": "Which reduction keeps every item but summarizes them?",
+  "a": "Aggregate",
+  "w": [
+   "Filter",
+   "De-emphasize",
+   "Delete"
+  ],
+  "e": "Filter removes items (context lost). De-emphasize greys them out (focus+context). Aggregate summarizes."
+ },
+ {
+  "t": "18 – Filtering",
+  "T": "Filter vs aggregate",
+  "s": "Data Viz 18 – Reducing Data by Filtering",
+  "q": "You grey out non-selected countries but leave them on the map. This is:",
+  "a": "De-emphasize",
+  "w": [
+   "Filter",
+   "Aggregate",
+   "Elide"
+  ],
+  "e": "Keeps them as context."
+ },
+ {
+  "t": "18 – Filtering",
+  "T": "Combining filters",
+  "s": "Data Viz 18 – Reducing Data by Filtering",
+  "q": "Movies: Jaws 1975 Thriller, Raiders 1981 Action, Ghostbusters 1984 Comedy, Die Hard 1988 Action, Groundhog Day 1993 Comedy, Speed 1994 Action, Titanic 1997 Drama, Matrix 1999 Action. Year in [1980,1995] AND Genre = Action → how many?",
+  "a": "3",
+  "w": [
+   "4",
+   "6",
+   "8"
+  ],
+  "e": "Raiders, Die Hard, Speed."
+ },
+ {
+  "t": "18 – Filtering",
+  "T": "Combining filters",
+  "s": "Data Viz 18 – Reducing Data by Filtering",
+  "q": "Same 8 movies. Year in [1980,1995] OR Genre = Action → how many?",
+  "a": "6",
+  "w": [
+   "3",
+   "4",
+   "7"
+  ],
+  "e": "5 in the year range (Raiders, Ghostbusters, Die Hard, Groundhog, Speed) + The Matrix (Action, 1999)."
+ },
+ {
+  "t": "18 – Filtering",
+  "T": "Combining filters",
+  "s": "Data Viz 18 – Reducing Data by Filtering",
+  "q": "Adding another AND filter can only:",
+  "a": "Shrink or keep the result",
+  "w": [
+   "Grow or keep the result",
+   "Reverse the result's order",
+   "Exactly double the result"
+  ],
+  "e": "OR filters can only grow it."
+ },
+ {
+  "t": "18 – Filtering",
+  "T": "Combining filters",
+  "s": "Data Viz 18 – Reducing Data by Filtering",
+  "q": "The common convention for combining filter widgets is:",
+  "a": "AND across widgets, OR within a widget",
+  "w": [
+   "OR across widgets, AND within a widget",
+   "AND everywhere",
+   "OR everywhere"
+  ],
+  "e": "Checking two genres in one checkbox list shows both."
+ },
+ {
+  "t": "18 – Filtering",
+  "T": "Kinds of filters",
+  "s": "Data Viz 18 – Reducing Data by Filtering",
+  "q": "'Show only the 10 largest' is which kind of item filter?",
+  "a": "Top-k",
+  "w": [
+   "Range",
+   "Text search",
+   "Visual selection"
+  ],
+  "e": "Others: range sliders, categorical checkboxes, text, derived attributes, brushing."
+ },
+ {
+  "t": "18 – Filtering",
+  "T": "Kinds of filters",
+  "s": "Data Viz 18 – Reducing Data by Filtering",
+  "q": "'Movies rated above their genre's median' is a filter on:",
+  "a": "A derived attribute",
+  "w": [
+   "A range slider",
+   "A categorical checkbox",
+   "A text search"
+  ],
+  "e": "The filtered value is computed from the data."
+ },
+ {
+  "t": "18 – Filtering",
+  "T": "Brushing",
+  "s": "Data Viz 18 – Reducing Data by Filtering",
+  "q": "In a crossfilter, brushing a range in one chart:",
+  "a": "Filters every other linked chart",
+  "w": [
+   "Only zooms into that one chart",
+   "Deletes the brushed data for good",
+   "Changes the colormap of the chart"
+  ],
+  "e": "Grey bars often keep the unfiltered distribution as context."
+ },
+ {
+  "t": "18 – Filtering",
+  "T": "Latency",
+  "s": "Data Viz 18 – Reducing Data by Filtering",
+  "q": "Why does latency matter for dynamic queries?",
+  "a": "Even 500 ms delays make people explore less",
+  "w": [
+   "Slow updates make people more accurate",
+   "Users prefer to wait for complete results",
+   "Latency only matters on mobile phones"
+  ],
+  "e": "Liu & Heer 2014. Performance is part of the design."
+ },
+ {
+  "t": "18 – Filtering",
+  "T": "Attribute filtering",
+  "s": "Data Viz 18 – Reducing Data by Filtering",
+  "q": "Which attributes are good candidates to drop?",
+  "a": "Near-constant and redundant attributes",
+  "w": [
+   "The attributes with the most variance",
+   "Every categorical attribute in the table",
+   "Any attribute that contains an outlier"
+  ],
+  "e": "Attribute filtering is like feature selection for the eye."
+ },
+ {
+  "t": "18 – Filtering",
+  "T": "Attribute filtering",
+  "s": "Data Viz 18 – Reducing Data by Filtering",
+  "q": "Scagnostics are used to:",
+  "a": "Rank scatterplots by the shape of their points",
+  "w": [
+   "Color a choropleth map by its regions and states",
+   "Filter a long list of items by a typed keyword",
+   "Measure how much latency users feel when brushing"
+  ],
+  "e": "Nine shape measures (clumpy, striated, outlying, …) built from MST, convex hull and alpha hull."
+ },
+ {
+  "t": "18 – Filtering",
+  "T": "Controlling filters",
+  "s": "Data Viz 18 – Reducing Data by Filtering",
+  "q": "Hovering a legend bin to keep only that range is:",
+  "a": "Visualization-based filtering",
+  "w": [
+   "Widget-based filtering",
+   "Attribute-based filtering",
+   "Aggregation-based filtering"
+  ],
+  "e": "Faster and keeps your eyes on the data. Widgets are more precise and discoverable."
+ },
+ {
+  "t": "18 – Filtering",
+  "T": "Controlling filters",
+  "s": "Data Viz 18 – Reducing Data by Filtering",
+  "q": "A slider that shows a tiny histogram of the data behind it is a:",
+  "a": "Scented widget",
+  "w": [
+   "Magic lens",
+   "Glyph",
+   "Sparkline"
+  ],
+  "e": "Gives 'information scent' to lower the cost of foraging."
+ },
+ {
+  "t": "18 – Filtering",
+  "T": "Controlling filters",
+  "s": "Data Viz 18 – Reducing Data by Filtering",
+  "q": "Which is good practice after filtering?",
+  "a": "Say how much is hidden ('54 of 392')",
+  "w": [
+   "Remove the filter controls afterward",
+   "Hide the fact that filtering happened",
+   "Rescale so nothing looks like it's gone"
+  ],
+  "e": "Also keep filtered items as faint context and show active filters as removable chips."
+ },
+ {
+  "t": "18 – Filtering",
+  "T": "False findings",
+  "s": "Data Viz 18 – Reducing Data by Filtering",
+  "q": "Why can filtering 'manufacture' findings?",
+  "a": "Each filter is a hidden test; enough tries find noise",
+  "w": [
+   "Filters secretly change the underlying data values",
+   "Filters always remove the true outliers from data",
+   "Filtering quietly increases the sample size you use"
+  ],
+  "e": "Zgraggen 2018: random x,y found a subset with r = −0.55."
+ },
+ {
+  "t": "18 – Filtering",
+  "T": "False findings",
+  "s": "Data Viz 18 – Reducing Data by Filtering",
+  "q": "Which remedy guards against false discoveries from filtering?",
+  "a": "Explore on half, confirm on the other half",
+  "w": [
+   "Try as many filters as you possibly can",
+   "Only report the strongest pattern found",
+   "Use more colors to separate the subsets"
+  ],
+  "e": "Also decide the question first, count your looks, and treat filtered patterns as hypotheses."
+ },
+ {
+  "t": "19 – Aggregation",
+  "T": "Histograms",
+  "s": "Data Viz 19 – Reducing Data by Aggregation",
+  "q": "bin = floor(k·(x − min)/(max − min)). X = {1, 2.5, 3, 4}, k = 3. Which bin does 2.5 go in?",
+  "a": "Bin 1",
+  "w": [
+   "Bin 0",
+   "Bin 2",
+   "Bin 3"
+  ],
+  "e": "floor(3 × 1.5 / 3) = floor(1.5) = 1."
+ },
+ {
+  "t": "19 – Aggregation",
+  "T": "Histograms",
+  "s": "Data Viz 19 – Reducing Data by Aggregation",
+  "q": "Same X = {1, 2.5, 3, 4}, k = 3. The formula gives bin 3 for x = 4. What do you do?",
+  "a": "Put it in bin 2",
+  "w": [
+   "Make a new bin 3",
+   "Drop the value",
+   "Put it in bin 0"
+  ],
+  "e": "The max value lands exactly on the edge; it belongs in the last bin (k−1)."
+ },
+ {
+  "t": "19 – Aggregation",
+  "T": "Histograms",
+  "s": "Data Viz 19 – Reducing Data by Aggregation",
+  "q": "X = {2, 4, 6, 8, 10}, k = 4. What are the bin counts (bins 0–3)?",
+  "a": "1, 1, 1, 2",
+  "w": [
+   "2, 1, 1, 1",
+   "1, 1, 2, 1",
+   "1, 2, 1, 1"
+  ],
+  "e": "2→0, 4→1, 6→2, 8→3, 10→4 → clamp to 3."
+ },
+ {
+  "t": "19 – Aggregation",
+  "T": "Histograms",
+  "s": "Data Viz 19 – Reducing Data by Aggregation",
+  "q": "Sturges' rule: k = log₂ n + 1. How many bins for n = 64?",
+  "a": "7",
+  "w": [
+   "8",
+   "6",
+   "65"
+  ],
+  "e": "log₂64 = 6, +1 = 7. (Assumes roughly normal data.)"
+ },
+ {
+  "t": "19 – Aggregation",
+  "T": "Histograms",
+  "s": "Data Viz 19 – Reducing Data by Aggregation",
+  "q": "Moving the starting edge of the bins by 0.25 (same width) made one peak look twice as tall. What's the lesson?",
+  "a": "Bin offset matters; try several offsets",
+  "w": [
+   "Always use exactly 10 histogram bins",
+   "Histograms can't show two peaks at all",
+   "Wider bins are always the better choice"
+  ],
+  "e": "Old Faithful example."
+ },
+ {
+  "t": "19 – Aggregation",
+  "T": "Histograms",
+  "s": "Data Viz 19 – Reducing Data by Aggregation",
+  "q": "Bin-width rules (Sturges, Scott, Freedman–Diaconis) disagree. What should you do?",
+  "a": "Treat them as starting points",
+  "w": [
+   "Always use Sturges",
+   "Always use the widest",
+   "Never use more than 5 bins"
+  ],
+  "e": "Pick bins on purpose and check different choices."
+ },
+ {
+  "t": "19 – Aggregation",
+  "T": "2D aggregation",
+  "s": "Data Viz 19 – Reducing Data by Aggregation",
+  "q": "A scatterplot of 50,000 points is a solid black blob. What's the problem and a fix?",
+  "a": "Overplotting; use 2D bins colored by count",
+  "w": [
+   "Too few points; collect more data first",
+   "Wrong colormap; switch to a rainbow",
+   "Too many axes; drop one of the two axes"
+  ],
+  "e": "Blending helps a bit, but sparse areas fade. Hexbins with a sequential (often log) color scale work well."
+ },
+ {
+  "t": "19 – Aggregation",
+  "T": "2D aggregation",
+  "s": "Data Viz 19 – Reducing Data by Aggregation",
+  "q": "Why use hexagons instead of squares for 2D bins?",
+  "a": "Equidistant neighbors, fewer grid artifacts",
+  "w": [
+   "Hexagons are much easier to compute",
+   "Square cells can't be colored by count",
+   "Hexagons hide the outliers much better"
+  ],
+  "e": "Use a log color scale when counts range from 1 to thousands."
+ },
+ {
+  "t": "19 – Aggregation",
+  "T": "2D aggregation",
+  "s": "Data Viz 19 – Reducing Data by Aggregation",
+  "q": "Counts in a 2D histogram of ordinal ratings: 3D bars or a 2D heatmap?",
+  "a": "2D heatmap with color = count",
+  "w": [
+   "3D bars, because they show height",
+   "A pie chart per cell",
+   "A line chart"
+  ],
+  "e": "3D bars hide each other and distort heights."
+ },
+ {
+  "t": "19 – Aggregation",
+  "T": "Spatial aggregation",
+  "s": "Data Viz 19 – Reducing Data by Aggregation",
+  "q": "Redrawing district boundaries changes what a map seems to say. What is this called?",
+  "a": "Modifiable areal unit problem",
+  "w": [
+   "Simpson's paradox",
+   "Overplotting in a scatterplot",
+   "Simultaneous contrast"
+  ],
+  "e": "Changing the regions used to aggregate gives different results."
+ },
+ {
+  "t": "19 – Aggregation",
+  "T": "Temporal aggregation",
+  "s": "Data Viz 19 – Reducing Data by Aggregation",
+  "q": "What's the risk of a wide rolling-average window?",
+  "a": "It flattens real peaks",
+  "w": [
+   "It adds noise",
+   "It changes the units",
+   "It removes the time axis"
+  ],
+  "e": "Rolling windows smooth noise, but too wide hides events."
+ },
+ {
+  "t": "19 – Aggregation",
+  "T": "Distributions",
+  "s": "Data Viz 19 – Reducing Data by Aggregation",
+  "q": "Three groups have the same median and quartiles but very different shapes. Which chart hides the difference?",
+  "a": "Box plot",
+  "w": [
+   "Violin plot",
+   "Beeswarm",
+   "Strip plot with points"
+  ],
+  "e": "Box plots can hide the data; show points or the shape when n allows."
+ },
+ {
+  "t": "19 – Aggregation",
+  "T": "Distributions",
+  "s": "Data Viz 19 – Reducing Data by Aggregation",
+  "q": "Error bars showing Standard Deviation describe:",
+  "a": "The spread of individuals",
+  "w": [
+   "Uncertainty in the mean",
+   "The range of the data",
+   "The median"
+  ],
+  "e": "SE and confidence intervals describe the mean. Always say which one you used."
+ },
+ {
+  "t": "19 – Aggregation",
+  "T": "Distributions",
+  "s": "Data Viz 19 – Reducing Data by Aggregation",
+  "q": "In kernel density estimation, what plays the role of bin width?",
+  "a": "Bandwidth",
+  "w": [
+   "Kernel count",
+   "Number of points",
+   "The y-axis scale"
+  ],
+  "e": "Too narrow = noisy; too wide = hides modes (like Old Faithful's two peaks)."
+ },
+ {
+  "t": "19 – Aggregation",
+  "T": "Correlation",
+  "s": "Data Viz 19 – Reducing Data by Aggregation",
+  "q": "Pearson correlation measures:",
+  "a": "How linear the relationship is",
+  "w": [
+   "Any monotonic relationship",
+   "Any kind of dependence",
+   "The slope of the regression line"
+  ],
+  "e": "Spearman measures monotonic (rank) relationships; distance correlation and mutual information catch curves and rings."
+ },
+ {
+  "t": "19 – Aggregation",
+  "T": "Correlation",
+  "s": "Data Viz 19 – Reducing Data by Aggregation",
+  "q": "How is Spearman correlation computed?",
+  "a": "Rank X and Y, then Pearson on the ranks",
+  "w": [
+   "Average the two variables together",
+   "Fit a least-squares regression line",
+   "Count values that match in X and Y"
+  ],
+  "e": "Non-parametric: only the order matters."
+ },
+ {
+  "t": "19 – Aggregation",
+  "T": "Correlation",
+  "s": "Data Viz 19 – Reducing Data by Aggregation",
+  "q": "Data forms a perfect ring. What will Pearson r be?",
+  "a": "Near 0",
+  "w": [
+   "Near 1",
+   "Near −1",
+   "Undefined"
+  ],
+  "e": "Pearson and Spearman only detect straight-line or monotonic trends."
+ },
+ {
+  "t": "19 – Aggregation",
+  "T": "Regression",
+  "s": "Data Viz 19 – Reducing Data by Aggregation",
+  "q": "How should a residual plot (residual vs fitted) look for a good linear fit?",
+  "a": "Like random noise",
+  "w": [
+   "A clear curve",
+   "A rising line",
+   "All exactly zero"
+  ],
+  "e": "A pattern means the line is the wrong model. LOESS can show the shape a line misses."
+ },
+ {
+  "t": "19 – Aggregation",
+  "T": "Clustering",
+  "s": "Data Viz 19 – Reducing Data by Aggregation",
+  "q": "Why standardize attributes before k-means?",
+  "a": "Otherwise the biggest-unit attribute dominates",
+  "w": [
+   "k-means only works on integer-valued data",
+   "It makes the chosen k smaller and faster",
+   "It removes outliers from every cluster"
+  ],
+  "e": "Same reason as PCA."
+ },
+ {
+  "t": "19 – Aggregation",
+  "T": "Clustering",
+  "s": "Data Viz 19 – Reducing Data by Aggregation",
+  "q": "In hierarchical clustering, how do you get k clusters from the dendrogram?",
+  "a": "Cut the tree where k branches remain",
+  "w": [
+   "Run k-means on just the leaf nodes",
+   "Pick the k largest leaves of the tree",
+   "Merge only the k closest pairs of items"
+  ],
+  "e": "Reordering rows/columns by the tree puts similar items next to each other."
+ },
+ {
+  "t": "19 – Aggregation",
+  "T": "PCA",
+  "s": "Data Viz 19 – Reducing Data by Aggregation",
+  "q": "PCA finds:",
+  "a": "Orthogonal directions of largest variance",
+  "w": [
+   "Directions that best separate labeled classes",
+   "A map that preserves all pairwise distances",
+   "Nearest-neighbor graphs"
+  ],
+  "e": "Computed from the eigenvectors of the covariance matrix. (LDA separates classes; MDS preserves distances.)"
+ },
+ {
+  "t": "19 – Aggregation",
+  "T": "PCA",
+  "s": "Data Viz 19 – Reducing Data by Aggregation",
+  "q": "A scree plot shows PC1+PC2 explain 55% of variance. What does a 2D PCA plot hide?",
+  "a": "About 45% of the variance",
+  "w": [
+   "Nothing; PCA is lossless",
+   "Only the outliers",
+   "The class labels"
+  ],
+  "e": "Keep enough PCs for 80–90% cumulative, or look for the elbow."
+ },
+ {
+  "t": "19 – Aggregation",
+  "T": "PCA",
+  "s": "Data Viz 19 – Reducing Data by Aggregation",
+  "q": "Without standardizing, proline (in the hundreds) alone becomes PC1. Why?",
+  "a": "PCA maximizes variance, so the biggest units win",
+  "w": [
+   "Proline is the most important wine feature",
+   "PCA ignores small values",
+   "Proline has missing data"
+  ],
+  "e": "Standardize (z-scores) unless all attributes share units."
+ },
+ {
+  "t": "19 – Aggregation",
+  "T": "PCA",
+  "s": "Data Viz 19 – Reducing Data by Aggregation",
+  "q": "In a biplot, two attribute arrows point the same direction. That means:",
+  "a": "The attributes are correlated",
+  "w": [
+   "The attributes are independent",
+   "One attribute is missing",
+   "They are categorical"
+  ],
+  "e": "Longer arrows = more influence in this view."
+ },
+ {
+  "t": "19 – Aggregation",
+  "T": "PCA",
+  "s": "Data Viz 19 – Reducing Data by Aggregation",
+  "q": "Which is a limitation of PCA?",
+  "a": "It's linear, so curved structure is lost",
+  "w": [
+   "It needs class labels to work at all",
+   "It can only make one-dimensional plots",
+   "It only works on categorical attributes"
+  ],
+  "e": "Also: axes are mixtures of attributes, so read the loadings."
+ },
+ {
+  "t": "19 – Aggregation",
+  "T": "Dimensionality reduction",
+  "s": "Data Viz 19 – Reducing Data by Aggregation",
+  "q": "Which method uses class labels to find axes that best separate groups?",
+  "a": "LDA",
+  "w": [
+   "PCA",
+   "t-SNE",
+   "MDS"
+  ],
+  "e": "Linear Discriminant Analysis maximizes between-class vs within-class scatter."
+ },
+ {
+  "t": "19 – Aggregation",
+  "T": "Dimensionality reduction",
+  "s": "Data Viz 19 – Reducing Data by Aggregation",
+  "q": "You only have a table of pairwise distances between cities. Which method makes a 2D map that preserves them?",
+  "a": "MDS",
+  "w": [
+   "PCA",
+   "LDA",
+   "k-means"
+  ],
+  "e": "Classical MDS. Negative eigenvalues mean the distances are non-Euclidean (like airline routes)."
+ },
+ {
+  "t": "19 – Aggregation",
+  "T": "Dimensionality reduction",
+  "s": "Data Viz 19 – Reducing Data by Aggregation",
+  "q": "Isomap extends MDS by preserving:",
+  "a": "Geodesic distances along the data",
+  "w": [
+   "Class separation between labels",
+   "Variance along each new axis",
+   "Local tangent directions only"
+  ],
+  "e": "LLE preserves local neighborhoods; LTSA uses local tangent directions."
+ },
+ {
+  "t": "19 – Aggregation",
+  "T": "Dimensionality reduction",
+  "s": "Data Viz 19 – Reducing Data by Aggregation",
+  "q": "In a t-SNE plot, one cluster is tight and another is 10× wider. What can you conclude?",
+  "a": "Nothing; cluster sizes aren't meaningful",
+  "w": [
+   "The wide cluster has many more points",
+   "The tight cluster is more important",
+   "They are 10× further apart in high-D"
+  ],
+  "e": "t-SNE keeps local neighborhoods, not global distances or sizes. Gaps between clusters aren't reliable either."
+ },
+ {
+  "t": "19 – Aggregation",
+  "T": "Dimensionality reduction",
+  "s": "Data Viz 19 – Reducing Data by Aggregation",
+  "q": "t-SNE's perplexity is roughly:",
+  "a": "How many neighbors each point considers",
+  "w": [
+   "The number of output dimensions used",
+   "The number of clusters it should find",
+   "The learning rate of the optimization"
+  ],
+  "e": "Different settings give different maps: try several and trust what persists."
+ },
+ {
+  "t": "19 – Aggregation",
+  "T": "Dimensionality reduction",
+  "s": "Data Viz 19 – Reducing Data by Aggregation",
+  "q": "Compared with t-SNE, UMAP is usually:",
+  "a": "Faster and keeps more global layout",
+  "w": [
+   "Linear like PCA",
+   "Supervised like LDA",
+   "Unable to keep local neighborhoods"
+  ],
+  "e": "Knobs: n_neighbors (local vs global) and min_dist (packing)."
+ },
+ {
+  "t": "19 – Aggregation",
+  "T": "Pitfalls",
+  "s": "Data Viz 19 – Reducing Data by Aggregation",
+  "q": "Anscombe's quartet shows:",
+  "a": "Same statistics, very different data",
+  "w": [
+   "Correlation always implies causation",
+   "PCA is always a lossless reduction",
+   "Box plots always show the full data"
+  ],
+  "e": "Same mean, variance, correlation (0.816) and regression line; always plot the data."
+ },
+ {
+  "t": "19 – Aggregation",
+  "T": "Pitfalls",
+  "s": "Data Viz 19 – Reducing Data by Aggregation",
+  "q": "Country-level data shows more cigarettes ↔ longer life. Concluding that smoking helps individuals is:",
+  "a": "The ecological fallacy",
+  "w": [
+   "Simpson's paradox",
+   "MAUP",
+   "Overplotting"
+  ],
+  "e": "A group-level trend says nothing about individuals (and wealth is a confounder)."
+ },
+ {
+  "t": "19 – Aggregation",
+  "T": "Pitfalls",
+  "s": "Data Viz 19 – Reducing Data by Aggregation",
+  "q": "Berkeley 1973: men admitted more overall, but most departments admitted women at higher rates. This is:",
+  "a": "Simpson's paradox",
+  "w": [
+   "Ecological fallacy",
+   "Anscombe's quartet",
+   "Regression to the mean"
+  ],
+  "e": "Women applied more to departments with low admission rates. A trend in every group can reverse when pooled."
+ },
+ {
+  "t": "19 – Aggregation",
+  "T": "Pitfalls",
+  "s": "Data Viz 19 – Reducing Data by Aggregation",
+  "q": "Median U.S. wage rose overall while falling in every education group. Why?",
+  "a": "More workers moved into higher-paid groups",
+  "w": [
+   "The wage data was filtered by mistake",
+   "Wages were binned too widely to compare",
+   "The chart's scale was logarithmic"
+  ],
+  "e": "Simpson's paradox again: group sizes changed."
+ },
+ {
+  "t": "21 – Tabular Data",
+  "T": "Arrange",
+  "s": "Data Viz 21 – Tabular Data Visualization",
+  "q": "With 2 key attributes, tabular data is naturally arranged as a:",
+  "a": "Matrix",
+  "w": [
+   "List",
+   "Volume",
+   "Recursive subdivision"
+  ],
+  "e": "1 key → list, 2 keys → matrix, 3 keys → volume, many keys → recursive subdivision."
+ },
+ {
+  "t": "21 – Tabular Data",
+  "T": "Arrange",
+  "s": "Data Viz 21 – Tabular Data Visualization",
+  "q": "Many keys arranged by recursive subdivision (like a treemap) is which layout density?",
+  "a": "Space-filling",
+  "w": [
+   "Sparse",
+   "Dense",
+   "Scattered"
+  ],
+  "e": "Arrange choices: express values; separate/order/align; axis orientation (rectilinear/parallel/radial); layout density (dense/space-filling)."
+ },
+ {
+  "t": "21 – Tabular Data",
+  "T": "Arrange",
+  "s": "Data Viz 21 – Tabular Data Visualization",
+  "q": "Parallel coordinates use which axis orientation?",
+  "a": "Parallel",
+  "w": [
+   "Rectilinear",
+   "Radial",
+   "None"
+  ],
+  "e": "Star/radar plots are radial; scatterplots are rectilinear."
+ },
+ {
+  "t": "21 – Tabular Data",
+  "T": "Task → chart",
+  "s": "Data Viz 21 – Tabular Data Visualization",
+  "q": "Task: compare total sales of 4 regions. Best starting chart?",
+  "a": "Sorted bar chart",
+  "w": [
+   "Pie chart",
+   "Line chart",
+   "Scatterplot"
+  ],
+  "e": "Magnitude → sorted bars, dot plot, grouped bars, Isotype."
+ },
+ {
+  "t": "21 – Tabular Data",
+  "T": "Task → chart",
+  "s": "Data Viz 21 – Tabular Data Visualization",
+  "q": "Task: show each energy source's share of the total, with 2–3 parts. Reasonable chart?",
+  "a": "Pie or stacked bar",
+  "w": [
+   "Line chart",
+   "Scatterplot",
+   "Parallel coordinates"
+  ],
+  "e": "Part of whole: stacked bar or sorted bars first; pie only for 2–3 parts; waffle or treemap too."
+ },
+ {
+  "t": "21 – Tabular Data",
+  "T": "Task → chart",
+  "s": "Data Viz 21 – Tabular Data Visualization",
+  "q": "Task: monthly temperature above/below the 1951–1980 average. Best chart?",
+  "a": "Diverging bars",
+  "w": [
+   "Pie chart",
+   "Sequential heatmap",
+   "Stacked area chart"
+  ],
+  "e": "Deviation: diverging bars, diverging color, arrow chart."
+ },
+ {
+  "t": "21 – Tabular Data",
+  "T": "Task → chart",
+  "s": "Data Viz 21 – Tabular Data Visualization",
+  "q": "Task: how did 5 universities' ranks change over 10 years?",
+  "a": "Bump chart",
+  "w": [
+   "Pie chart per year",
+   "Histogram",
+   "Waffle chart"
+  ],
+  "e": "Ranking: sorted bars, bump chart, LineUp, Table Lens."
+ },
+ {
+  "t": "21 – Tabular Data",
+  "T": "Task → chart",
+  "s": "Data Viz 21 – Tabular Data Visualization",
+  "q": "Task: is horsepower related to weight in 400 cars?",
+  "a": "Scatterplot",
+  "w": [
+   "Stacked bar chart",
+   "Pie chart",
+   "Sankey diagram"
+  ],
+  "e": "Correlation: scatterplot, correlation matrix, pair plot, parallel coordinates."
+ },
+ {
+  "t": "21 – Tabular Data",
+  "T": "Task → chart",
+  "s": "Data Viz 21 – Tabular Data Visualization",
+  "q": "Task: CO₂ per person in 2005 vs 2024 for 10 countries. Good chart?",
+  "a": "Arrow chart",
+  "w": [
+   "Pie chart",
+   "Treemap",
+   "Sunburst"
+  ],
+  "e": "Arrow charts show direction and size of change."
+ },
+ {
+  "t": "21 – Tabular Data",
+  "T": "Bar chart rules",
+  "s": "Data Viz 21 – Tabular Data Visualization",
+  "q": "When should you NOT sort bars by value?",
+  "a": "When categories have a natural order (time, age)",
+  "w": [
+   "When there are more than five bars in the chart",
+   "When the values are all very close to each other",
+   "When the bars use more than one color"
+  ],
+  "e": "Otherwise sort by value: 'the order is the message'."
+ },
+ {
+  "t": "21 – Tabular Data",
+  "T": "Bar chart rules",
+  "s": "Data Viz 21 – Tabular Data Visualization",
+  "q": "Why must a bar chart's axis start at 0, but a dot plot's doesn't?",
+  "a": "Bars encode length; dots only position",
+  "w": [
+   "Dots are less accurate than bars are",
+   "Bars use color encoding but dots don't",
+   "Dot plots never have a numeric axis"
+  ],
+  "e": "Cleveland dot plots are as accurate as bars and can zoom in."
+ },
+ {
+  "t": "21 – Tabular Data",
+  "T": "Bar chart rules",
+  "s": "Data Viz 21 – Tabular Data Visualization",
+  "q": "A bar chart of life expectancy starts its axis at 74, so Japan (84.7) looks many times longer-lived than Mexico (75.1). The fix?",
+  "a": "Start the bars at 0 or use a dot plot",
+  "w": [
+   "Sort the bars into alphabetical order",
+   "Add a different color to every bar",
+   "Redraw it as a 3D bar chart instead"
+  ],
+  "e": "Truncated bars exaggerate differences because readers compare lengths. Dot plots can zoom in safely."
+ },
+ {
+  "t": "21 – Tabular Data",
+  "T": "Change over time",
+  "s": "Data Viz 21 – Tabular Data Visualization",
+  "q": "Why shouldn't you draw a line connecting 'male' and 'female' average heights?",
+  "a": "A line implies a trend between categories",
+  "w": [
+   "Lines can't be used to show heights at all",
+   "Bar charts aren't allowed to show averages",
+   "Lines can only ever be used for date values"
+  ],
+  "e": "'The more male a person is, the taller' — nonsense. Use lines for ordered/continuous x like age."
+ },
+ {
+  "t": "21 – Tabular Data",
+  "T": "Change over time",
+  "s": "Data Viz 21 – Tabular Data Visualization",
+  "q": "Cleveland's 'bank to 45°' advice is about:",
+  "a": "Picking an aspect ratio so slopes read well",
+  "w": [
+   "Rotating axis labels by 45 degrees",
+   "Using exactly 45 tick marks on an axis",
+   "Limiting charts to 45 data points"
+  ],
+  "e": "Talbot later found people also use height, and accuracy isn't best exactly at 45°."
+ },
+ {
+  "t": "21 – Tabular Data",
+  "T": "Change over time",
+  "s": "Data Viz 21 – Tabular Data Visualization",
+  "q": "An epidemic that doubles every few days appears as a straight line on:",
+  "a": "A log scale",
+  "w": [
+   "A linear scale",
+   "A stacked area chart",
+   "A pie chart"
+  ],
+  "e": "Multiplicative growth is linear on a log scale. Aligning series at the same event (10th death) helps compare."
+ },
+ {
+  "t": "21 – Tabular Data",
+  "T": "Change over time",
+  "s": "Data Viz 21 – Tabular Data Visualization",
+  "q": "Which shows many time series compactly by folding and layering bands of color?",
+  "a": "Horizon graph",
+  "w": [
+   "Sparkline",
+   "Waterfall chart",
+   "Bump chart"
+  ],
+  "e": "Heer, Kong & Agrawala 2009."
+ },
+ {
+  "t": "21 – Tabular Data",
+  "T": "Change over time",
+  "s": "Data Viz 21 – Tabular Data Visualization",
+  "q": "A connected scatterplot shows:",
+  "a": "Two variables plus time",
+  "w": [
+   "One variable across many categories",
+   "Parts of a whole at one moment",
+   "A ranking that changes over time"
+  ],
+  "e": "Labels are important to show the direction of time."
+ },
+ {
+  "t": "21 – Tabular Data",
+  "T": "Change over time",
+  "s": "Data Viz 21 – Tabular Data Visualization",
+  "q": "Streamgraphs are good for ______ but poor for ______.",
+  "a": "the big picture; exact values",
+  "w": [
+   "exact values; overall trends",
+   "rankings; the overall totals",
+   "one series; many series"
+  ],
+  "e": "Smooth shapes show overall patterns, but stacked layers are hard to read exactly."
+ },
+ {
+  "t": "21 – Tabular Data",
+  "T": "Change over time",
+  "s": "Data Viz 21 – Tabular Data Visualization",
+  "q": "Which shows the evolution of a total through a series of additions and subtractions?",
+  "a": "Waterfall chart",
+  "w": [
+   "Horizon graph",
+   "Calendar heatmap",
+   "Sparkline"
+  ],
+  "e": "Good for part-of-whole changes over events."
+ },
+ {
+  "t": "21 – Tabular Data",
+  "T": "Heatmaps",
+  "s": "Data Viz 21 – Tabular Data Visualization",
+  "q": "Why are heatmaps often combined with clustering?",
+  "a": "Reordering puts similar rows together",
+  "w": [
+   "Clustering adds more colors to the map",
+   "It makes the matrix smaller to draw",
+   "Heatmaps can't be sorted any other way"
+  ],
+  "e": "Eisen 1998 gene expression heatmaps."
+ },
+ {
+  "t": "21 – Tabular Data",
+  "T": "Multi-attribute",
+  "s": "Data Viz 21 – Tabular Data Visualization",
+  "q": "Rough scalability of a scatterplot matrix (SPLOM)?",
+  "a": "About 20 dimensions, 500–1k records",
+  "w": [
+   "About 500 dimensions, 100 records",
+   "Unlimited, as long as you brush",
+   "About 2 dimensions, 1 million records"
+  ],
+  "e": "Brushing is important; aggregation (heatmap cells) helps scale."
+ },
+ {
+  "t": "21 – Tabular Data",
+  "T": "Parallel coordinates",
+  "s": "Data Viz 21 – Tabular Data Visualization",
+  "q": "In parallel coordinates, how do items appear?",
+  "a": "As polylines across all the axes",
+  "w": [
+   "As single points on one axis",
+   "As bars standing on each axis",
+   "As colored cells in a matrix"
+  ],
+  "e": "Each axis is an attribute; each line is a record."
+ },
+ {
+  "t": "21 – Tabular Data",
+  "T": "Parallel coordinates",
+  "s": "Data Viz 21 – Tabular Data Visualization",
+  "q": "Between two adjacent axes, the lines cross at a single point. What correlation is that?",
+  "a": "Strong negative correlation",
+  "w": [
+   "Strong positive correlation",
+   "No correlation",
+   "A categorical relationship"
+  ],
+  "e": "Positive correlation = roughly parallel, straight lines."
+ },
+ {
+  "t": "21 – Tabular Data",
+  "T": "Parallel coordinates",
+  "s": "Data Viz 21 – Tabular Data Visualization",
+  "q": "Which is a key limitation of parallel coordinates?",
+  "a": "Only adjacent axes are easy to compare",
+  "w": [
+   "They can't show any categorical data",
+   "They only work for two attributes",
+   "They need a map underneath to work"
+  ],
+  "e": "Fix: let the user reorder axes, plus brushing."
+ },
+ {
+  "t": "21 – Tabular Data",
+  "T": "Parallel coordinates",
+  "s": "Data Viz 21 – Tabular Data Visualization",
+  "q": "How do you fix overplotting in parallel coordinates with many records?",
+  "a": "Transparency, bundling or sampling",
+  "w": [
+   "Add more axes to spread lines out",
+   "Draw every line much thicker",
+   "Use a rainbow colormap on lines"
+  ],
+  "e": "Hierarchical parallel coordinates draw clusters as bands (mean line + min/max edges)."
+ },
+ {
+  "t": "21 – Tabular Data",
+  "T": "Tables",
+  "s": "Data Viz 21 – Tabular Data Visualization",
+  "q": "Which is a 'better tables' guideline?",
+  "a": "Right-align numbers, same precision",
+  "w": [
+   "Center-align every number in a column",
+   "Use heavy gridlines around every cell",
+   "Put the units inside every single cell"
+  ],
+  "e": "Also lighten gridlines, group columns, units in headers, highlight what matters."
+ },
+ {
+  "t": "21 – Tabular Data",
+  "T": "Distribution",
+  "s": "Data Viz 21 – Tabular Data Visualization",
+  "q": "19 histograms are random normal samples; 1 has 20% of samples with an identical value. Why is it hard to spot?",
+  "a": "Bin size and bandwidth can hide data flaws",
+  "w": [
+   "Histograms can't show normal data at all",
+   "The flaw changes the mean a lot",
+   "It is drawn in a different color than others"
+  ],
+  "e": "Correll et al. 2019, 'Looks Good To Me'."
+ },
+ {
+  "t": "21 – Trees & Graphs",
+  "T": "Graph basics",
+  "s": "Data Viz 21 – Trees & Graphs",
+  "q": "V = {1,2,3,4}, E = {(1,2),(1,3),(2,3),(3,4),(4,1)}. What is the degree of node 1?",
+  "a": "3",
+  "w": [
+   "2",
+   "4",
+   "1"
+  ],
+  "e": "Node 1 connects to 2, 3 and 4."
+ },
+ {
+  "t": "21 – Trees & Graphs",
+  "T": "Graph basics",
+  "s": "Data Viz 21 – Trees & Graphs",
+  "q": "Same graph. What is the degree of node 2?",
+  "a": "2",
+  "w": [
+   "3",
+   "1",
+   "4"
+  ],
+  "e": "Node 2 connects to 1 and 3."
+ },
+ {
+  "t": "21 – Trees & Graphs",
+  "T": "Graph basics",
+  "s": "Data Viz 21 – Trees & Graphs",
+  "q": "How many nonzero entries does the adjacency matrix of that undirected graph (5 edges) have?",
+  "a": "10",
+  "w": [
+   "5",
+   "16",
+   "4"
+  ],
+  "e": "Undirected: each edge appears twice, at (i,j) and (j,i)."
+ },
+ {
+  "t": "21 – Trees & Graphs",
+  "T": "Graph basics",
+  "s": "Data Viz 21 – Trees & Graphs",
+  "q": "A tree is a graph that is:",
+  "a": "Connected and acyclic",
+  "w": [
+   "Directed and weighted",
+   "Fully connected",
+   "Made only of cycles"
+  ],
+  "e": "A rooted tree adds a root; nodes have parents and children; leaves have no children."
+ },
+ {
+  "t": "21 – Trees & Graphs",
+  "T": "Graph basics",
+  "s": "Data Viz 21 – Trees & Graphs",
+  "q": "A node with no children in a rooted tree is a:",
+  "a": "Leaf",
+  "w": [
+   "Root",
+   "Parent",
+   "Hub"
+  ],
+  "e": "Depth = distance from the root."
+ },
+ {
+  "t": "21 – Trees & Graphs",
+  "T": "Tree layouts",
+  "s": "Data Viz 21 – Trees & Graphs",
+  "q": "Which tree layout makes it hardest to read depth accurately?",
+  "a": "Treemap",
+  "w": [
+   "Node-link",
+   "Icicle",
+   "Indented list"
+  ],
+  "e": "Treemaps show size well and the whole tree at once, but depth is hard to read."
+ },
+ {
+  "t": "21 – Trees & Graphs",
+  "T": "Tree layouts",
+  "s": "Data Viz 21 – Trees & Graphs",
+  "q": "Which tree layout requires a lot of scrolling for big trees?",
+  "a": "Indented list",
+  "w": [
+   "Treemap",
+   "Sunburst",
+   "Radial node-link"
+  ],
+  "e": "Breadth and depth compete for vertical space."
+ },
+ {
+  "t": "21 – Trees & Graphs",
+  "T": "Tree layouts",
+  "s": "Data Viz 21 – Trees & Graphs",
+  "q": "Icicle plots and sunbursts are which kind of tree layout?",
+  "a": "Layered (adjacency)",
+  "w": [
+   "Enclosure",
+   "Indentation",
+   "Force-directed"
+  ],
+  "e": "Structure is shown by layering, adjacency and alignment."
+ },
+ {
+  "t": "21 – Trees & Graphs",
+  "T": "Tree layouts",
+  "s": "Data Viz 21 – Trees & Graphs",
+  "q": "Task: find which files take the most disk space in a folder tree. Best layout?",
+  "a": "Treemap",
+  "w": [
+   "Indented list",
+   "Node-link tree",
+   "Adjacency matrix"
+  ],
+  "e": "Area = size makes big items jump out (WinDirStat works this way)."
+ },
+ {
+  "t": "21 – Trees & Graphs",
+  "T": "Tree layouts",
+  "s": "Data Viz 21 – Trees & Graphs",
+  "q": "What's the main scale problem with node-link trees?",
+  "a": "Breadth grows exponentially; space runs out",
+  "w": [
+   "They have no way to show the depth of a node",
+   "Their edges always cross each other somewhere",
+   "They need a color encoding in order to work"
+  ],
+  "e": "Fixes: scrolling/panning, filtering or DOI zooming, hyperbolic layout."
+ },
+ {
+  "t": "21 – Trees & Graphs",
+  "T": "Reingold-Tilford",
+  "s": "Data Viz 21 – Trees & Graphs",
+  "q": "How does Reingold-Tilford lay out a tree?",
+  "a": "Bottom-up: pack subtrees, center parents",
+  "w": [
+   "Top-down, placing children at random",
+   "With springs and repulsion between nodes",
+   "By nesting rectangles inside each other"
+  ],
+  "e": "Goals: clear depth levels, no edge crossings, identical subtrees drawn the same, compact."
+ },
+ {
+  "t": "21 – Trees & Graphs",
+  "T": "Sugiyama",
+  "s": "Data Viz 21 – Trees & Graphs",
+  "q": "Sugiyama layered layout is best for graphs that:",
+  "a": "Have a natural top-down order (DAGs)",
+  "w": [
+   "Have no direction on any edge at all",
+   "Are extremely dense, almost complete",
+   "Are complete graphs with every edge"
+  ],
+  "e": "Readable flow, but depth isn't strictly encoded and it's hard to implement (use Graphviz dot)."
+ },
+ {
+  "t": "21 – Trees & Graphs",
+  "T": "Force-directed",
+  "s": "Data Viz 21 – Trees & Graphs",
+  "q": "In a force-directed layout, edges act like ______ and nodes like ______.",
+  "a": "springs; repelling particles",
+  "w": [
+   "magnets; springs",
+   "springs; attracting masses",
+   "walls; springs"
+  ],
+  "e": "All node pairs repel; only connected nodes attract."
+ },
+ {
+  "t": "21 – Trees & Graphs",
+  "T": "Force-directed",
+  "s": "Data Viz 21 – Trees & Graphs",
+  "q": "Repulsion f = C_R·m₁·m₂ / d². If two nodes move twice as far apart, the repulsive force becomes:",
+  "a": "1/4 as strong",
+  "w": [
+   "1/2 as strong",
+   "2× as strong",
+   "4× as strong"
+  ],
+  "e": "Inverse square: (1/2)² = 1/4."
+ },
+ {
+  "t": "21 – Trees & Graphs",
+  "T": "Force-directed",
+  "s": "Data Viz 21 – Trees & Graphs",
+  "q": "Attraction f = C_A·(d − L). C_A = 0.5, rest length L = 20, d = 30. What's the force?",
+  "a": "5",
+  "w": [
+   "15",
+   "10",
+   "25"
+  ],
+  "e": "0.5 × (30 − 20) = 5 (Hooke's law)."
+ },
+ {
+  "t": "21 – Trees & Graphs",
+  "T": "Force-directed",
+  "s": "Data Viz 21 – Trees & Graphs",
+  "q": "Attraction f = C_A·(d − L). What happens when d < L?",
+  "a": "It turns negative and pushes them apart",
+  "w": [
+   "The force becomes exactly zero",
+   "The nodes attract each other more",
+   "The edge is removed from the graph"
+  ],
+  "e": "The spring wants to return to its rest length."
+ },
+ {
+  "t": "21 – Trees & Graphs",
+  "T": "Force-directed",
+  "s": "Data Viz 21 – Trees & Graphs",
+  "q": "The naive repulsion step costs O(n²). How can it be reduced to O(n log n)?",
+  "a": "Barnes–Hut (quadtree)",
+  "w": [
+   "Simulated annealing",
+   "Edge bundling",
+   "Sorting the nodes"
+  ],
+  "e": "Far groups of nodes are treated as one mass."
+ },
+ {
+  "t": "21 – Trees & Graphs",
+  "T": "Force-directed",
+  "s": "Data Viz 21 – Trees & Graphs",
+  "q": "Force-directed layouts can get stuck in a local minimum. A common fix:",
+  "a": "Simulated annealing",
+  "w": [
+   "A Barnes–Hut quadtree",
+   "Removing all repulsion",
+   "An adjacency matrix"
+  ],
+  "e": "Initializing from a spanning tree layout also helps."
+ },
+ {
+  "t": "21 – Trees & Graphs",
+  "T": "Force-directed",
+  "s": "Data Viz 21 – Trees & Graphs",
+  "q": "Force-directed layouts work poorly on:",
+  "a": "Dense, highly connected graphs",
+  "w": [
+   "Small, sparse graphs",
+   "Trees with a single root",
+   "Graphs with a few clusters"
+  ],
+  "e": "Low-diameter graphs collapse into a hairball."
+ },
+ {
+  "t": "21 – Trees & Graphs",
+  "T": "Node-link vs matrix",
+  "s": "Data Viz 21 – Trees & Graphs",
+  "q": "Which is better for a large, dense graph and questions about who connects to whom?",
+  "a": "Adjacency matrix",
+  "w": [
+   "Node-link diagram",
+   "Indented list",
+   "Sankey diagram"
+  ],
+  "e": "Matrices scale visually and show clusters as blocks — if rows are well ordered."
+ },
+ {
+  "t": "21 – Trees & Graphs",
+  "T": "Node-link vs matrix",
+  "s": "Data Viz 21 – Trees & Graphs",
+  "q": "Which is better for following paths in a small sparse graph?",
+  "a": "Node-link diagram",
+  "w": [
+   "Adjacency matrix",
+   "Treemap",
+   "Chord diagram"
+  ],
+  "e": "Paths are hard to trace in a matrix."
+ },
+ {
+  "t": "21 – Trees & Graphs",
+  "T": "Node-link vs matrix",
+  "s": "Data Viz 21 – Trees & Graphs",
+  "q": "An adjacency matrix in random order shows no pattern. What fixes it?",
+  "a": "Reorder rows and columns by clustering",
+  "w": [
+   "Add more colors to the filled cells",
+   "Switch the cell colors to a log scale",
+   "Remove the diagonal from the matrix"
+  ],
+  "e": "Communities then appear as blocks on the diagonal."
+ },
+ {
+  "t": "21 – Trees & Graphs",
+  "T": "Node-link vs matrix",
+  "s": "Data Viz 21 – Trees & Graphs",
+  "q": "NodeTrix combines:",
+  "a": "Matrices for dense parts, joined by links",
+  "w": [
+   "Treemaps nested inside of pie charts",
+   "Sankey diagrams with chord diagrams",
+   "Force-directed layouts drawn in 3D"
+  ],
+  "e": "A hybrid that gets the strengths of both."
+ },
+ {
+  "t": "21 – Trees & Graphs",
+  "T": "Other graph views",
+  "s": "Data Viz 21 – Trees & Graphs",
+  "q": "Edge bundling helps show edge patterns, but makes it hard to:",
+  "a": "Trace a single edge",
+  "w": [
+   "See clusters",
+   "Draw large graphs",
+   "Use a hierarchy"
+  ],
+  "e": "Hierarchical bundling routes edges through the tree; force-directed bundling doesn't need a hierarchy."
+ },
+ {
+  "t": "21 – Trees & Graphs",
+  "T": "Other graph views",
+  "s": "Data Viz 21 – Trees & Graphs",
+  "q": "Which shows flow quantities from sources to uses, with link width = amount?",
+  "a": "Sankey diagram",
+  "w": [
+   "Arc diagram",
+   "Treemap",
+   "Adjacency matrix"
+  ],
+  "e": "Example: U.S. energy flows. Chord diagrams show flows between a few groups."
+ },
+ {
+  "t": "21 – Trees & Graphs",
+  "T": "Other graph views",
+  "s": "Data Viz 21 – Trees & Graphs",
+  "q": "PivotGraph lays out a network by:",
+  "a": "Grouping nodes by two attributes on a grid",
+  "w": [
+   "Running a force simulation until stable",
+   "Drawing the whole network in 3D space",
+   "Bundling all the edges through a tree"
+  ],
+  "e": "Attribute-driven layout + aggregation."
+ },
+ {
+  "t": "21 – Trees & Graphs",
+  "T": "Other graph views",
+  "s": "Data Viz 21 – Trees & Graphs",
+  "q": "Motif glyphs simplify a graph by replacing:",
+  "a": "Common patterns like fans and cliques",
+  "w": [
+   "Every node with a small bar chart",
+   "Every edge with a colored square",
+   "The whole layout with a matrix"
+  ],
+  "e": "Dunne & Shneiderman 2013."
+ }
+]

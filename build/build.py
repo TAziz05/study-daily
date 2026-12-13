@@ -3,7 +3,7 @@
 Run:  python3 build/build.py
 Each source file in data/src/ is a JSON list of
   {t: topic, s: source, q: question, a: answer, w: [3 wrong], e: explanation}
-File prefix decides the subject: phil_, dm_, dv_, jp_.
+File prefix decides the subject: dv_ (Data Viz), jp_ (Japanese).
 Generated on top of that (Japanese):
   kanji      from build/kanji_data.txt
   vocabulary from build/vocab_*.txt
@@ -17,7 +17,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, os.path.join(ROOT, "build"))
 import katakana  # noqa: E402
 
-SUBJECT_BY_PREFIX = {"phil": "philosophy", "dm": "datamining", "dv": "dataviz", "jp": "japanese"}
+SUBJECT_BY_PREFIX = {"dv": "dataviz", "jp": "japanese"}
 BOOKS = {"G1": "Genki I", "G2": "Genki II", "Q1": "Quartet I"}
 DM_LESSONS = {2: "Statistical Principles", 3: "Word Embeddings", 4: "Distances", 5: "Nearest Neighbor Search (ANN & HNSW)",
               6: "Jaccard Similarity & MinHash", 7: "LSH & Distribution Distances", 8: "Hierarchical & Density Clustering",
@@ -186,6 +186,8 @@ def annotate(subj, q):
         q["L"], q["T"] = f"L{n} – {DM_LESSONS.get(n, '')}".rstrip(" –"), m.group(2)
     elif subj == "dataviz":
         q["L"] = t
+        m = re.match(r"^(\d+)", t)
+        q["g"] = "Final exam prep" if not m else ("Before the midterm" if int(m.group(1)) <= 12 else "After the midterm")
     elif subj == "philosophy":
         if s.startswith("Lecture:"):
             q["g"], q["L"], q["T"] = "Lecture slides", re.sub(r"\s*\(.*$", "", s).replace("Lecture: ", "Lecture – "), t
@@ -206,6 +208,8 @@ def lesson_order(subj, qs):
             return (gi, n)
         if subj == "philosophy":
             return (0 if g == "Lecture slides" else 1, L)
+        if subj == "dataviz" and g == "Final exam prep":
+            return (-1, "0" if L.startswith("Midterm") else "1")
         m = re.match(r"^L?(\d+)", L)
         return (int(m.group(1)) if m else 999, L)
     out = []

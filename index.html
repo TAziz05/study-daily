@@ -7,10 +7,10 @@
 <meta name="theme-color" content="#f6f1e7">
 <link rel="icon" type="image/png" href="favicon.png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
-<meta name="description" content="A daily study quiz: Philosophy, Data Mining, Data Visualization, and Japanese grammar, kanji, vocab and katakana.">
+<meta name="description" content="A daily study quiz for Japanese and Data Visualization, with a Finals Run, a practice exam and a collection.">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Study Daily">
-<meta property="og:description" content="One question from every class, every day.">
+<meta property="og:description" content="Pick a class, answer a few questions a day, and run the Finals Run.">
 <meta property="og:url" content="https://taziz05.github.io/study-daily/">
 <meta property="og:image" content="https://taziz05.github.io/study-daily/preview.png">
 <meta property="og:image:width" content="1200">
@@ -42,6 +42,7 @@
   --philosophy:#8f93ff; --datamining:#43c4ae; --dataviz:#f0a640; --japanese:#ff7a66;
   --shadow:0 1px 2px rgba(0,0,0,.3),0 8px 28px rgba(0,0,0,.25);
 }
+[hidden]{display:none!important}
 *{box-sizing:border-box}
 html,body{margin:0}
 body{background:var(--bg);color:var(--ink);font:16px/1.55 "IBM Plex Sans","Noto Sans JP",system-ui,sans-serif;-webkit-font-smoothing:antialiased;min-height:100vh}
@@ -128,7 +129,38 @@ footer .credit{display:inline-block;margin-top:8px;opacity:.85}
 footer button{background:none;border:0;color:inherit;text-decoration:underline;cursor:pointer;font:inherit}
 .toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:10px 16px;border-radius:10px;font-size:14px;opacity:0;transition:opacity .2s;pointer-events:none}
 .toast.show{opacity:1}
+.classbar{display:flex;align-items:center;gap:10px;margin:-6px 0 14px}
+.classbar .subj{flex:1}
+.home-grid{display:grid;gap:12px}
+.classcard{display:block;width:100%;text-align:left;border:1.5px solid var(--line);border-radius:18px;background:var(--surface);padding:18px;cursor:pointer;font:inherit;color:var(--ink);box-shadow:var(--shadow)}
+.classcard:hover{border-color:var(--c)}
+.classcard h2{font-family:Fraunces,"Noto Sans JP",Georgia,serif;margin:6px 0 4px;font-size:24px}
+.classcard .meta{color:var(--muted);font-size:14px}
+.classcard .today{margin-top:10px;font-weight:600;font-size:14px;color:var(--c)}
+.hud{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:12px}
+.hearts{font-size:20px;letter-spacing:2px}
+.hearts .lost{opacity:.22;filter:grayscale(1)}
+.stage-track{display:flex;gap:6px;margin:10px 0 4px}
+.stage-track span{flex:1;height:8px;border-radius:4px;background:var(--surface-2)}
+.stage-track span.done{background:var(--good)} .stage-track span.cur{background:var(--c)}
+.items{display:flex;gap:8px;margin-left:auto}
+.stamps{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px}
+.stamp{border:1.5px solid var(--line);border-radius:14px;padding:12px;background:var(--surface)}
+.stamp .medal{font-size:26px;line-height:1}
+.stamp .medal.none{filter:grayscale(1);opacity:.25}
+.stamp .ln{font-weight:600;font-size:14px;margin-top:6px}
+.stamp .n{color:var(--muted);font-size:12px}
+.badges{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px}
+.badge-card{border:1.5px solid var(--line);border-radius:14px;padding:12px;background:var(--surface);text-align:center}
+.badge-card .b{font-size:30px}
+.badge-card.locked .b{filter:grayscale(1);opacity:.25}
+.badge-card .bn{font-weight:600;font-size:14px;margin-top:4px}
+.badge-card .bd{color:var(--muted);font-size:12px}
+.modecard{margin-bottom:12px}
+.modecard h3{font-family:Fraunces,Georgia,serif;margin:4px 0 6px;font-size:21px}
+.breakdown .srow{padding:9px 12px}
 @media (max-width:480px){
+  nav.tabs button{font-size:13px;padding:8px 2px}
   .question{font-size:19px}
   .card{padding:18px}
   .stats{grid-template-columns:repeat(3,minmax(0,1fr))}
@@ -146,14 +178,16 @@ footer button{background:none;border:0;color:inherit;text-decoration:underline;c
       <p id="dateLine"></p>
       </div>
     </div>
-    <div class="streak" title="Days in a row you finished your daily set"><span class="flame">🔥</span><span id="streakNum">0</span></div>
+    <div class="streak" title="Days in a row you finished a daily set"><span class="flame">🔥</span><span id="streakNum">0</span></div>
   </header>
 
-  <nav class="tabs" role="tablist">
+  <div class="classbar" id="classbar" hidden></div>
+  <nav class="tabs" role="tablist" id="tabs" hidden>
     <button role="tab" data-tab="today" aria-selected="true">Today</button>
     <button role="tab" data-tab="review">Review<span class="badge" id="reviewBadge" hidden></span></button>
     <button role="tab" data-tab="practice">Practice</button>
-    <button role="tab" data-tab="stats">Stats</button>
+    <button role="tab" data-tab="run">Run</button>
+    <button role="tab" data-tab="progress">Progress</button>
   </nav>
 
   <main id="view"></main>
@@ -169,38 +203,73 @@ footer button{background:none;border:0;color:inherit;text-decoration:underline;c
 <script>
 (() => {
 "use strict";
-const SUBJECTS = [
-  {key:"philosophy", name:"Philosophy", short:"Phil"},
-  {key:"datamining", name:"Data Mining", short:"DM"},
-  {key:"dataviz",    name:"Data Visualization", short:"Viz"},
-  {key:"japanese",   name:"Japanese", short:"日本語"},
-];
 const BANK = window.QUESTION_BANK || {};
-// Daily slots: one question per class, and four for Japanese (grammar, kanji, vocab, katakana)
-const SLOTS = [
-  {key:"philosophy", subject:"philosophy", name:"Philosophy", mark:"P"},
-  {key:"datamining", subject:"datamining", name:"Data Mining", mark:"D"},
-  {key:"dataviz",    subject:"dataviz",    name:"Data Visualization", mark:"V"},
-  {key:"jp-grammar", subject:"japanese", kind:"grammar", name:"Japanese · Grammar", mark:"文"},
-  {key:"jp-kanji",   subject:"japanese", kind:"kanji",   name:"Japanese · Kanji", mark:"漢"},
-  {key:"jp-vocab",   subject:"japanese", kind:"vocab",   name:"Japanese · Vocabulary", mark:"語"},
-  {key:"jp-kana",    subject:"japanese", kind:"kana",    name:"Japanese · Katakana", mark:"カ"},
+const LESSONS = window.LESSONS || {};
+const isPost = q => q.g === "After the midterm";
+const isPre = q => q.g === "Before the midterm";
+const isL = name => q => q.L === name;
+// Lessons not yet covered in class stay in Practice but are left out of the daily quiz and runs
+const DAILY_MAX_LESSON = {"Quartet I": 2};
+function inDaily(q){
+  const max = DAILY_MAX_LESSON[q.g]; if (!max) return true;
+  const m = /L(\d+)$/.exec(q.L || ""); return !m || +m[1] <= max;
+}
+const kind = k => q => q.k === k;
+
+const CLASSES = [
+  {key:"japanese", name:"Japanese", short:"日本語", blurb:"Genki I & II, Quartet I · grammar, kanji, vocab, katakana",
+   slots:[
+     {key:"jp-grammar", name:"Grammar", mark:"文", f:kind("grammar")},
+     {key:"jp-kanji",   name:"Kanji", mark:"漢", f:kind("kanji")},
+     {key:"jp-vocab",   name:"Vocabulary", mark:"語", f:kind("vocab")},
+     {key:"jp-kana",    name:"Katakana", mark:"カ", f:kind("kana")},
+   ],
+   run:[
+     {name:"Katakana", n:4, f:kind("kana")},
+     {name:"Vocabulary", n:4, f:kind("vocab")},
+     {name:"Kanji", n:4, f:kind("kanji")},
+     {name:"Grammar", n:4, f:kind("grammar")},
+     {name:"Final boss: everything", n:5, f:()=>true},
+   ]},
+  {key:"dataviz", name:"Data Visualization", short:"Viz", blurb:"Final: whole semester, weighted toward after the midterm",
+   slots:[
+     {key:"dv-mid",  name:"Midterm review", mark:"M", f:isL("Midterm Review")},
+     {key:"dv-d3",   name:"D3 & Vega-Lite", mark:"D3", f:isL("D3 & Vega-Lite")},
+     {key:"dv-post1",name:"After the midterm", mark:"A", f:isPost},
+     {key:"dv-post2",name:"After the midterm", mark:"A", f:isPost},
+     {key:"dv-pre",  name:"Before the midterm", mark:"B", f:isPre},
+   ],
+   run:[
+     {name:"Before the midterm", n:4, f:isPre},
+     {name:"Midterm review", n:4, f:isL("Midterm Review")},
+     {name:"D3 & Vega-Lite", n:4, f:isL("D3 & Vega-Lite")},
+     {name:"Tasks, critique, views, filtering", n:4, f:q => isPost(q) && /^1[5-8]/.test(q.L)},
+     {name:"Final boss: aggregation, tables, graphs", n:5, f:q => isPost(q) && /^(19|21)/.test(q.L)},
+   ],
+   // 30 questions, ~1/3 before the midterm (half of that straight from the midterm), ~2/3 after
+   exam:[
+     {f:isL("Midterm Review"), n:5}, {f:isPre, n:5}, {f:isL("D3 & Vega-Lite"), n:3},
+     {f:isL("15 – Tasks, Design & Evaluation"), n:3}, {f:isL("16 – Critiquing a Vis"), n:2},
+     {f:isL("17 – Views"), n:3}, {f:isL("18 – Filtering"), n:3}, {f:isL("19 – Aggregation"), n:3},
+     {f:isL("21 – Tabular Data"), n:2}, {f:isL("21 – Trees & Graphs"), n:1},
+   ]},
 ];
 const BY_ID = {};
-for (const s of SUBJECTS) for (const q of (BANK[s.key]||[])) { q.subject = s.key; BY_ID[q.id] = q; }
+for (const c of CLASSES) for (const q of (BANK[c.key]||[])) { q.subject = c.key; BY_ID[q.id] = q; }
+const cls = k => CLASSES.find(c => c.key === k);
 const STORE_KEY = "studyDaily.v1";
 const REVIEW_STEPS = [1, 3, 7, 16]; // days; clears after the last step
 
 // ---------- storage ----------
-function blank(){ return {days:{}, log:{}, review:{}, theme:null}; }
+function blank(){ return {days:{}, log:{}, review:{}, theme:null, cls:null, qs:{}, runs:{}, badges:{}, exams:{}}; }
 function load(){ try { return Object.assign(blank(), JSON.parse(localStorage.getItem(STORE_KEY)) || {}); } catch(e){ return blank(); } }
 let state = load();
-// Questions that were reworded keep your review schedule and history under their new IDs
+function save(){ try { localStorage.setItem(STORE_KEY, JSON.stringify(state)); } catch(e){} }
 (() => { const A = window.ID_ALIASES || {}; let changed = false;
   for (const [o, n] of Object.entries(A)) if (state.review[o]) { if (!state.review[n]) state.review[n] = state.review[o]; delete state.review[o]; changed = true; }
   for (const d of Object.values(state.days)) for (const k of Object.keys(d.q || {})) if (A[d.q[k]]) { d.q[k] = A[d.q[k]]; changed = true; }
   if (changed) save(); })();
-function save(){ try { localStorage.setItem(STORE_KEY, JSON.stringify(state)); } catch(e){} }
+if (state.cls && !cls(state.cls)) state.cls = null;
 
 // ---------- dates ----------
 function dkey(d=new Date()){ const z=n=>String(n).padStart(2,"0"); return `${d.getFullYear()}-${z(d.getMonth()+1)}-${z(d.getDate())}`; }
@@ -213,43 +282,39 @@ function hash(str){ let h=2166136261; for (let i=0;i<str.length;i++){ h^=str.cha
 function rng(seed){ let a=seed>>>0; return ()=>{ a|=0; a=a+0x6D2B79F5|0; let t=Math.imul(a^a>>>15,1|a); t=t+Math.imul(t^t>>>7,61|t)^t; return ((t^t>>>14)>>>0)/4294967296; }; }
 function shuffled(arr, seed){ const r=rng(seed), a=arr.slice(); for(let i=a.length-1;i>0;i--){const j=Math.floor(r()*(i+1)); [a[i],a[j]]=[a[j],a[i]];} return a; }
 function choicesFor(q, salt=""){ return shuffled([q.a, ...q.w], hash(q.id+salt)); }
+const pool = (c, f) => (BANK[c.key] || []).filter(inDaily).filter(f);
+function pick(c, f, n, seed, avoid=new Set()){
+  const ids = shuffled(pool(c, f).map(q=>q.id).sort(), seed).filter(id => !avoid.has(id));
+  const out = ids.slice(0, n); out.forEach(id => avoid.add(id)); return out;
+}
 
 // ---------- daily selection ----------
-// Lessons not yet covered in class stay in Practice but are left out of the daily quiz
-const DAILY_MAX_LESSON = {"Quartet I": 2};
-function inDaily(q){
-  const max = DAILY_MAX_LESSON[q.g]; if (!max) return true;
-  const m = /L(\d+)$/.exec(q.L || ""); return !m || +m[1] <= max;
-}
-function slotPool(slot){
-  const qs = (BANK[slot.subject] || []).filter(inDaily);
-  return slot.kind ? qs.filter(q => q.k === slot.kind) : qs;
-}
 function seenInDaily(){ const s=new Set(); for (const d of Object.values(state.days)) for (const id of Object.values(d.q||{})) s.add(id); return s; }
-function dailyQuestion(key, day=TODAY){
+function todayRec(){ state.days[TODAY] = state.days[TODAY] || {q:{}, r:{}}; return state.days[TODAY]; }
+function dailyQuestion(c, slot, day=TODAY){
   const rec = state.days[day];
-  if (rec && rec.q && rec.q[key] && BY_ID[rec.q[key]]) return BY_ID[rec.q[key]];
-  const slot = SLOTS.find(x => x.key === key); if (!slot) return null;
-  const pool = slotPool(slot);
-  if (!pool.length) return null;
-  const order = shuffled(pool.map(q=>q.id).sort(), hash("order:"+key));
+  if (rec && rec.q && rec.q[slot.key] && BY_ID[rec.q[slot.key]]) return BY_ID[rec.q[slot.key]];
+  const p = pool(c, slot.f); if (!p.length) return null;
+  const order = shuffled(p.map(q=>q.id).sort(), hash("order:"+slot.key));
   const seen = seenInDaily();
   const start = dayNum(day) % order.length;
-  let pick = order[start];
-  for (let i=0;i<order.length;i++){ const id=order[(start+i)%order.length]; if(!seen.has(id)){ pick=id; break; } }
+  let id = order[start];
+  for (let i=0;i<order.length;i++){ const x=order[(start+i)%order.length]; if(!seen.has(x)){ id=x; break; } }
   state.days[day] = state.days[day] || {q:{}, r:{}};
-  state.days[day].q[key] = pick; save();
-  return BY_ID[pick];
+  state.days[day].q[slot.key] = id; save();
+  return BY_ID[id];
 }
-function todayRec(){ state.days[TODAY] = state.days[TODAY] || {q:{}, r:{}}; return state.days[TODAY]; }
-function activeSlots(){ return SLOTS.filter(s => slotPool(s).length); }
-// Older days used one "japanese" slot; drop today's unanswered leftovers so they don't block the streak
-(() => { const r = state.days[TODAY]; if (!r || !r.q) return; for (const k of Object.keys(r.q)) if (!SLOTS.some(s => s.key === k) && !(r.r && k in r.r)) delete r.q[k]; })();
+const activeSlots = c => c.slots.filter(s => pool(c, s.f).length);
+const classDone = (c, rec) => { const ks = activeSlots(c).map(s=>s.key); return ks.length && ks.every(k => rec && rec.r && k in rec.r); };
+// Drop today's unanswered leftovers from old slots so they don't hang around
+(() => { const r = state.days[TODAY]; if (!r || !r.q) return; const all = new Set(CLASSES.flatMap(c=>c.slots.map(s=>s.key)));
+  for (const k of Object.keys(r.q)) if (!all.has(k) && !(r.r && k in r.r)) delete r.q[k]; })();
 
 // ---------- recording answers ----------
 function record(q, correct, mode){
   const L = state.log[q.subject] = state.log[q.subject] || {n:0, c:0};
   L.n++; if (correct) L.c++;
+  const s = state.qs[q.id] = state.qs[q.id] || [0,0]; s[1]++; if (correct) s[0]++;
   const rv = state.review[q.id];
   if (!correct) state.review[q.id] = {step:0, due:addDays(TODAY, REVIEW_STEPS[0])};
   else if (rv && mode === "review") {
@@ -259,24 +324,44 @@ function record(q, correct, mode){
   }
   save();
 }
-function dueReviews(){ return Object.entries(state.review).filter(([id,r]) => BY_ID[id] && r.due <= TODAY).map(([id]) => BY_ID[id]); }
+// Mastered: answered right at least twice and not waiting in Review
+const mastered = id => { const s = state.qs[id]; return s && s[0] >= 2 && !state.review[id]; };
+function dueReviews(c){ return Object.entries(state.review).filter(([id,r]) => BY_ID[id] && r.due <= TODAY && (!c || BY_ID[id].subject === c.key)).map(([id]) => BY_ID[id]); }
 
 function streak(){
   const done = d => { const r=state.days[d]; if (!r || !r.r) return false;
-    const keys = d === TODAY ? activeSlots().map(s => s.key) : Object.keys(r.q || {});
-    return keys.length > 0 && keys.every(k => k in r.r); };
+    if (CLASSES.some(c => classDone(c, r))) return true;
+    if (d === TODAY) return false;
+    const keys = Object.keys(r.q || {}); return keys.length > 0 && keys.every(k => k in r.r); };
   let n=0, d=TODAY;
   if (!done(d)) d = addDays(d,-1);
   while (done(d)) { n++; d = addDays(d,-1); }
   return n;
 }
 
+// ---------- badges ----------
+const BADGES = [
+  {id:"first-run", icon:"🎒", name:"First run", desc:"Finish a Finals Run (win or lose)"},
+  {id:"champ", icon:"🏆", name:"Finals Champion", desc:"Clear all five stages of a Finals Run"},
+  {id:"flawless", icon:"💎", name:"Flawless", desc:"Clear a Finals Run without a single miss"},
+  {id:"no-items", icon:"🧘", name:"No help needed", desc:"Clear a Finals Run without using 50/50 or Skip"},
+  {id:"champ5", icon:"👑", name:"Five-time Champion", desc:"Clear a Finals Run 5 times"},
+  {id:"exam", icon:"📝", name:"Exam taker", desc:"Finish a practice exam"},
+  {id:"exam90", icon:"🎓", name:"A range", desc:"Score 90%+ on a practice exam"},
+  {id:"gold", icon:"🥇", name:"Gold stamp", desc:"Master every question in one lesson"},
+  {id:"streak7", icon:"🔥", name:"Week streak", desc:"Finish a daily set 7 days in a row"},
+];
+function award(c, id){
+  const b = state.badges[c.key] = state.badges[c.key] || {};
+  if (b[id]) return false; b[id] = TODAY; save();
+  const d = BADGES.find(x => x.id === id); toast(`Badge unlocked: ${d.icon} ${d.name}`); return true;
+}
+
 // ---------- UI helpers ----------
 const $ = s => document.querySelector(s);
 const view = $("#view");
 const esc = s => String(s).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
-const subj = k => SUBJECTS.find(s => s.key === k);
-function toast(msg){ const t=$("#toast"); t.textContent=msg; t.classList.add("show"); clearTimeout(toast._t); toast._t=setTimeout(()=>t.classList.remove("show"),1800); }
+function toast(msg){ const t=$("#toast"); t.textContent=msg; t.classList.add("show"); clearTimeout(toast._t); toast._t=setTimeout(()=>t.classList.remove("show"),2200); }
 const hasJa = s => /[぀-ヿ一-龯]/.test(s);
 
 // Before answering, show only the lesson so the topic name can't give the answer away
@@ -285,14 +370,15 @@ function topicBefore(q){
   if (q.k) return `${q.L} · ${({grammar:"Grammar", kanji:"Kanji", vocab:"Vocabulary"})[q.k]}`;
   return q.L || q.t;
 }
-function questionCard(q, {stepsHtml="", mode, onDone, answered=null, salt=""}){
-  const s = subj(q.subject);
+// opts: mode, onDone, answered, salt, stepsHtml, hide (choices to hide for 50/50), quiet (no feedback; exam mode)
+function questionCard(q, {stepsHtml="", mode, onDone, answered=null, salt="", quiet=false}){
+  const c = cls(q.subject);
   const opts = choicesFor(q, salt);
   const el = document.createElement("div");
   el.className = "card" + (q.subject==="japanese" ? " jp" : "");
   el.style.setProperty("--c", `var(--${q.subject})`);
   el.innerHTML = `${stepsHtml}
-    <div class="subj"><span class="dot"></span>${esc(s.name)}</div>
+    <div class="subj"><span class="dot"></span>${esc(c.name)}</div>
     <div class="topic">${esc(answered !== null ? q.t : topicBefore(q))}</div>
     <div class="question" ${hasJa(q.q)?'lang="ja"':''}>${esc(q.q)}</div>
     <div class="choices">${opts.map((o,i)=>`<button class="choice" data-v="${esc(o)}" ${hasJa(o)?'lang="ja"':''}><span class="key">${"ABCD"[i]}</span><span>${esc(o)}</span></button>`).join("")}</div>
@@ -310,70 +396,86 @@ function questionCard(q, {stepsHtml="", mode, onDone, answered=null, salt=""}){
       <div class="actions"></div>`;
     return ok;
   }
-  if (answered !== null) { reveal(answered); }
+  if (answered !== null) reveal(answered);
   btns.forEach(b => b.addEventListener("click", () => {
-    const ok = reveal(b.dataset.v);
+    const v = b.dataset.v, ok = v === q.a;
+    if (quiet) { btns.forEach(x => { x.disabled = true; if (x !== b) x.classList.add("dim"); }); b.style.borderColor = "var(--c)"; el.querySelector(".fb").innerHTML = `<div class="actions"></div>`; }
+    else reveal(v);
     record(q, ok, mode);
-    onDone && onDone(ok, b.dataset.v, el.querySelector(".actions"));
+    onDone && onDone(ok, v, el.querySelector(".actions"));
   }));
-  // keyboard 1-4 / a-d
-  el.tabIndex = -1;
+  el.fiftyFifty = () => { const wrong = btns.filter(b => b.dataset.v !== q.a && !b.disabled); shuffled(wrong, Date.now()).slice(0,2).forEach(b => { b.disabled = true; b.classList.add("dim"); }); };
   return el;
 }
 document.addEventListener("keydown", e => {
   if (e.target.matches("input,textarea,select")) return;
   const map = {"1":0,"2":1,"3":2,"4":3,"a":0,"b":1,"c":2,"d":3};
-  const btns = [...document.querySelectorAll(".choice:not([disabled])")];
-  if (e.key in map && btns[map[e.key]]) { btns[map[e.key]].click(); return; }
+  const all = [...document.querySelectorAll(".choice")];
+  if (e.key in map && all[map[e.key]] && !all[map[e.key]].disabled) { all[map[e.key]].click(); return; }
   if (e.key === "Enter") { const n = document.querySelector(".actions .btn:not(.ghost)"); n && n.click(); }
 });
 
-// ---------- views ----------
+// ---------- navigation ----------
 let tab = "today";
+const C = () => cls(state.cls);
 function setTab(t){ tab=t; document.querySelectorAll("nav.tabs button").forEach(b=>b.setAttribute("aria-selected", b.dataset.tab===t)); render(); window.scrollTo({top:0}); }
 document.querySelectorAll("nav.tabs button").forEach(b => b.addEventListener("click", () => setTab(b.dataset.tab)));
-
-function stepsBar(slots, rec, currentKey){
-  return `<div class="steps">${slots.map(s=>`<span class="step ${s.key in rec.r ? "done" : (s.key===currentKey?"current":"")}" style="--c:var(--${s.subject})"></span>`).join("")}</div>`;
+function chooseClass(k){ state.cls = k; save(); practice = {lesson:"all", topic:"all", queue:[], stats:{n:0,c:0}}; run = null; exam = null; tab = "today"; setTab("today"); }
+function stepsBar(c, rec, currentKey){
+  return `<div class="steps">${activeSlots(c).map(s=>`<span class="step ${s.key in rec.r ? "done" : (s.key===currentKey?"current":"")}" style="--c:var(--${c.key})"></span>`).join("")}</div>`;
 }
 
+// ---------- home: pick a class ----------
+function renderHome(){
+  const rec = state.days[TODAY];
+  view.innerHTML = `<div class="home-grid">${CLASSES.map(c => {
+    const n = (BANK[c.key]||[]).length, due = dueReviews(c).length;
+    const done = classDone(c, rec), answered = activeSlots(c).filter(s => rec && rec.r && s.key in rec.r).length;
+    return `<button class="classcard" data-c="${c.key}" style="--c:var(--${c.key})">
+      <div class="subj"><span class="dot"></span>${esc(c.short)}</div>
+      <h2>${esc(c.name)}</h2>
+      <div class="meta">${esc(c.blurb)} · ${n} questions</div>
+      <div class="today">${done ? "✓ Today’s set done" : answered ? `Today: ${answered}/${activeSlots(c).length} answered` : `Today’s set: ${activeSlots(c).length} questions`}${due ? ` · ${due} to review` : ""}</div>
+    </button>`; }).join("")}</div>
+    <p class="muted small" style="text-align:center;margin-top:14px">Pick a class to study. Your streak counts any day you finish one class’s daily set.</p>`;
+  view.querySelectorAll("[data-c]").forEach(b => b.onclick = () => chooseClass(b.dataset.c));
+}
+
+// ---------- today ----------
 function renderToday(){
-  const subjects = activeSlots();
-  const rec = todayRec();
-  const next = subjects.find(s => !(s.key in rec.r));
-  if (!subjects.length) { view.innerHTML = `<div class="card empty"><h2>No questions yet</h2><p>Add notes to get started.</p></div>`; return; }
+  const c = C(), slots = activeSlots(c), rec = todayRec();
+  const next = slots.find(s => !(s.key in rec.r));
   if (!next) return renderSummary();
-  const q = dailyQuestion(next.key);
-  const card = questionCard(q, {mode:"daily", stepsHtml:stepsBar(subjects, rec, next.key), onDone:(ok, chosen, actions)=>{
+  const q = dailyQuestion(c, next);
+  const card = questionCard(q, {mode:"daily", stepsHtml:stepsBar(c, rec, next.key), onDone:(ok, chosen, actions)=>{
     rec.r[next.key] = {ok, chosen}; save(); updateChrome();
-    const more = subjects.find(s => !(s.key in rec.r));
+    if (streak() >= 7) award(c, "streak7");
+    const more = slots.find(s => !(s.key in rec.r));
     actions.innerHTML = `<button class="btn">${more ? "Next: "+esc(more.name)+" →" : "See today’s results"}</button>`;
     actions.querySelector(".btn").onclick = () => { renderToday(); window.scrollTo({top:0}); };
   }});
   view.replaceChildren(card);
 }
-
 function renderSummary(){
-  const rec = todayRec();
-  const subjects = activeSlots();
-  const got = Object.values(rec.r).filter(r=>r.ok).length, tot = Object.keys(rec.r).length;
-  const due = dueReviews().length;
+  const c = C(), rec = todayRec(), slots = activeSlots(c);
+  const res = slots.map(s => rec.r[s.key]).filter(Boolean);
+  const got = res.filter(r=>r.ok).length, tot = res.length;
+  const due = dueReviews(c).length;
   view.innerHTML = `<div class="card">
     <div class="empty" style="padding:10px 0 0">
       <h2>${got === tot ? "Clean sweep." : got >= tot/2 ? "Nice work today." : "Done for today."}</h2>
       <p>${got} of ${tot} correct. Missed questions come back in Review tomorrow, then again 3, 7 and 16 days later.</p>
     </div>
-    <div class="summary-grid">${subjects.map(s => {
-      const r = rec.r[s.key]; const has = slotPool(s).length;
-      return `<div class="srow" style="--c:var(--${s.subject})"><span class="mark" ${s.subject==="japanese"?'lang="ja"':''}>${esc(s.mark)}</span><span class="name">${esc(s.name)}</span>
-        ${r ? `${BY_ID[rec.q[s.key]] ? `<button class="btn ghost small" data-see="${s.key}">Revisit</button>` : ""}<span class="res ${r.ok?"ok":"no"}">${r.ok?"✓":"✗"}</span>` : `<span class="res na">${has ? "—" : "Coming soon"}</span>`}</div>`;
-    }).join("")}</div>
+    <div class="summary-grid">${slots.map(s => { const r = rec.r[s.key];
+      return `<div class="srow" style="--c:var(--${c.key})"><span class="mark" ${c.key==="japanese"?'lang="ja"':''}>${esc(s.mark)}</span><span class="name">${esc(s.name)}</span>
+        ${BY_ID[rec.q[s.key]] ? `<button class="btn ghost small" data-see="${s.key}">Revisit</button>` : ""}<span class="res ${r.ok?"ok":"no"}">${r.ok?"✓":"✗"}</span></div>`; }).join("")}</div>
     <div class="actions">
       ${due ? `<button class="btn ghost" id="goReview">Review ${due} due</button>` : ""}
-      <button class="btn" id="goPractice">Keep practicing</button>
+      <button class="btn ghost" id="goPractice">Keep practicing</button>
+      <button class="btn" id="goRun">Start a Finals Run</button>
     </div></div>`;
   view.querySelectorAll("[data-see]").forEach(b => b.onclick = () => {
-    const k = b.dataset.see, q = dailyQuestion(k);
+    const k = b.dataset.see, q = BY_ID[rec.q[k]];
     const card = questionCard(q, {mode:"view", answered: rec.r[k].chosen});
     card.querySelector(".actions").innerHTML = `<button class="btn ghost">← Back</button>`;
     card.querySelector(".actions .btn").onclick = renderSummary;
@@ -381,12 +483,14 @@ function renderSummary(){
   });
   const gr = $("#goReview"); gr && (gr.onclick = () => setTab("review"));
   $("#goPractice").onclick = () => setTab("practice");
+  $("#goRun").onclick = () => setTab("run");
 }
 
+// ---------- review ----------
 function renderReview(){
-  const due = dueReviews();
+  const c = C(), due = dueReviews(c);
   if (!due.length) {
-    const upcoming = Object.values(state.review).length;
+    const upcoming = Object.keys(state.review).filter(id => BY_ID[id] && BY_ID[id].subject === c.key).length;
     view.innerHTML = `<div class="card empty"><h2>Nothing due</h2><p>${upcoming ? `${upcoming} missed question${upcoming>1?"s are":" is"} scheduled for later.` : "Questions you miss will show up here for spaced review."}</p></div>`;
     return;
   }
@@ -399,23 +503,22 @@ function renderReview(){
   view.replaceChildren(card);
 }
 
-let practice = {subject:null, lesson:"all", topic:"all", queue:[], stats:{n:0,c:0}};
-const LESSONS = window.LESSONS || {};
+// ---------- practice ----------
+let practice = {lesson:"all", topic:"all", queue:[], stats:{n:0,c:0}};
 const KIND_LABEL = {grammar:"All grammar", kanji:"Kanji", vocab:"Vocabulary", kana:"Katakana"};
-function practicePool(){
-  let qs = BANK[practice.subject] || [];
+function practicePool(c){
+  let qs = BANK[c.key] || [];
   if (practice.lesson !== "all") qs = qs.filter(q => q.L === practice.lesson);
   if (practice.topic !== "all") {
-    const [kind, val] = [practice.topic.slice(0,2), practice.topic.slice(2)];
-    qs = qs.filter(q => kind === "k:" ? q.k === val : q.T === val);
+    const [kd, val] = [practice.topic.slice(0,2), practice.topic.slice(2)];
+    qs = qs.filter(q => kd === "k:" ? q.k === val : kd === "g:" ? q.g === val : q.T === val);
   }
   return qs;
 }
 function lessonOptions(key){
   const all = BANK[key], cnt = L => all.filter(q => q.L === L).length;
-  const ls = LESSONS[key] || [];
   let html = `<option value="all">All lessons (${all.length})</option>`, group = null;
-  for (const l of ls) {
+  for (const l of (LESSONS[key] || [])) {
     if (l.g !== group) { if (group !== null) html += `</optgroup>`; if (l.g) html += `<optgroup label="${esc(l.g)}">`; group = l.g; }
     html += `<option value="${esc(l.L)}" ${l.L === practice.lesson ? "selected" : ""}>${esc(l.L)} (${cnt(l.L)})</option>`;
   }
@@ -423,14 +526,18 @@ function lessonOptions(key){
   return html;
 }
 function topicOptions(key){
-  if (practice.lesson === "all") return "";
+  const opt = (v, label, n) => `<option value="${esc(v)}" ${v === practice.topic ? "selected" : ""}>${esc(label)} (${n})</option>`;
+  if (practice.lesson === "all") {
+    if (key !== "dataviz") return "";
+    const all = BANK[key], gs = [...new Set(all.map(q => q.g))];
+    return opt("all", "Everything", all.length) + gs.map(g => opt("g:" + g, g, all.filter(q => q.g === g).length)).join("");
+  }
   const l = (LESSONS[key] || []).find(x => x.L === practice.lesson);
   const qs = BANK[key].filter(q => q.L === practice.lesson);
-  const opt = (v, label, n) => `<option value="${esc(v)}" ${v === practice.topic ? "selected" : ""}>${esc(label)} (${n})</option>`;
   let html = opt("all", "Entire lesson", qs.length);
   const kinds = [...new Set(qs.map(q => q.k).filter(Boolean))];
   let topics = (l && l.topics) || [];
-  if (kinds.length > 1) {   // Japanese lessons: grammar / kanji / vocabulary sections, then single grammar points
+  if (kinds.length > 1) {
     html += `<optgroup label="Sections">` + kinds.map(k => opt("k:" + k, KIND_LABEL[k], qs.filter(q => q.k === k).length)).join("") + `</optgroup>`;
     topics = topics.filter(t => qs.some(q => q.T === t && q.k === "grammar"));
     if (topics.length) html += `<optgroup label="Grammar points">` + topics.map(t => opt("t:" + t, t, qs.filter(q => q.T === t).length)).join("") + `</optgroup>`;
@@ -440,55 +547,178 @@ function topicOptions(key){
   return html + topics.map(t => opt("t:" + t, t, qs.filter(q => q.T === t).length)).join("");
 }
 function renderPractice(){
-  const counts = s => (BANK[s.key]||[]).length;
-  if (!practice.subject) {
-    view.innerHTML = `<div class="card"><div class="subj" style="--c:var(--ink)">Practice</div>
-      <p class="muted" style="margin:6px 0 14px">Unlimited questions. Pick a class, then a lesson, then the whole lesson or a single topic.</p>
-      <div class="pick-grid">${SUBJECTS.map(s=>`<button class="pick ${counts(s)?"":"soon"}" data-s="${s.key}" style="--c:var(--${s.key})" ${counts(s)?"":"disabled"}>
-        <div class="subj"><span class="dot"></span>${esc(s.name)}</div><div class="n">${counts(s) ? counts(s)+" questions · "+(LESSONS[s.key]||[]).length+" lessons" : "Coming soon"}</div></button>`).join("")}</div></div>`;
-    view.querySelectorAll(".pick[data-s]").forEach(b => b.onclick = () => { practice = {subject:b.dataset.s, lesson:"all", topic:"all", queue:[], stats:{n:0,c:0}}; renderPractice(); });
-    return;
-  }
-  const s = subj(practice.subject);
-  let pool = practicePool();
-  if (!pool.length) { practice.topic = "all"; practice.queue = []; pool = practicePool(); }
-  if (!practice.queue.length) practice.queue = shuffled(pool.map(q=>q.id), Date.now());
+  const c = C();
+  let p = practicePool(c);
+  if (!p.length) { practice.topic = "all"; practice.queue = []; p = practicePool(c); }
+  if (!practice.queue.length) practice.queue = shuffled(p.map(q=>q.id), Date.now());
   const q = BY_ID[practice.queue[0]];
-  const topicHtml = topicOptions(s.key);
+  const topicHtml = topicOptions(c.key);
   const head = document.createElement("div");
-  head.className = "card"; head.style.marginBottom = "12px"; head.style.setProperty("--c", `var(--${s.key})`);
-  head.innerHTML = `<div class="row"><div class="subj" style="flex:1"><span class="dot"></span>${esc(s.name)} practice</div>
-    <span class="small muted">${practice.stats.c}/${practice.stats.n} this session</span>
-    <button class="btn ghost small" id="pBack">Change class</button></div>
-    <label class="field" for="pLesson">Lesson</label><select id="pLesson">${lessonOptions(s.key)}</select>
-    ${topicHtml ? `<label class="field" for="pTopic">Topic</label><select id="pTopic">${topicHtml}</select>` : ""}`;
+  head.className = "card"; head.style.marginBottom = "12px"; head.style.setProperty("--c", `var(--${c.key})`);
+  head.innerHTML = `<div class="row"><div class="subj" style="flex:1"><span class="dot"></span>Practice · unlimited</div>
+    <span class="small muted">${practice.stats.c}/${practice.stats.n} this session</span></div>
+    <label class="field" for="pLesson">Lesson</label><select id="pLesson">${lessonOptions(c.key)}</select>
+    ${topicHtml ? `<label class="field" for="pTopic">${practice.lesson === "all" ? "Part of the course" : "Topic"}</label><select id="pTopic">${topicHtml}</select>` : ""}`;
   const card = questionCard(q, {mode:"practice", salt:String(practice.stats.n), onDone:(ok, chosen, actions)=>{
     practice.stats.n++; if (ok) practice.stats.c++;
-    practice.queue.shift(); updateChrome();
+    practice.queue.shift(); updateChrome(); checkStamps(c);
     actions.innerHTML = `<button class="btn">Next →</button>`;
     actions.querySelector(".btn").onclick = renderPractice;
   }});
   view.replaceChildren(head, card);
-  $("#pBack").onclick = () => { practice.subject = null; renderPractice(); };
   $("#pLesson").onchange = e => { practice.lesson = e.target.value; practice.topic = "all"; practice.queue = []; renderPractice(); };
   const pt = $("#pTopic"); if (pt) pt.onchange = e => { practice.topic = e.target.value; practice.queue = []; renderPractice(); };
 }
 
-function renderStats(){
-  const st = streak();
-  const daysDone = Object.values(state.days).filter(d => d.r && Object.keys(d.r).length).length;
-  const totalN = Object.values(state.log).reduce((a,l)=>a+l.n,0), totalC = Object.values(state.log).reduce((a,l)=>a+l.c,0);
-  const cells = []; for (let i=27;i>=0;i--){ const d=addDays(TODAY,-i); const r=state.days[d]; const n=r&&r.r?Object.values(r.r).filter(x=>x.ok).length:0; const any=r&&r.r&&Object.keys(r.r).length;
-    cells.push(`<span title="${d}: ${any?n+" correct":"no activity"}" class="${any?(n>=5?"l3":n>=3?"l2":"l1"):""} ${d===TODAY?"today":""}"></span>`); }
+// ---------- Finals Run (stages, 3 hearts, two items) ----------
+let run = null, exam = null;
+const HEARTS = 3;
+function startRun(c){
+  const seed = Date.now(), avoid = new Set();
+  run = {c:c.key, stage:0, i:0, hearts:HEARTS, misses:0, used:false, fifty:1, skip:1, score:0,
+    stages: c.run.map((s, k) => ({name:s.name, ids:pick(c, s.f, s.n + 3, seed + k * 101, avoid), n:s.n, got:0}))};
+  renderRunQ();
+}
+function runHud(c){
+  const st = run.stages[run.stage];
+  return `<div class="hud">
+    <span class="hearts">${Array.from({length:HEARTS},(_,i)=>`<span class="${i<run.hearts?"":"lost"}">❤️</span>`).join("")}</span>
+    <span class="small muted">Stage ${run.stage+1}/${run.stages.length} · ${esc(st.name)} · Q ${Math.min(run.i+1, st.n)}/${st.n}</span>
+    <span class="items"><button class="btn ghost small" id="itFifty" ${run.fifty?"":"disabled"}>50/50 ×${run.fifty}</button><button class="btn ghost small" id="itSkip" ${run.skip?"":"disabled"}>Skip ×${run.skip}</button></span></div>
+    <div class="stage-track" style="--c:var(--${c.key})">${run.stages.map((s,k)=>`<span class="${k<run.stage?"done":k===run.stage?"cur":""}"></span>`).join("")}</div>`;
+}
+function renderRunQ(){
+  const c = cls(run.c), st = run.stages[run.stage];
+  if (!st.ids.length) return endRun(true);
+  const q = BY_ID[st.ids[0]];
+  const card = questionCard(q, {mode:"run", salt:"run"+run.score, stepsHtml:runHud(c), onDone:(ok, chosen, actions)=>{
+    st.ids.shift();
+    if (ok) { st.got++; run.i++; run.score += 100 * (run.stage + 1); }
+    else { run.hearts--; run.misses++; }
+    updateChrome();
+    const stageClear = ok && run.i >= st.n, dead = run.hearts <= 0;
+    let label = "Next →";
+    if (dead) label = "See results"; else if (stageClear) label = run.stage + 1 >= run.stages.length ? "Claim the win 🏆" : `Stage clear! On to stage ${run.stage+2} →`;
+    actions.innerHTML = `<span class="small muted" style="margin-right:auto">${ok ? `+${100*(run.stage+1)} · score ${run.score}` : dead ? "Out of hearts." : `−1 heart · ${run.hearts} left`}</span><button class="btn">${label}</button>`;
+    card.querySelectorAll(".items .btn").forEach(b => b.disabled = true);
+    actions.querySelector(".btn").onclick = () => {
+      if (dead) return endRun(false);
+      if (stageClear) { run.stage++; run.i = 0; if (run.stage >= run.stages.length) return endRun(true); }
+      renderRunQ(); window.scrollTo({top:0});
+    };
+  }});
+  view.replaceChildren(card);
+  $("#itFifty").onclick = () => { if (!run.fifty) return; run.fifty--; run.used = true; card.fiftyFifty(); $("#itFifty").disabled = true; };
+  $("#itSkip").onclick = () => { if (!run.skip) return; run.skip--; run.used = true; st.ids.shift(); run.i++;
+    if (run.i >= st.n) { run.stage++; run.i = 0; if (run.stage >= run.stages.length) return endRun(true); } renderRunQ(); };
+}
+function endRun(won){
+  const c = cls(run.c);
+  const R = state.runs[c.key] = state.runs[c.key] || {n:0, wins:0, best:0, bestStage:0};
+  R.n++; if (won) R.wins++; R.best = Math.max(R.best, run.score); R.bestStage = Math.max(R.bestStage, won ? run.stages.length : run.stage);
+  save();
+  award(c, "first-run");
+  if (won) { award(c, "champ"); if (!run.misses) award(c, "flawless"); if (!run.used) award(c, "no-items"); if (R.wins >= 5) award(c, "champ5"); }
+  view.innerHTML = `<div class="card" style="--c:var(--${c.key})"><div class="empty" style="padding:10px 0 0">
+    <h2>${won ? "🏆 Finals Champion!" : `Run over at stage ${run.stage+1}`}</h2>
+    <p>Score ${run.score} · best ${R.best} · ${run.misses} miss${run.misses===1?"":"es"}. Missed questions were added to Review.</p></div>
+    <div class="summary-grid breakdown">${run.stages.map((s,k)=>`<div class="srow"><span class="name">${k+1}. ${esc(s.name)}</span><span class="res ${k<run.stage||won?"ok":k===run.stage?"no":"na"}">${k<run.stage||won?"Cleared":k===run.stage?"Fell here":"—"}</span></div>`).join("")}</div>
+    <div class="actions"><button class="btn ghost" id="rBack">Back</button><button class="btn" id="rAgain">Run again</button></div></div>`;
+  run = null;
+  $("#rBack").onclick = renderRun; $("#rAgain").onclick = () => startRun(c);
+}
+
+// ---------- practice exam (Viz) ----------
+function startExam(c){
+  const seed = Date.now(), avoid = new Set();
+  const ids = shuffled(c.exam.flatMap((part, k) => pick(c, part.f, part.n, seed + k * 37, avoid)), seed);
+  exam = {c:c.key, ids, i:0, ans:{}};
+  renderExamQ();
+}
+function renderExamQ(){
+  const c = cls(exam.c);
+  if (exam.i >= exam.ids.length) return endExam();
+  const q = BY_ID[exam.ids[exam.i]];
+  const card = questionCard(q, {mode:"exam", quiet:true, salt:"exam", stepsHtml:`<div class="row small muted" style="margin-bottom:6px"><span style="flex:1">Practice exam · question ${exam.i+1} of ${exam.ids.length}</span><span>Answers shown at the end</span></div><div class="bar"><span style="width:${100*exam.i/exam.ids.length}%;background:var(--${c.key})"></span></div>`,
+    onDone:(ok, chosen, actions)=>{ exam.ans[q.id] = {ok, chosen}; exam.i++; updateChrome();
+      actions.innerHTML = `<button class="btn">${exam.i >= exam.ids.length ? "Finish exam" : "Next →"}</button>`;
+      actions.querySelector(".btn").onclick = () => { renderExamQ(); window.scrollTo({top:0}); }; }});
+  view.replaceChildren(card);
+}
+function endExam(){
+  const c = cls(exam.c), ids = exam.ids, A = exam.ans;
+  const got = ids.filter(id => A[id].ok).length, pct = Math.round(100 * got / ids.length);
+  const E = state.exams[c.key] = state.exams[c.key] || []; E.push({d:TODAY, got, n:ids.length}); save();
+  award(c, "exam"); if (pct >= 90) award(c, "exam90");
+  const by = {}; for (const id of ids) { const L = BY_ID[id].L; by[L] = by[L] || [0,0]; by[L][1]++; if (A[id].ok) by[L][0]++; }
+  const order = (LESSONS[c.key]||[]).map(l => l.L).filter(L => by[L]);
+  const missed = ids.filter(id => !A[id].ok);
+  const pre = ids.filter(id => !isPost(BY_ID[id]) && BY_ID[id].L !== "D3 & Vega-Lite").length;
+  view.innerHTML = `<div class="card" style="--c:var(--${c.key})"><div class="empty" style="padding:10px 0 0">
+    <h2>${got}/${ids.length} · ${pct}%</h2><p>${pct>=90?"Exam-ready on this set.":pct>=75?"Solid. Go over the misses below.":"Worth another lap through the weak lectures below."} This exam had ${pre} questions from before the midterm (half straight from the midterm) and ${ids.length-pre} from D3 and after the midterm.</p></div>
+    <h2 class="section-title">By lecture</h2>
+    <div class="summary-grid breakdown">${order.map(L => { const [g,n] = by[L]; return `<div class="srow"><span class="name">${esc(L)}</span><span class="res ${g===n?"ok":g/n>=.5?"na":"no"}">${g}/${n}</span></div>`; }).join("")}</div>
+    ${missed.length ? `<h2 class="section-title">Missed (${missed.length}) — added to Review</h2><div id="missed"></div>` : ""}
+    <div class="actions"><button class="btn ghost" id="eBack">Back</button><button class="btn" id="eAgain">New exam</button></div></div>`;
+  const box = $("#missed");
+  if (box) missed.forEach(id => { const q = BY_ID[id]; const card = questionCard(q, {mode:"view", answered:A[id].chosen, salt:"exam"}); card.style.marginTop = "10px"; box.appendChild(card); });
+  exam = null;
+  $("#eBack").onclick = renderRun; $("#eAgain").onclick = () => startExam(c);
+}
+function renderRun(){
+  if (run) return renderRunQ();
+  if (exam) return renderExamQ();
+  const c = C(), R = state.runs[c.key] || {n:0, wins:0, best:0}, E = state.exams[c.key] || [];
+  const last = E[E.length-1], best = E.reduce((m,e)=>Math.max(m, Math.round(100*e.got/e.n)), 0);
+  view.innerHTML = `<div class="card modecard" style="--c:var(--${c.key})">
+      <div class="subj"><span class="dot"></span>Finals Run</div>
+      <h3>Five stages. Three hearts. One 50/50 and one Skip.</h3>
+      <p class="muted" style="margin:0">${c.run.map((s,k)=>`${k+1}. ${esc(s.name)}`).join(" → ")}. Each stage needs ${c.run[0].n} right answers (the boss needs ${c.run[c.run.length-1].n}); every miss costs a heart. Later stages are worth more points.</p>
+      <p class="small muted">${R.n ? `${R.n} run${R.n>1?"s":""} · ${R.wins} win${R.wins===1?"":"s"} · best score ${R.best}` : "No runs yet."}</p>
+      <div class="actions"><button class="btn" id="goRunStart">Start run</button></div></div>
+    ${c.exam ? `<div class="card modecard" style="--c:var(--${c.key})">
+      <div class="subj"><span class="dot"></span>Practice exam</div>
+      <h3>30 questions shaped like the final</h3>
+      <p class="muted" style="margin:0">About a third from before the midterm (half of those straight from the midterm), the rest from D3/Vega-Lite and the lectures after the midterm. No feedback until the end, then a score by lecture and every miss explained.</p>
+      <p class="small muted">${E.length ? `${E.length} taken · last ${last.got}/${last.n} · best ${best}%` : "Not taken yet."}</p>
+      <div class="actions"><button class="btn" id="goExam">Start exam</button></div></div>` : ""}`;
+  $("#goRunStart").onclick = () => startRun(c);
+  const ge = $("#goExam"); ge && (ge.onclick = () => startExam(c));
+}
+
+// ---------- progress: collection + stats ----------
+function lessonStats(c, L){ const qs = (BANK[c.key]||[]).filter(q => q.L === L); return [qs.filter(q => mastered(q.id)).length, qs.length]; }
+function medal(m, n){ const p = n ? m/n : 0; return p >= 1 ? "🥇" : p >= .8 ? "🥈" : p >= .5 ? "🥉" : ""; }
+function checkStamps(c){ for (const l of (LESSONS[c.key]||[])) { const [m,n] = lessonStats(c, l.L); if (n && m === n) { award(c, "gold"); return; } } }
+function renderProgress(){
+  const c = C(), st = streak();
+  const L = state.log[c.key] || {n:0, c:0};
+  const daysDone = Object.values(state.days).filter(d => classDone(c, d)).length;
+  const cells = []; for (let i=27;i>=0;i--){ const d=addDays(TODAY,-i); const r=state.days[d]; const ks = c.slots.map(s=>s.key);
+    const n = r&&r.r ? ks.filter(k => r.r[k] && r.r[k].ok).length : 0, any = r&&r.r&&ks.some(k => k in r.r);
+    cells.push(`<span title="${d}: ${any?n+" correct":"no activity"}" class="${any?(n>=4?"l3":n>=2?"l2":"l1"):""} ${d===TODAY?"today":""}"></span>`); }
+  const all = BANK[c.key]||[], mAll = all.filter(q => mastered(q.id)).length;
+  const B = state.badges[c.key] || {};
+  const pending = Object.keys(state.review).filter(id => BY_ID[id] && BY_ID[id].subject === c.key).length;
+  let groupHtml = "", group = null;
+  for (const l of (LESSONS[c.key]||[])) {
+    if (l.g !== group) { groupHtml += `${group !== null ? "</div>" : ""}<div class="small muted" style="margin:14px 0 6px;font-weight:600">${esc(l.g || "")}</div><div class="stamps">`; group = l.g; }
+    const [m,n] = lessonStats(c, l.L), md = medal(m,n);
+    groupHtml += `<div class="stamp" style="--c:var(--${c.key})"><div class="medal ${md?"":"none"}">${md || "🥉"}</div><div class="ln">${esc(l.L)}</div><div class="n">${m}/${n} mastered</div><div class="bar"><span style="width:${n?100*m/n:0}%"></span></div></div>`;
+  }
+  if (group !== null) groupHtml += "</div>";
   view.innerHTML = `<div class="stats">
       <div class="stat"><div class="v">${st}</div><div class="l">day streak</div></div>
-      <div class="stat"><div class="v">${daysDone}</div><div class="l">days studied</div></div>
-      <div class="stat"><div class="v">${totalN?Math.round(100*totalC/totalN):0}%</div><div class="l">overall accuracy</div></div>
+      <div class="stat"><div class="v">${daysDone}</div><div class="l">daily sets done</div></div>
+      <div class="stat"><div class="v">${L.n?Math.round(100*L.c/L.n):0}%</div><div class="l">accuracy (${L.n} answered)</div></div>
     </div>
-    <div class="card" style="margin-top:12px"><div class="row"><strong style="flex:1">Last 4 weeks</strong><span class="small muted">darker = more correct</span></div><div class="cal">${cells.join("")}</div></div>
-    <h2 class="section-title">By class</h2>
-    <div class="summary-grid" style="margin-top:0">${SUBJECTS.map(s=>{ const l=state.log[s.key]||{n:0,c:0}; const pct=l.n?Math.round(100*l.c/l.n):0; const pending=Object.keys(state.review).filter(id=>BY_ID[id]&&BY_ID[id].subject===s.key).length;
-      return `<div class="srow" style="--c:var(--${s.key});display:block"><div class="row"><span class="name">${esc(s.name)}</span><span class="small muted">${l.n ? `${l.c}/${l.n} correct · ${pending} in review` : ((BANK[s.key]||[]).length ? "No answers yet" : "Coming soon")}</span></div><div class="bar"><span style="width:${pct}%"></span></div></div>`; }).join("")}</div>`;
+    <div class="card" style="margin-top:12px;--c:var(--${c.key})"><div class="row"><strong style="flex:1">Last 4 weeks</strong><span class="small muted">darker = more correct</span></div><div class="cal">${cells.join("")}</div>
+      <p class="small muted" style="margin:10px 0 0">${pending} question${pending===1?"":"s"} waiting in Review.</p></div>
+    <h2 class="section-title">Badges <span class="small muted">${Object.keys(B).length}/${BADGES.filter(b => c.exam || !b.id.startsWith("exam")).length}</span></h2>
+    <div class="badges">${BADGES.filter(b => c.exam || !b.id.startsWith("exam")).map(b => `<div class="badge-card ${B[b.id]?"":"locked"}"><div class="b">${b.icon}</div><div class="bn">${esc(b.name)}</div><div class="bd">${B[b.id] ? "Earned "+B[b.id] : esc(b.desc)}</div></div>`).join("")}</div>
+    <h2 class="section-title">Lesson stamps <span class="small muted">${mAll}/${all.length} mastered</span></h2>
+    <p class="small muted" style="margin:0">A question is mastered once you've gotten it right twice and it isn't waiting in Review. 🥉 50% · 🥈 80% · 🥇 100% of a lesson.</p>
+    ${groupHtml}`;
 }
 
 function renderSync(){
@@ -501,22 +731,32 @@ function renderSync(){
     <textarea id="paste" placeholder="Paste a code from your other device"></textarea>
     <div class="actions" style="justify-content:flex-start"><button class="btn ghost" id="load">Replace this device’s progress</button><button class="btn ghost" id="back">Done</button></div></div>`;
   $("#copy").onclick = async () => { try { await navigator.clipboard.writeText(code); toast("Copied"); } catch(e){ $("#code").select(); toast("Select and copy the code"); } };
-  $("#load").onclick = () => { try { const s = JSON.parse(decodeURIComponent(escape(atob($("#paste").value.trim())))); if (!s.days) throw 0; state = Object.assign(blank(), s); save(); updateChrome(); toast("Progress loaded"); setTab("today"); } catch(e){ toast("That code didn't work"); } };
-  $("#back").onclick = () => setTab(tab);
+  $("#load").onclick = () => { try { const s = JSON.parse(decodeURIComponent(escape(atob($("#paste").value.trim())))); if (!s.days) throw 0; state = Object.assign(blank(), s); if (state.cls && !cls(state.cls)) state.cls = null; save(); updateChrome(); toast("Progress loaded"); render(); } catch(e){ toast("That code didn't work"); } };
+  $("#back").onclick = () => render();
 }
 
-function render(){ ({today:renderToday, review:renderReview, practice:renderPractice, stats:renderStats})[tab](); }
+function render(){
+  const c = C();
+  $("#tabs").hidden = !c; $("#classbar").hidden = !c;
+  if (!c) return renderHome();
+  ({today:renderToday, review:renderReview, practice:renderPractice, run:renderRun, progress:renderProgress})[tab]();
+}
 function updateChrome(){
   $("#streakNum").textContent = streak();
-  const n = dueReviews().length, b = $("#reviewBadge");
-  b.hidden = !n; b.textContent = n;
+  const c = C(), bar = $("#classbar");
+  if (c) {
+    bar.style.setProperty("--c", `var(--${c.key})`);
+    bar.innerHTML = `<div class="subj"><span class="dot"></span>${esc(c.name)}</div><button class="btn ghost small" id="switchCls">Switch class</button>`;
+    $("#switchCls").onclick = () => { state.cls = null; run = null; exam = null; save(); updateChrome(); render(); };
+    const n = dueReviews(c).length, b = $("#reviewBadge"); b.hidden = !n; b.textContent = n;
+  }
 }
 function applyTheme(){ if (state.theme) document.documentElement.setAttribute("data-theme", state.theme); else document.documentElement.removeAttribute("data-theme"); }
 $("#themeBtn").onclick = () => { const order=[null,"light","dark"]; state.theme = order[(order.indexOf(state.theme)+1)%3]; save(); applyTheme(); toast("Theme: "+(state.theme||"system")); };
 $("#syncBtn").onclick = renderSync;
 
 $("#dateLine").textContent = new Date().toLocaleDateString(undefined,{weekday:"long", month:"long", day:"numeric"});
-$("#bankLine").textContent = SUBJECTS.map(s => `${s.short} ${(BANK[s.key]||[]).length}`).join(" · ");
+$("#bankLine").textContent = CLASSES.map(c => `${c.short} ${(BANK[c.key]||[]).length}`).join(" · ");
 applyTheme(); updateChrome(); render();
 })();
 </script>
