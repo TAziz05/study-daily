@@ -1,0 +1,842 @@
+[
+ {
+  "t": "Quartet I Exam Review – Special keigo (特別な敬語)",
+  "s": "Quartet I chapter tests (第一課・第二課試験) + textbook",
+  "q": "Honorific (尊敬語) for いる・行く・来る:",
+  "a": "いらっしゃる",
+  "w": [
+   "まいる",
+   "おる",
+   "うかがう"
+  ],
+  "e": "いらっしゃる (also おいでになる). まいる/おる are humble (謙譲語). On the test: 先生でいらっしゃいますか = ですか for a superior."
+ },
+ {
+  "t": "Quartet I Exam Review – Special keigo (特別な敬語)",
+  "s": "Quartet I chapter tests (第一課・第二課試験) + textbook",
+  "q": "「田中先生［です］か。」→ special honorific form?",
+  "a": "田中先生でいらっしゃいますか",
+  "w": [
+   "田中先生でございますか",
+   "田中先生でおりますか",
+   "田中先生でまいりますか"
+  ],
+  "e": "For someone you respect, です becomes でいらっしゃいます. でございます is polite/humble, used for yourself or things."
+ },
+ {
+  "t": "Quartet I Exam Review – Special keigo (特別な敬語)",
+  "s": "Quartet I chapter tests (第一課・第二課試験) + textbook",
+  "q": "Honorific (尊敬語) for 見る:",
+  "a": "ごらんになる",
+  "w": [
+   "はいけんする",
+   "おみになる",
+   "おみする"
+  ],
+  "e": "見る → ごらんになる (honorific), はいけんする (humble). お見になる is not a real form — this cost 1.5 points on test 2."
+ },
+ {
+  "t": "Quartet I Exam Review – Special keigo (特別な敬語)",
+  "s": "Quartet I chapter tests (第一課・第二課試験) + textbook",
+  "q": "「先生のインタビュー動画を［見ました］。」The student watched it. Which form?",
+  "a": "はいけんしました",
+  "w": [
+   "ごらんになりました",
+   "おみにしました",
+   "おみになりました"
+  ],
+  "e": "The student is the one watching, so use the humble 拝見する → はいけんしました. (Use ごらんになる when the teacher watches.)"
+ },
+ {
+  "t": "Quartet I Exam Review – Special keigo (特別な敬語)",
+  "s": "Quartet I chapter tests (第一課・第二課試験) + textbook",
+  "q": "Honorific (尊敬語) for 知っている:",
+  "a": "ごぞんじだ",
+  "w": [
+   "ぞんじている",
+   "おしりになる",
+   "しっておる"
+  ],
+  "e": "知っている → ごぞんじだ (honorific). Humble: ぞんじている / ぞんじております. 「山下部長をごぞんじですか」."
+ },
+ {
+  "t": "Quartet I Exam Review – Special keigo (特別な敬語)",
+  "s": "Quartet I chapter tests (第一課・第二課試験) + textbook",
+  "q": "A subordinate asks the boss: 「山下部長を［知っています］か。」",
+  "a": "ごぞんじですか",
+  "w": [
+   "しっておりますか",
+   "ぞんじておりますか",
+   "おしりですか"
+  ],
+  "e": "The boss is the one who knows → honorific ごぞんじですか. 知っており is humble and wrong here (−1.5 on test 2)."
+ },
+ {
+  "t": "Quartet I Exam Review – Special keigo (特別な敬語)",
+  "s": "Quartet I chapter tests (第一課・第二課試験) + textbook",
+  "q": "Humble (謙譲語) for 会う:",
+  "a": "おめにかかる",
+  "w": [
+   "おあいにする",
+   "ごらんになる",
+   "おあいになる"
+  ],
+  "e": "会う → おめにかかる (humble). お会いになる is honorific (the respected person meets)."
+ },
+ {
+  "t": "Quartet I Exam Review – Special keigo (特別な敬語)",
+  "s": "Quartet I chapter tests (第一課・第二課試験) + textbook",
+  "q": "The boss says about himself: 「ええ、［会った］ことがあるよ。」 Humble form?",
+  "a": "おめにかかった",
+  "w": [
+   "おあいにした",
+   "おあいになった",
+   "おめにかけた"
+  ],
+  "e": "Meeting someone respected (Google's 山下部長) → humble おめにかかった. お会いにした is not a form."
+ },
+ {
+  "t": "Quartet I Exam Review – Special keigo (特別な敬語)",
+  "s": "Quartet I chapter tests (第一課・第二課試験) + textbook",
+  "q": "On the phone to another company: 「鈴木は今、会議に［出ています］。」",
+  "a": "でております",
+  "w": [
+   "でていらっしゃいます",
+   "おでになっています",
+   "でていただいています"
+  ],
+  "e": "Talking about your own company's person (鈴木) to an outsider → humble ～ておる: でております. No 部長/さん on your own boss either."
+ },
+ {
+  "t": "Quartet I Exam Review – Special keigo (特別な敬語)",
+  "s": "Quartet I chapter tests (第一課・第二課試験) + textbook",
+  "q": "「青山から電話があったことを伝えて［もらえませんか］。」 Polite request form?",
+  "a": "いただけませんか",
+  "w": [
+   "くださいませんか",
+   "さしあげませんか",
+   "まいりませんか"
+  ],
+  "e": "もらう → いただく, so もらえませんか → いただけませんか. (くださいませんか is also a polite request, but it replaces くれませんか, not もらえませんか.)"
+ },
+ {
+  "t": "Quartet I Exam Review – Special keigo (特別な敬語)",
+  "s": "Quartet I chapter tests (第一課・第二課試験) + textbook",
+  "q": "Honorific (尊敬語) for 言う:",
+  "a": "おっしゃる",
+  "w": [
+   "もうす",
+   "もうしあげる",
+   "おいいになる"
+  ],
+  "e": "言う → おっしゃる; humble もうす / もうしあげる."
+ },
+ {
+  "t": "Quartet I Exam Review – Special keigo (特別な敬語)",
+  "s": "Quartet I chapter tests (第一課・第二課試験) + textbook",
+  "q": "Humble (謙譲語) for 言う:",
+  "a": "もうす",
+  "w": [
+   "おっしゃる",
+   "おいいする",
+   "いわれる"
+  ],
+  "e": "わたくしはトフィクともうします."
+ },
+ {
+  "t": "Quartet I Exam Review – Special keigo (特別な敬語)",
+  "s": "Quartet I chapter tests (第一課・第二課試験) + textbook",
+  "q": "Honorific (尊敬語) for 食べる・飲む:",
+  "a": "めしあがる",
+  "w": [
+   "いただく",
+   "おたべする",
+   "まいる"
+  ],
+  "e": "めしあがる (honorific). いただく is humble."
+ },
+ {
+  "t": "Quartet I Exam Review – Special keigo (特別な敬語)",
+  "s": "Quartet I chapter tests (第一課・第二課試験) + textbook",
+  "q": "Honorific (尊敬語) for する:",
+  "a": "なさる",
+  "w": [
+   "いたす",
+   "おしする",
+   "させていただく"
+  ],
+  "e": "する → なさる (honorific) / いたす (humble)."
+ },
+ {
+  "t": "Quartet I Exam Review – Special keigo (特別な敬語)",
+  "s": "Quartet I chapter tests (第一課・第二課試験) + textbook",
+  "q": "Humble (謙譲語) for 行く・来る:",
+  "a": "まいる",
+  "w": [
+   "いらっしゃる",
+   "おいでになる",
+   "おこしになる"
+  ],
+  "e": "まいる / うかがう (visit). いらっしゃる・おいでになる・おこしになる are honorific."
+ },
+ {
+  "t": "Quartet I Exam Review – Special keigo (特別な敬語)",
+  "s": "Quartet I chapter tests (第一課・第二課試験) + textbook",
+  "q": "Humble (謙譲語) for 聞く (ask) or 訪ねる (visit):",
+  "a": "うかがう",
+  "w": [
+   "おききになる",
+   "たずねられる",
+   "ごらんになる"
+  ],
+  "e": "「明日、研究室にうかがってもよろしいでしょうか」."
+ },
+ {
+  "t": "Quartet I Exam Review – Special keigo (特別な敬語)",
+  "s": "Quartet I chapter tests (第一課・第二課試験) + textbook",
+  "q": "Humble (謙譲語) for あげる:",
+  "a": "さしあげる",
+  "w": [
+   "くださる",
+   "いただく",
+   "おあげになる"
+  ],
+  "e": "あげる → さしあげる; もらう → いただく; くれる → くださる."
+ },
+ {
+  "t": "Quartet I Exam Review – Special keigo (特別な敬語)",
+  "s": "Quartet I chapter tests (第一課・第二課試験) + textbook",
+  "q": "Honorific form of くれる:",
+  "a": "くださる",
+  "w": [
+   "さしあげる",
+   "いただく",
+   "おくれになる"
+  ],
+  "e": "先生が本をくださいました = the teacher gave me a book."
+ },
+ {
+  "t": "Quartet I Exam Review – Special keigo (特別な敬語)",
+  "s": "Quartet I chapter tests (第一課・第二課試験) + textbook",
+  "q": "Humble (謙譲語) for いる:",
+  "a": "おる",
+  "w": [
+   "いらっしゃる",
+   "おいでになる",
+   "ございます"
+  ],
+  "e": "わたしは明日、家におります. Formal ～ている → ～ております."
+ },
+ {
+  "t": "Quartet I Exam Review – Special keigo (特別な敬語)",
+  "s": "Quartet I chapter tests (第一課・第二課試験) + textbook",
+  "q": "The instructions say 「ひらがなで書きなさい」. Which answer loses points even if the keigo is right?",
+  "a": "お見にしました",
+  "w": [
+   "はいけんしました",
+   "ごらんになりました",
+   "おめにかかりました"
+  ],
+  "e": "お見にしました is not real keigo AND uses kanji. Memorize the special verbs in hiragana."
+ },
+ {
+  "t": "Quartet I Exam Review – Who does the action?",
+  "s": "Quartet I chapter tests (第一課・第二課試験) + textbook",
+  "q": "「先生に推薦していただけないでしょうか」 Who recommends?",
+  "a": "先生",
+  "w": [
+   "学生",
+   "チューター",
+   "二人とも"
+  ],
+  "e": "～ていただく: the person marked by に (先生) does the action for the speaker."
+ },
+ {
+  "t": "Quartet I Exam Review – Who does the action?",
+  "s": "Quartet I chapter tests (第一課・第二課試験) + textbook",
+  "q": "「推薦していただけるかどうか教えていただけないでしょうか」 Who 教える (tells)?",
+  "a": "先生",
+  "w": [
+   "学生",
+   "チューター",
+   "大学"
+  ],
+  "e": "～ていただけないでしょうか = could you (the teacher) do X for me. The student asks; the teacher tells. You circled 学生 on test 2."
+ },
+ {
+  "t": "Quartet I Exam Review – Who does the action?",
+  "s": "Quartet I chapter tests (第一課・第二課試験) + textbook",
+  "q": "「来週ぐらいまでにお返事をくだされば大丈夫です」 Who will be 大丈夫 (fine)?",
+  "a": "学生",
+  "w": [
+   "先生",
+   "大学",
+   "チューター"
+  ],
+  "e": "くださる = the teacher gives a reply; then the writer (the student) will be fine with the deadline. Test 2 marked 先生 wrong."
+ },
+ {
+  "t": "Quartet I Exam Review – Who does the action?",
+  "s": "Quartet I chapter tests (第一課・第二課試験) + textbook",
+  "q": "「申し込みの書類に先生の名前を書かせていただきます」 Who writes?",
+  "a": "学生",
+  "w": [
+   "先生",
+   "大学",
+   "チューター"
+  ],
+  "e": "～させていただく = I (humbly) do X with your permission. The writer writes."
+ },
+ {
+  "t": "Quartet I Exam Review – Who does the action?",
+  "s": "Quartet I chapter tests (第一課・第二課試験) + textbook",
+  "q": "「京都で買ったお皿をお送りします。気に入っていただけたらうれしいです。」 Who 気に入る (likes) it?",
+  "a": "先生",
+  "w": [
+   "サラさん",
+   "サラさんの家族",
+   "先生の奥様"
+  ],
+  "e": "～ていただく: the receiver of the plate (上田先生) likes it; Sara is happy if so. Test 2: you wrote サラさん."
+ },
+ {
+  "t": "Quartet I Exam Review – Who does the action?",
+  "s": "Quartet I chapter tests (第一課・第二課試験) + textbook",
+  "q": "「奥様にもよろしくお伝えください」 Who passes on regards to whom?",
+  "a": "先生が奥様に",
+  "w": [
+   "サラが先生に",
+   "奥様が先生に",
+   "サラが奥様に"
+  ],
+  "e": "お伝えください = please (you, sensei) convey it. So 先生 tells 奥様. Test 2 −1.5."
+ },
+ {
+  "t": "Quartet I Exam Review – Who does the action?",
+  "s": "Quartet I chapter tests (第一課・第二課試験) + textbook",
+  "q": "「先生にお会いできるのを楽しみにしています」 What is she looking forward to?",
+  "a": "先生に会えること",
+  "w": [
+   "先生に会ったこと",
+   "先生が来ること",
+   "北海道に住むこと"
+  ],
+  "e": "お会いできる = can meet (future). You wrote 会いできた (past) on test 2."
+ },
+ {
+  "t": "Quartet I Exam Review – Who does the action?",
+  "s": "Quartet I chapter tests (第一課・第二課試験) + textbook",
+  "q": "「スタッフに絵を描かせなかった」 Who did NOT draw?",
+  "a": "スタッフ",
+  "w": [
+   "新海監督",
+   "アニメを見る人",
+   "ゲーム会社の人"
+  ],
+  "e": "Causative: AがBにVさせる = A makes/lets B do V. 描かせなかった = didn't let the staff draw → the staff didn't draw. You chose 新海監督 on test 1."
+ },
+ {
+  "t": "Quartet I Exam Review – Who does the action?",
+  "s": "Quartet I chapter tests (第一課・第二課試験) + textbook",
+  "q": "「映画のシーンは…感動させてくれる」 Who is moved (感動する)?",
+  "a": "私達",
+  "w": [
+   "新海監督",
+   "スタッフ",
+   "賞をあげる人"
+  ],
+  "e": "The film makes us (the viewers) feel moved. Causative + てくれる = it does that for us."
+ },
+ {
+  "t": "Quartet I Exam Review – Who does the action?",
+  "s": "Quartet I chapter tests (第一課・第二課試験) + textbook",
+  "q": "「考えさせられるストーリー」 means a story that…",
+  "a": "makes you think",
+  "w": [
+   "the director thought up",
+   "is easy to think about",
+   "you must think about once"
+  ],
+  "e": "Causative-passive 考えさせられる = to be made to think (by the story)."
+ },
+ {
+  "t": "Quartet I Exam Review – Who does the action?",
+  "s": "Quartet I chapter tests (第一課・第二課試験) + textbook",
+  "q": "「母に野菜を食べさせられた」 Who ate the vegetables?",
+  "a": "わたし",
+  "w": [
+   "母",
+   "野菜を作った人",
+   "母とわたし"
+  ],
+  "e": "Causative-passive: I was made to eat (by mom)."
+ },
+ {
+  "t": "Quartet I Exam Review – Who does the action?",
+  "s": "Quartet I chapter tests (第一課・第二課試験) + textbook",
+  "q": "「父が弟に部屋を掃除させた」 Who cleaned?",
+  "a": "弟",
+  "w": [
+   "父",
+   "父と弟",
+   "わたし"
+  ],
+  "e": "AがBにVさせる: B (弟) does V."
+ },
+ {
+  "t": "Quartet I Exam Review – Who does the action?",
+  "s": "Quartet I chapter tests (第一課・第二課試験) + textbook",
+  "q": "「アニメに興味がある人なら…見たことがあるかもしれない」 Who might have seen it?",
+  "a": "アニメをよく見る人",
+  "w": [
+   "宮崎駿監督",
+   "新海誠監督",
+   "すずめの戸締りを見た人"
+  ],
+  "e": "なら sets the topic: people interested in anime."
+ },
+ {
+  "t": "Quartet I Exam Review – Fill-in grammar (文法)",
+  "s": "Quartet I chapter tests (第一課・第二課試験) + textbook",
+  "q": "けんこうのために、あまいものを（　）ようにしたほうがいい。",
+  "a": "食べない",
+  "w": [
+   "食べなく",
+   "食べないで",
+   "食べずに"
+  ],
+  "e": "Negative ようにする uses the plain ない form: 食べないようにする."
+ },
+ {
+  "t": "Quartet I Exam Review – Fill-in grammar (文法)",
+  "s": "Quartet I chapter tests (第一課・第二課試験) + textbook",
+  "q": "日本に行って、日本は（　）とおり、きれいな国だと思った。",
+  "a": "思っていた",
+  "w": [
+   "思う",
+   "思って",
+   "思おう"
+  ],
+  "e": "Expected-it-to-be: 思っていたとおり / 思ったとおり. Both past forms work; present 思う doesn't."
+ },
+ {
+  "t": "Quartet I Exam Review – Fill-in grammar (文法)",
+  "s": "Quartet I chapter tests (第一課・第二課試験) + textbook",
+  "q": "日本語を（　）ためにホストファミリーと毎晩話します。",
+  "a": "上手にする",
+  "w": [
+   "上手になる",
+   "上手になれる",
+   "上手だ"
+  ],
+  "e": "ために (purpose) needs a volitional action: 上手にする / 練習する. Non-volitional なる / 可能形 take ように instead."
+ },
+ {
+  "t": "Quartet I Exam Review – Fill-in grammar (文法)",
+  "s": "Quartet I chapter tests (第一課・第二課試験) + textbook",
+  "q": "日本語が（　）ように、毎晩話しています。",
+  "a": "上手になる",
+  "w": [
+   "上手にする",
+   "上手になるため",
+   "上手にさせる"
+  ],
+  "e": "ように (so that) goes with non-volitional verbs (なる, potential forms, ない)."
+ },
+ {
+  "t": "Quartet I Exam Review – Fill-in grammar (文法)",
+  "s": "Quartet I chapter tests (第一課・第二課試験) + textbook",
+  "q": "A：秋休みなのに予定がなくて… B：秋休みが（　）なら、いっしょに旅行に行かない？",
+  "a": "ひま",
+  "w": [
+   "ひまで",
+   "ひまだ",
+   "ひまな"
+  ],
+  "e": "な-adjective + なら: ひまなら (no だ, no で). Test 1: you wrote 秋休みでひま."
+ },
+ {
+  "t": "Quartet I Exam Review – Fill-in grammar (文法)",
+  "s": "Quartet I chapter tests (第一課・第二課試験) + textbook",
+  "q": "「〜なら、いっしょに…？」 What's the natural invitation ending?",
+  "a": "行かない？",
+  "w": [
+   "行く？",
+   "行った？",
+   "行きたい？"
+  ],
+  "e": "Invitation = ～ない？ or ～よう: いっしょに行かない？ / 行こうよ. Plain 行く？ just asks a question (−1 on test 1)."
+ },
+ {
+  "t": "Quartet I Exam Review – Fill-in grammar (文法)",
+  "s": "Quartet I chapter tests (第一課・第二課試験) + textbook",
+  "q": "日本語を勉強したのが（　）で、日本の文化に興味を持つようになった。",
+  "a": "きっかけ",
+  "w": [
+   "おかげ",
+   "ため",
+   "とおり"
+  ],
+  "e": "がきっかけで = what triggered a change (a one-time starting point), not a long-term reason."
+ },
+ {
+  "t": "Quartet I Exam Review – Fill-in grammar (文法)",
+  "s": "Quartet I chapter tests (第一課・第二課試験) + textbook",
+  "q": "Which uses きっかけ correctly?",
+  "a": "ルームメイトに会ったのがきっかけで、日本語を始めた。",
+  "w": [
+   "父が日本語を話せるのがきっかけで、日本語を勉強する。",
+   "日本が好きなのがきっかけで、日本語を勉強する。",
+   "日本語が難しいのがきっかけで、毎日練習する。"
+  ],
+  "e": "きっかけ = a specific event that started something. 'Dad speaks Japanese' is an ongoing reason, not a trigger — your teacher wrote 'this is reason, not きっかけ'."
+ },
+ {
+  "t": "Quartet I Exam Review – Fill-in grammar (文法)",
+  "s": "Quartet I chapter tests (第一課・第二課試験) + textbook",
+  "q": "天気予報（　）、明日は雪が降るらしい。",
+  "a": "によると",
+  "w": [
+   "にとって",
+   "について",
+   "によって"
+  ],
+  "e": "Information source + らしい / そうだ: Nによると."
+ },
+ {
+  "t": "Quartet I Exam Review – Fill-in grammar (文法)",
+  "s": "Quartet I chapter tests (第一課・第二課試験) + textbook",
+  "q": "勉強すれば（　）ほど、日本語が楽しくなる。",
+  "a": "する",
+  "w": [
+   "した",
+   "すれ",
+   "して"
+  ],
+  "e": "XばXほど: the same verb, ば-form then dictionary form: 勉強すればするほど."
+ },
+ {
+  "t": "Quartet I Exam Review – Fill-in grammar (文法)",
+  "s": "Quartet I chapter tests (第一課・第二課試験) + textbook",
+  "q": "安ければ（　）ほどいい。",
+  "a": "安い",
+  "w": [
+   "安く",
+   "安かった",
+   "安くて"
+  ],
+  "e": "い-adjective: 安ければ安いほど."
+ },
+ {
+  "t": "Quartet I Exam Review – Fill-in grammar (文法)",
+  "s": "Quartet I chapter tests (第一課・第二課試験) + textbook",
+  "q": "この仕事は大学で（　）できない仕事だ。",
+  "a": "しか",
+  "w": [
+   "だけ",
+   "も",
+   "さえ"
+  ],
+  "e": "しか + negative = only. Paired with ない; だけ goes with positive verbs."
+ },
+ {
+  "t": "Quartet I Exam Review – Fill-in grammar (文法)",
+  "s": "Quartet I chapter tests (第一課・第二課試験) + textbook",
+  "q": "来月、日本に留学する（　）。（I decided myself）",
+  "a": "ことにした",
+  "w": [
+   "ことになった",
+   "ようにした",
+   "ようになった"
+  ],
+  "e": "ことにする = my own decision. ことになる = decided by others / circumstances."
+ },
+ {
+  "t": "Quartet I Exam Review – Fill-in grammar (文法)",
+  "s": "Quartet I chapter tests (第一課・第二課試験) + textbook",
+  "q": "会社の決定で、来年から大阪で働く（　）。",
+  "a": "ことになった",
+  "w": [
+   "ことにした",
+   "ようにした",
+   "ようになった"
+  ],
+  "e": "Decided by the company, not you → ことになる."
+ },
+ {
+  "t": "Quartet I Exam Review – Fill-in grammar (文法)",
+  "s": "Quartet I chapter tests (第一課・第二課試験) + textbook",
+  "q": "先生の（　）、日本語が上手になりました。",
+  "a": "おかげで",
+  "w": [
+   "せいで",
+   "ために",
+   "きっかけで"
+  ],
+  "e": "おかげで = thanks to (a good result). せいで = because of (a bad result)."
+ },
+ {
+  "t": "Quartet I Exam Review – Fill-in grammar (文法)",
+  "s": "Quartet I chapter tests (第一課・第二課試験) + textbook",
+  "q": "冬になって、だんだん寒くなって（　）。",
+  "a": "きた",
+  "w": [
+   "いった",
+   "おいた",
+   "しまった"
+  ],
+  "e": "～てくる = change up to now / toward the speaker. ～ていく = change from now on."
+ },
+ {
+  "t": "Quartet I Exam Review – Fill-in grammar (文法)",
+  "s": "Quartet I chapter tests (第一課・第二課試験) + textbook",
+  "q": "これから日本の人口はへって（　）だろう。",
+  "a": "いく",
+  "w": [
+   "くる",
+   "みる",
+   "おく"
+  ],
+  "e": "From now into the future → ～ていく."
+ },
+ {
+  "t": "Quartet I Exam Review – Fill-in grammar (文法)",
+  "s": "Quartet I chapter tests (第一課・第二課試験) + textbook",
+  "q": "Which ～てくる/～ていく sentence fits an email asking for help with a speech contest?",
+  "a": "来月スピーチコンテストに出ることになりました。",
+  "w": [
+   "来月スピーチコンテストにしていきます。",
+   "来週でスピーチコンテストにしてきます。",
+   "スピーチコンテストに出てきています。"
+  ],
+  "e": "Your test 2 sentence 来週でスピーチコンテストにしていきます had three problems: 来週で (no で with time words), にする, and ～ていく. ことになりました works naturally."
+ },
+ {
+  "t": "Quartet I Exam Review – Fill-in grammar (文法)",
+  "s": "Quartet I chapter tests (第一課・第二課試験) + textbook",
+  "q": "毎日漢字を練習する（　）。（I make a point of doing it）",
+  "a": "ようにしている",
+  "w": [
+   "ようになっている",
+   "ことになっている",
+   "ことにした"
+  ],
+  "e": "ようにしている = make an effort to do something habitually."
+ },
+ {
+  "t": "Quartet I Exam Review – Fill-in grammar (文法)",
+  "s": "Quartet I chapter tests (第一課・第二課試験) + textbook",
+  "q": "日本に住んで、さしみが食べられる（　）。",
+  "a": "ようになった",
+  "w": [
+   "ようにした",
+   "ことにした",
+   "ことになった"
+  ],
+  "e": "Change in ability/habit → potential + ようになる."
+ },
+ {
+  "t": "Quartet I Exam Review – Fill-in grammar (文法)",
+  "s": "Quartet I chapter tests (第一課・第二課試験) + textbook",
+  "q": "「Nらしい」(typical): 今日は春（　）天気だ。",
+  "a": "らしい",
+  "w": [
+   "のような",
+   "みたいな",
+   "そうな"
+  ],
+  "e": "N+らしい = having the typical qualities of N: 春らしい天気, 男らしい."
+ },
+ {
+  "t": "Quartet I Exam Review – Style & composition (作文)",
+  "s": "Quartet I chapter tests (第一課・第二課試験) + textbook",
+  "q": "Self-introduction post on Japanese SNS to people you don't know. Which style?",
+  "a": "です・ます体",
+  "w": [
+   "だ体 (casual)",
+   "である体",
+   "敬語 only"
+  ],
+  "e": "Your teacher wrote 'why casual for self-intro?' (test 1). Strangers/teacher/email → です・ます."
+ },
+ {
+  "t": "Quartet I Exam Review – Style & composition (作文)",
+  "s": "Quartet I chapter tests (第一課・第二課試験) + textbook",
+  "q": "Which is the best opening line for an SNS self-intro?",
+  "a": "はじめまして。トフィクです。",
+  "w": [
+   "始めた、トフィクだ。",
+   "おす、トフィクだよ。",
+   "トフィクである。"
+  ],
+  "e": "Use です・ます and a normal greeting. 始めた、トフィクだ lost points for casual style."
+ },
+ {
+  "t": "Quartet I Exam Review – Style & composition (作文)",
+  "s": "Quartet I chapter tests (第一課・第二課試験) + textbook",
+  "q": "Email to a former teacher. Natural opening after 山下先生?",
+  "a": "おひさしぶりです。先学期、会話の授業を取っていたトフィクです。",
+  "w": [
+   "こんにちは。トフィクだ。",
+   "やあ、先生。トフィクだよ。",
+   "おひさしぶり。トフィクである。"
+  ],
+  "e": "Same pattern as the reading's email: おひさしぶりです + who you are (relative clause)."
+ },
+ {
+  "t": "Quartet I Exam Review – Style & composition (作文)",
+  "s": "Quartet I chapter tests (第一課・第二課試験) + textbook",
+  "q": "Most polite way to ask a teacher to check your script?",
+  "a": "スクリプトを見ていただけないでしょうか。",
+  "w": [
+   "スクリプトをチェックおねがいします。",
+   "スクリプトを見てくれ。",
+   "スクリプトを見てもいい？"
+  ],
+  "e": "～ていただけないでしょうか is the request form from the reading. Test 2's チェックおねがいします was marked down."
+ },
+ {
+  "t": "Quartet I Exam Review – Style & composition (作文)",
+  "s": "Quartet I chapter tests (第一課・第二課試験) + textbook",
+  "q": "Polite apology for a sudden request in an email?",
+  "a": "お忙しいところ申し訳ありませんが、よろしくお願いいたします。",
+  "w": [
+   "忙しいのにごめんね、よろしく。",
+   "いそがしいでしょう、たのむよ。",
+   "急だけど、よろしくね。"
+  ],
+  "e": "Stock phrase from the reading — reuse it in your 作文."
+ },
+ {
+  "t": "Quartet I Exam Review – Style & composition (作文)",
+  "s": "Quartet I chapter tests (第一課・第二課試験) + textbook",
+  "q": "The 作文 tells you to use 4+ expressions and 下線をひく. What else should you do?",
+  "a": "Use all the kanji you've learned",
+  "w": [
+   "Write it all in hiragana",
+   "Write only 3 sentences",
+   "Use casual だ style"
+  ],
+  "e": "Rubric: content, grammar, kanji & spelling, complexity, amount/format. Kanji count; the sentence count (7–8文) matters too."
+ },
+ {
+  "t": "Quartet I Exam Review – Style & composition (作文)",
+  "s": "Quartet I chapter tests (第一課・第二課試験) + textbook",
+  "q": "In です・ます style, 'Japanese is still difficult, but…' is:",
+  "a": "日本語はまだ難しいですが、",
+  "w": [
+   "日本語はまで難しいですが、",
+   "日本語はまだ難しいだが、",
+   "日本語はまだ難しくてが、"
+  ],
+  "e": "まだ (still) — test 2 had まで (until). い-adjective + ですが."
+ },
+ {
+  "t": "Quartet I Exam Review – Style & composition (作文)",
+  "s": "Quartet I chapter tests (第一課・第二課試験) + textbook",
+  "q": "「ぼくは」 in a formal email to a teacher is better as:",
+  "a": "わたしは",
+  "w": [
+   "おれは",
+   "じぶんは",
+   "あたしは"
+  ],
+  "e": "Formal writing → わたし (or わたくし)."
+ },
+ {
+  "t": "Quartet I Exam Review – Reading skills (読解)",
+  "s": "Quartet I chapter tests (第一課・第二課試験) + textbook",
+  "q": "「美しい絵と心に残る話がある彼の作品」 Where does the modifier of 彼の作品 begin?",
+  "a": "美しい",
+  "w": [
+   "心",
+   "残る",
+   "話"
+  ],
+  "e": "The whole clause 美しい絵と心に残る話がある modifies 彼の作品, so it starts at 美しい. You picked 話 on test 1."
+ },
+ {
+  "t": "Quartet I Exam Review – Reading skills (読解)",
+  "s": "Quartet I chapter tests (第一課・第二課試験) + textbook",
+  "q": "「何がどうして愛され続けるのですか」 should be answered as:",
+  "a": "彼の作品が、美しい絵と心に残る話があるからです。",
+  "w": [
+   "美しい絵と心に残る話があるの作品があるからです。",
+   "彼が監督だからです。",
+   "アニメが好きだからです。"
+  ],
+  "e": "Answer both 何が (彼の作品) and どうして (からです). Don't put の between a verb and a noun."
+ },
+ {
+  "t": "Quartet I Exam Review – Reading skills (読解)",
+  "s": "Quartet I chapter tests (第一課・第二課試験) + textbook",
+  "q": "「重くならないようにした」 about 君の名は。 means the director:",
+  "a": "kept it from becoming too serious",
+  "w": [
+   "made it a difficult story",
+   "made it heavier on purpose",
+   "made people cry"
+  ],
+  "e": "ストーリーはコミカルで、重くならないように → light, comic. You chose 難しい話にした."
+ },
+ {
+  "t": "Quartet I Exam Review – Reading skills (読解)",
+  "s": "Quartet I chapter tests (第一課・第二課試験) + textbook",
+  "q": "「むし暑い季節が終わり、紅葉の美しい季節になりました」 What season is it now?",
+  "a": "秋",
+  "w": [
+   "夏",
+   "冬",
+   "春"
+  ],
+  "e": "紅葉 (autumn leaves). Write 秋です, not 今秋です."
+ },
+ {
+  "t": "Quartet I Exam Review – Reading skills (読解)",
+  "s": "Quartet I chapter tests (第一課・第二課試験) + textbook",
+  "q": "In a letter, 「そちら」 (line 4) refers to:",
+  "a": "the place where the reader is (北海道)",
+  "w": [
+   "the writer's town (京都)",
+   "the school where she works now",
+   "America"
+  ],
+  "e": "そちら = your side / where you are."
+ },
+ {
+  "t": "Quartet I Exam Review – Reading skills (読解)",
+  "s": "Quartet I chapter tests (第一課・第二課試験) + textbook",
+  "q": "手紙の「拝啓」と「敬具」は何ですか。",
+  "a": "手紙の始めと終わりのあいさつ",
+  "w": [
+   "先生と学生の名前",
+   "季節のあいさつ",
+   "手紙の日付と場所"
+  ],
+  "e": "Formal letter opener and closer, always paired."
+ },
+ {
+  "t": "Quartet I Exam Review – Reading skills (読解)",
+  "s": "Quartet I chapter tests (第一課・第二課試験) + textbook",
+  "q": "「チューターの募集を見つけた」 Did the teacher introduce the job to John?",
+  "a": "No — John found the posting himself",
+  "w": [
+   "Yes — the teacher told him",
+   "Yes — a friend did",
+   "It doesn't say"
+  ],
+  "e": "見つけた = he found it. Test 2 marked ○ wrong on this."
+ },
+ {
+  "t": "Quartet I Exam Review – Reading skills (読解)",
+  "s": "Quartet I chapter tests (第一課・第二課試験) + textbook",
+  "q": "「おかげさまで」 in a thank-you letter means:",
+  "a": "thanks to you (polite set phrase)",
+  "w": [
+   "unfortunately",
+   "by the way",
+   "as expected"
+  ],
+  "e": "Used to report good news while thanking the reader."
+ }
+]

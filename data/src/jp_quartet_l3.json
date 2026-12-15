@@ -1,0 +1,686 @@
+[
+ {
+  "t": "Quartet I L3 – ～うちに",
+  "s": "Quartet I L3 文型・表現ノート (pp.75–81)",
+  "q": "日本にいる（　）、日本人の友達をたくさん作りたい。",
+  "a": "うちに",
+  "w": [
+   "うちは",
+   "あいだ",
+   "までに"
+  ],
+  "e": "X うちに Y: do Y while X lasts — it'd be too late after X ends."
+ },
+ {
+  "t": "Quartet I L3 – ～うちに",
+  "s": "Quartet I L3 文型・表現ノート (pp.75–81)",
+  "q": "暗く（　）うちに、家に帰ろう。",
+  "a": "ならない",
+  "w": [
+   "なる",
+   "なった",
+   "なって"
+  ],
+  "e": "Vないうちに = before V happens (hurry). 暗くならないうちに = before it gets dark."
+ },
+ {
+  "t": "Quartet I L3 – ～うちに",
+  "s": "Quartet I L3 文型・表現ノート (pp.75–81)",
+  "q": "学生（　）うちに、いろいろな本を読んでおいたほうがいい。",
+  "a": "の",
+  "w": [
+   "な",
+   "だ",
+   "で"
+  ],
+  "e": "N + の + うちに: 学生のうちに. な-adj + な; い-adj as is."
+ },
+ {
+  "t": "Quartet I L3 – ～うちに",
+  "s": "Quartet I L3 文型・表現ノート (pp.75–81)",
+  "q": "Which is correct?",
+  "a": "日本にいるうちは、英語を話しません。",
+  "w": [
+   "日本にいるうちに、英語を話しません。",
+   "日本にいたうちに、英語を話しません。",
+   "日本にいるうちで、英語を話しません。"
+  ],
+  "e": "Y can't be negative with うちに; use うちは instead (textbook 例)."
+ },
+ {
+  "t": "Quartet I L3 – ～うちに",
+  "s": "Quartet I L3 文型・表現ノート (pp.75–81)",
+  "q": "Compared with 間に, うちに adds:",
+  "a": "a sense that it'll be too late once X ends",
+  "w": [
+   "a sense of a fixed deadline date",
+   "a sense of the action being repeated",
+   "nothing — they are identical"
+  ],
+  "e": "「slightly increased sense of imminence compared with 間に」."
+ },
+ {
+  "t": "Quartet I L3 – ～うちに",
+  "s": "Quartet I L3 文型・表現ノート (pp.75–81)",
+  "q": "ジョージが出かけて（　）うちに、準備をしておこう。",
+  "a": "いる",
+  "w": [
+   "いない",
+   "いた",
+   "いく"
+  ],
+  "e": "Vているうちに = while (the state continues)."
+ },
+ {
+  "t": "Quartet I L3 – 何と言っても",
+  "s": "Quartet I L3 文型・表現ノート (pp.75–81)",
+  "q": "春の楽しみといえば、（　）お花見だろう。",
+  "a": "何と言っても",
+  "w": [
+   "何と言えば",
+   "何でも",
+   "何といっしょに"
+  ],
+  "e": "何と言っても X = undeniably X; X is the best fit no matter who you ask."
+ },
+ {
+  "t": "Quartet I L3 – 何と言っても",
+  "s": "Quartet I L3 文型・表現ノート (pp.75–81)",
+  "q": "何と言っても expresses:",
+  "a": "the speaker's belief that X is undeniably the best",
+  "w": [
+   "that X is only one of many options",
+   "that nobody can say what X is",
+   "a polite refusal"
+  ],
+  "e": "「no matter who you ask, X would be considered the best」."
+ },
+ {
+  "t": "Quartet I L3 – 何と言っても",
+  "s": "Quartet I L3 文型・表現ノート (pp.75–81)",
+  "q": "Natural answer to 「日本の伝統的なスポーツと言えば？」",
+  "a": "何と言ってもすもうだと思います。",
+  "w": [
+   "何と言ってもすもうとは限りません。",
+   "すもうからといって何と言っても。",
+   "何と言ってもすもうのうちにです。"
+  ],
+  "e": "Textbook model: 何と言ってもすもうだと思います."
+ },
+ {
+  "t": "Quartet I L3 – Nにとって",
+  "s": "Quartet I L3 文型・表現ノート (pp.75–81)",
+  "q": "家族と過ごす時間は、私（　）一番大切なものです。",
+  "a": "にとって",
+  "w": [
+   "について",
+   "によって",
+   "として"
+  ],
+  "e": "Nにとって = from N's point of view, describing a quality (大切, 難しい, 便利…)."
+ },
+ {
+  "t": "Quartet I L3 – Nにとって",
+  "s": "Quartet I L3 文型・表現ノート (pp.75–81)",
+  "q": "Which is WRONG?",
+  "a": "私にとって、旅行が好きだ。",
+  "w": [
+   "私にとって、旅行は大切だ。",
+   "外国人にとって、漢字は難しい。",
+   "学生にとって、図書館は便利だ。"
+  ],
+  "e": "にとって can't be used with personal-opinion words like 好き, 嫌い, いい, 賛成, 反対. Use 私は旅行が好きだ."
+ },
+ {
+  "t": "Quartet I L3 – Nにとって",
+  "s": "Quartet I L3 文型・表現ノート (pp.75–81)",
+  "q": "体（　）重要なものの一つは、水だ。",
+  "a": "にとって",
+  "w": [
+   "として",
+   "によって",
+   "のうちに"
+  ],
+  "e": "Quality (重要) from the perspective of 体."
+ },
+ {
+  "t": "Quartet I L3 – Nにとって",
+  "s": "Quartet I L3 文型・表現ノート (pp.75–81)",
+  "q": "Nにとって: N is usually…",
+  "a": "a person or group (私, 学生, 日本, 町)",
+  "w": [
+   "a time expression",
+   "a verb in plain form",
+   "a place you go to"
+  ],
+  "e": "And X is a quality word: 難しい, 大切, 必要, 便利."
+ },
+ {
+  "t": "Quartet I L3 – Nとして",
+  "s": "Quartet I L3 文型・表現ノート (pp.75–81)",
+  "q": "彼は翻訳家（　）働いています。",
+  "a": "として",
+  "w": [
+   "にとって",
+   "によって",
+   "らしく"
+  ],
+  "e": "Nとして = as N (role/capacity)."
+ },
+ {
+  "t": "Quartet I L3 – Nとして",
+  "s": "Quartet I L3 文型・表現ノート (pp.75–81)",
+  "q": "いいえいいえ。趣味（　）やっているだけです。",
+  "a": "として",
+  "w": [
+   "にとって",
+   "のために",
+   "によると"
+  ],
+  "e": "As a hobby → 趣味として."
+ },
+ {
+  "t": "Quartet I L3 – Nとして",
+  "s": "Quartet I L3 文型・表現ノート (pp.75–81)",
+  "q": "私はスマホを辞書や目覚まし時計（　）使っているよ。",
+  "a": "として",
+  "w": [
+   "にとって",
+   "によって",
+   "のように"
+  ],
+  "e": "Using X as Y → Yとして使う."
+ },
+ {
+  "t": "Quartet I L3 – Nとして",
+  "s": "Quartet I L3 文型・表現ノート (pp.75–81)",
+  "q": "「にとって」 vs 「として」: 'Osaka is famous AS one of Japan's top sightseeing spots.'",
+  "a": "大阪は観光地の一つとして有名だ。",
+  "w": [
+   "大阪は観光地の一つにとって有名だ。",
+   "大阪は観光地の一つによって有名だ。",
+   "大阪は観光地の一つのうちに有名だ。"
+  ],
+  "e": "Role/capacity → として. Perspective → にとって."
+ },
+ {
+  "t": "Quartet I L3 – ～ため（に）(cause)",
+  "s": "Quartet I L3 文型・表現ノート (pp.75–81)",
+  "q": "台風の（　）、電車が20分遅れております。",
+  "a": "ため",
+  "w": [
+   "ように",
+   "おかげで",
+   "とおり"
+  ],
+  "e": "Nのため(に) = due to N (formal cause). Train announcements love this."
+ },
+ {
+  "t": "Quartet I L3 – ～ため（に）(cause)",
+  "s": "Quartet I L3 文型・表現ノート (pp.75–81)",
+  "q": "あのバスは不便（　）ために、使う人が少ない。",
+  "a": "な",
+  "w": [
+   "だ",
+   "の",
+   "で"
+  ],
+  "e": "な-adj + な + ため: 不便なために. N + の: 台風のため."
+ },
+ {
+  "t": "Quartet I L3 – ～ため（に）(cause)",
+  "s": "Quartet I L3 文型・表現ノート (pp.75–81)",
+  "q": "「母が病気になったため、留学できなかった。」 Here ため means:",
+  "a": "because (cause)",
+  "w": [
+   "in order to (purpose)",
+   "for the benefit of",
+   "instead of"
+  ],
+  "e": "Past/state + ため = reason. Dictionary-form volitional verb + ために = purpose (L1)."
+ },
+ {
+  "t": "Quartet I L3 – ～ため（に）(cause)",
+  "s": "Quartet I L3 文型・表現ノート (pp.75–81)",
+  "q": "ため（に）for cause is ___ than ので or から.",
+  "a": "more formal",
+  "w": [
+   "more casual",
+   "more polite only in speech",
+   "exactly as formal"
+  ],
+  "e": "Used in writing and announcements."
+ },
+ {
+  "t": "Quartet I L3 – Nによって (depending on)",
+  "s": "Quartet I L3 文型・表現ノート (pp.75–81)",
+  "q": "文化や習慣は国（　）異なる。",
+  "a": "によって",
+  "w": [
+   "にとって",
+   "として",
+   "について"
+  ],
+  "e": "Nによって 違う/異なる/変わる = differs depending on N."
+ },
+ {
+  "t": "Quartet I L3 – Nによって (depending on)",
+  "s": "Quartet I L3 文型・表現ノート (pp.75–81)",
+  "q": "人（　）感じ方は違うかもしれない。",
+  "a": "によって",
+  "w": [
+   "にとって",
+   "として",
+   "のために"
+  ],
+  "e": "Depending on the person."
+ },
+ {
+  "t": "Quartet I L3 – Nによって (depending on)",
+  "s": "Quartet I L3 文型・表現ノート (pp.75–81)",
+  "q": "Which verb usually follows 「Nによって」(depending on)?",
+  "a": "変わる",
+  "w": [
+   "好きだ",
+   "食べる",
+   "行く"
+  ],
+  "e": "違う, 異なる, 変わる etc."
+ },
+ {
+  "t": "Quartet I L3 – Nによって (depending on)",
+  "s": "Quartet I L3 文型・表現ノート (pp.75–81)",
+  "q": "どれだけ働く（　）によって給料は変わる。",
+  "a": "か",
+  "w": [
+   "の",
+   "と",
+   "が"
+  ],
+  "e": "Embedded questions work as N: どれだけ働くかによって."
+ },
+ {
+  "t": "Quartet I L3 – ～べきだ／べきではない",
+  "s": "Quartet I L3 文型・表現ノート (pp.75–81)",
+  "q": "困っている人がいたら、助ける（　）だと思います。",
+  "a": "べき",
+  "w": [
+   "はず",
+   "わけ",
+   "よう"
+  ],
+  "e": "Vる + べきだ = should (opinion about matters in general)."
+ },
+ {
+  "t": "Quartet I L3 – ～べきだ／べきではない",
+  "s": "Quartet I L3 文型・表現ノート (pp.75–81)",
+  "q": "する + べき can also be shortened to:",
+  "a": "すべきだ",
+  "w": [
+   "しべきだ",
+   "せべきだ",
+   "さべきだ"
+  ],
+  "e": "するべきだ / すべきだ."
+ },
+ {
+  "t": "Quartet I L3 – ～べきだ／べきではない",
+  "s": "Quartet I L3 文型・表現ノート (pp.75–81)",
+  "q": "About YOUR OWN duty ('I should study more'), the textbook prefers:",
+  "a": "私はもっと勉強しなければならない。",
+  "w": [
+   "私はもっと勉強すべきだ。",
+   "私はもっと勉強するべきではない。",
+   "私はもっと勉強したべきだ。"
+  ],
+  "e": "For yourself use ～なければならない; べき sounds odd (textbook marks it ?)."
+ },
+ {
+  "t": "Quartet I L3 – ～べきだ／べきではない",
+  "s": "Quartet I L3 文型・表現ノート (pp.75–81)",
+  "q": "Which is WRONG (a rule/regulation)?",
+  "a": "日本では、車は左側を走るべきだ。",
+  "w": [
+   "日本では、車は左側を走らなければならない。",
+   "うそをつくべきではありません。",
+   "席をゆずるべきだよね。"
+  ],
+  "e": "Rules/laws use ～なければならない or ～てはいけない, not べき."
+ },
+ {
+  "t": "Quartet I L3 – ～べきだ／べきではない",
+  "s": "Quartet I L3 文型・表現ノート (pp.75–81)",
+  "q": "どんなときも、うそをつく（　）。",
+  "a": "べきではありません",
+  "w": [
+   "べきだではない",
+   "べくありません",
+   "べきません"
+  ],
+  "e": "Negative: べきではない / べきではありません."
+ },
+ {
+  "t": "Quartet I L3 – ～からといって",
+  "s": "Quartet I L3 文型・表現ノート (pp.75–81)",
+  "q": "悪い点を1回取った（　）、そんなに落ち込まないで。",
+  "a": "からといって",
+  "w": [
+   "からこそ",
+   "ために",
+   "おかげで"
+  ],
+  "e": "X からといって Y ない = X isn't a good enough reason for Y."
+ },
+ {
+  "t": "Quartet I L3 – ～からといって",
+  "s": "Quartet I L3 文型・表現ノート (pp.75–81)",
+  "q": "日本に住んでいたからといって、日本語が話せる（　）。",
+  "a": "とは限らない",
+  "w": [
+   "はずだ",
+   "にちがいない",
+   "ことにする"
+  ],
+  "e": "からといって usually ends with とは限らない, ～てはいけない, ～わけではない."
+ },
+ {
+  "t": "Quartet I L3 – ～からといって",
+  "s": "Quartet I L3 文型・表現ノート (pp.75–81)",
+  "q": "お金持ち（　）からといって、幸せとは限らない。",
+  "a": "だ",
+  "w": [
+   "な",
+   "の",
+   "で"
+  ],
+  "e": "Plain form + からといって: N + だ."
+ },
+ {
+  "t": "Quartet I L3 – ～からといって",
+  "s": "Quartet I L3 文型・表現ノート (pp.75–81)",
+  "q": "Casual short form of からといって:",
+  "a": "からって",
+  "w": [
+   "からと",
+   "からで",
+   "からいって"
+  ],
+  "e": "試合に勝てないからって、あきらめないで！"
+ },
+ {
+  "t": "Quartet I L3 – ～とは限らない",
+  "s": "Quartet I L3 文型・表現ノート (pp.75–81)",
+  "q": "高いレストランの料理がおいしい（　）よ。",
+  "a": "とは限らない",
+  "w": [
+   "からといって",
+   "にとって",
+   "べきだ"
+  ],
+  "e": "Partial negation: it's not always the case that…"
+ },
+ {
+  "t": "Quartet I L3 – ～とは限らない",
+  "s": "Quartet I L3 文型・表現ノート (pp.75–81)",
+  "q": "とは限らない is often used with:",
+  "a": "必ずしも, いつも, みんな",
+  "w": [
+   "絶対に, きっと, たぶん",
+   "まだ, もう, すぐ",
+   "ぜひ, どうぞ, ちょっと"
+  ],
+  "e": "必ずしも外国人がみんな納豆が嫌いだとは限りません."
+ },
+ {
+  "t": "Quartet I L3 – ～とは限らない",
+  "s": "Quartet I L3 文型・表現ノート (pp.75–81)",
+  "q": "納豆が嫌い（　）とは限りません。 What can fill the blank?",
+  "a": "だ (or nothing)",
+  "w": [
+   "な",
+   "の",
+   "で"
+  ],
+  "e": "な-adj / N + (だ) + とは限らない."
+ },
+ {
+  "t": "Quartet I L3 – ～とは限らない",
+  "s": "Quartet I L3 文型・表現ノート (pp.75–81)",
+  "q": "「どの店でもカードが使えるとは限らない」 means:",
+  "a": "Not every store necessarily takes cards.",
+  "w": [
+   "No store takes cards.",
+   "Every store takes cards.",
+   "Cards are limited to one store."
+  ],
+  "e": "Partial negation, not total."
+ },
+ {
+  "t": "Quartet I L3 – ～のに (purpose/use)",
+  "s": "Quartet I L3 文型・表現ノート (pp.75–81)",
+  "q": "ここから東京駅まで行く（　）電車でどれぐらいかかる？",
+  "a": "のに",
+  "w": [
+   "ために",
+   "ように",
+   "うちに"
+  ],
+  "e": "Vる + のに + かかる/使う/必要だ/便利だ/役に立つ = for the purpose of."
+ },
+ {
+  "t": "Quartet I L3 – ～のに (purpose/use)",
+  "s": "Quartet I L3 文型・表現ノート (pp.75–81)",
+  "q": "Which word naturally follows 「Vるのに」(purpose)?",
+  "a": "便利だ",
+  "w": [
+   "好きだ",
+   "行きたい",
+   "楽しい"
+  ],
+  "e": "Limited to 使う, 必要だ, 便利だ, 役に立つ, かかる etc."
+ },
+ {
+  "t": "Quartet I L3 – ～のに (purpose/use)",
+  "s": "Quartet I L3 文型・表現ノート (pp.75–81)",
+  "q": "このカードは図書館で本を借りる（　）必要です。",
+  "a": "のに",
+  "w": [
+   "ので",
+   "から",
+   "ように"
+  ],
+  "e": "Purpose + 必要."
+ },
+ {
+  "t": "Quartet I L3 – ～のに (purpose/use)",
+  "s": "Quartet I L3 文型・表現ノート (pp.75–81)",
+  "q": "「ところで」は話題を変える（　）便利な表現だ。",
+  "a": "のに",
+  "w": [
+   "ために",
+   "うちに",
+   "から"
+  ],
+  "e": "Purpose + 便利."
+ },
+ {
+  "t": "Quartet I L3 – ～のに (purpose/use)",
+  "s": "Quartet I L3 文型・表現ノート (pp.75–81)",
+  "q": "「窓をきれいにするのに古いタオルを使っています」 のに here means:",
+  "a": "for (the purpose of)",
+  "w": [
+   "even though",
+   "because",
+   "while"
+  ],
+  "e": "Not the 'even though' のに — that one is followed by a contrast, not 使う/必要/便利."
+ },
+ {
+  "t": "Quartet I L3 – あげる/くれる/もらう",
+  "s": "Quartet I L3 文型・表現ノート (pp.75–81)",
+  "q": "研は私にプレゼントを（　）。",
+  "a": "くれました",
+  "w": [
+   "あげました",
+   "もらいました",
+   "さしあげました"
+  ],
+  "e": "Giving TO me → くれる. 研は私にあげました is wrong."
+ },
+ {
+  "t": "Quartet I L3 – あげる/くれる/もらう",
+  "s": "Quartet I L3 文型・表現ノート (pp.75–81)",
+  "q": "私は研にプレゼントを（　）。 (I gave)",
+  "a": "あげました",
+  "w": [
+   "くれました",
+   "もらいました",
+   "いただきました"
+  ],
+  "e": "I'm the giver → あげる. 研は私にもらいました is wrong."
+ },
+ {
+  "t": "Quartet I L3 – あげる/くれる/もらう",
+  "s": "Quartet I L3 文型・表現ノート (pp.75–81)",
+  "q": "(私は) サラ（　）プレゼントをもらいました。",
+  "a": "に",
+  "w": [
+   "が",
+   "を",
+   "で"
+  ],
+  "e": "もらう: Receiver は Giver に 物 を もらう."
+ },
+ {
+  "t": "Quartet I L3 – あげる/くれる/もらう",
+  "s": "Quartet I L3 文型・表現ノート (pp.75–81)",
+  "q": "田中部長は私の子どもにプレゼントを（　）。",
+  "a": "くださいました",
+  "w": [
+   "さしあげました",
+   "いただきました",
+   "あげました"
+  ],
+  "e": "くれる works for my in-group (私の子ども) too; honorific くれる → くださる."
+ },
+ {
+  "t": "Quartet I L3 – あげる/くれる/もらう",
+  "s": "Quartet I L3 文型・表現ノート (pp.75–81)",
+  "q": "私は先生におみやげを（　）。",
+  "a": "いただきました",
+  "w": [
+   "くださいました",
+   "さしあげました",
+   "くれました"
+  ],
+  "e": "もらう from a superior → humble いただく."
+ },
+ {
+  "t": "Quartet I L3 – あげる/くれる/もらう",
+  "s": "Quartet I L3 文型・表現ノート (pp.75–81)",
+  "q": "Humble form of あげる / honorific form of くれる / humble form of もらう:",
+  "a": "さしあげる / くださる / いただく",
+  "w": [
+   "いただく / さしあげる / くださる",
+   "くださる / いただく / さしあげる",
+   "さしあげる / いただく / くださる"
+  ],
+  "e": "Memorize as a set."
+ },
+ {
+  "t": "Quartet I L3 – あげる/くれる/もらう",
+  "s": "Quartet I L3 文型・表現ノート (pp.75–81)",
+  "q": "ジョージは絵理に指輪を買って（　）。",
+  "a": "あげました",
+  "w": [
+   "くれました",
+   "もらいました",
+   "いただきました"
+  ],
+  "e": "George does the favor for Eri (not me) → ～てあげる."
+ },
+ {
+  "t": "Quartet I L3 – あげる/くれる/もらう",
+  "s": "Quartet I L3 文型・表現ノート (pp.75–81)",
+  "q": "絵理はジョージに指輪を買って（　）。",
+  "a": "もらいました",
+  "w": [
+   "あげました",
+   "くれました",
+   "さしあげました"
+  ],
+  "e": "Eri is the receiver; giver takes に → ～てもらう."
+ },
+ {
+  "t": "Quartet I L3 – あげる/くれる/もらう",
+  "s": "Quartet I L3 文型・表現ノート (pp.75–81)",
+  "q": "（私は）日本人の友達に日本語を教えて（　）。",
+  "a": "もらいました",
+  "w": [
+   "あげました",
+   "くれました",
+   "さしあげました"
+  ],
+  "e": "I receive the favor from my friend (に) → ～てもらいました."
+ },
+ {
+  "t": "Quartet I L3 – あげる/くれる/もらう",
+  "s": "Quartet I L3 文型・表現ノート (pp.75–81)",
+  "q": "日本人の友達は日本語を教えて（　）。",
+  "a": "くれました",
+  "w": [
+   "あげました",
+   "もらいました",
+   "いただきました"
+  ],
+  "e": "Friend does it for me → ～てくれました."
+ },
+ {
+  "t": "Quartet I L3 – あげる/くれる/もらう",
+  "s": "Quartet I L3 文型・表現ノート (pp.75–81)",
+  "q": "私は母（　）スーパーに行ってあげました。",
+  "a": "のために",
+  "w": [
+   "に",
+   "を",
+   "が"
+  ],
+  "e": "If the verb doesn't take the receiver as its object (行く), use ～のために."
+ },
+ {
+  "t": "Quartet I L3 – あげる/くれる/もらう",
+  "s": "Quartet I L3 文型・表現ノート (pp.75–81)",
+  "q": "Why is 「先生、荷物を持ってさしあげます」 a problem?",
+  "a": "～てあげる to a superior sounds like showing off the favor, even with さしあげる",
+  "w": [
+   "さしあげる is casual speech",
+   "持つ can't take ～て form",
+   "It should be くださいます"
+  ],
+  "e": "Use お持ちしましょうか instead."
+ },
+ {
+  "t": "Quartet I L3 – あげる/くれる/もらう",
+  "s": "Quartet I L3 文型・表現ノート (pp.75–81)",
+  "q": "Difference between 友達が教えてくれた and 友達に教えてもらった?",
+  "a": "もらう implies I asked for the favor",
+  "w": [
+   "くれる implies I asked for it",
+   "They mean opposite things",
+   "もらう is only for objects"
+  ],
+  "e": "Both show gratitude; ～てもらう suggests it was requested."
+ },
+ {
+  "t": "Quartet I L3 – あげる/くれる/もらう",
+  "s": "Quartet I L3 文型・表現ノート (pp.75–81)",
+  "q": "In ～てもらう, the giver always takes:",
+  "a": "に",
+  "w": [
+   "は",
+   "が",
+   "を"
+  ],
+  "e": "私は父に駅まで送ってもらいました."
+ }
+]

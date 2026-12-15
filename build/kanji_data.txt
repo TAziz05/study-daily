@@ -554,176 +554,389 @@ G1L12|色|color|色|いろ|color
 G1L12|色|color|景色|けしき|scenery
 G1L12|色|color|特色|とくしょく|characteristic
 G2L13|物|thing|食べ物|たべもの|food
-G2L13|鳥|bird|鳥|とり|bird
-G2L13|料|fee; materials|料理|りょうり|cooking; cuisine
-G2L13|理|reason; logic|料理|りょうり|cooking; cuisine
+G2L13|物|thing|飲み物|のみもの|drink
+G2L13|物|thing|買い物|かいもの|shopping
+G2L13|物|thing|動物|どうぶつ|animal
+G2L13|鳥|bird|鳥|とり|bird; poultry
+G2L13|料|ingredients; fare|料理|りょうり|cooking
+G2L13|料|ingredients; fare|授業料|じゅぎょうりょう|tuition
+G2L13|理|reason|理由|りゆう|reason
+G2L13|理|reason|無理な|むりな|impossible
 G2L13|特|special|特に|とくに|especially
-G2L13|安|cheap; peaceful|安い|やすい|cheap
-G2L13|飯|meal; cooked rice|ご飯|ごはん|rice; meal
+G2L13|特|special|特別な|とくべつな|special
+G2L13|安|cheap; ease|安い|やすい|cheap
+G2L13|安|cheap; ease|安全な|あんぜんな|safe
+G2L13|飯|food; cooked rice|ご飯|ごはん|rice; meal
+G2L13|飯|food; cooked rice|朝ご飯|あさごはん|breakfast
 G2L13|肉|meat|肉|にく|meat
-G2L13|悪|bad|悪い|わるい|bad
+G2L13|肉|meat|牛肉|ぎゅうにく|beef
+G2L13|悪|bad; wrong|悪い|わるい|bad
+G2L13|悪|bad; wrong|最悪|さいあく|the worst
 G2L13|体|body|体|からだ|body
 G2L13|同|same|同じ|おなじ|same
-G2L13|着|arrive; wear|着る|きる|to put on (clothes)
+G2L13|同|same|同僚|どうりょう|coworker
+G2L13|着|to reach; to wear|着く|つく|to arrive
+G2L13|着|to reach; to wear|着物|きもの|kimono
+G2L13|着|to reach; to wear|水着|みずぎ|swimwear
 G2L13|空|sky; empty|空港|くうこう|airport
-G2L13|港|port|空港|くうこう|airport
+G2L13|空|sky; empty|空|そら|sky
+G2L13|港|port; harbor|空港|くうこう|airport
+G2L13|昼|noon; daytime|昼|ひる|noon; daytime
 G2L13|昼|noon; daytime|昼ご飯|ひるごはん|lunch
 G2L13|海|sea|海|うみ|sea
+G2L13|海|sea|海外|かいがい|overseas
 G2L14|彼|he|彼|かれ|he; boyfriend
-G2L14|代|generation; fee|時代|じだい|era
-G2L14|留|stay; keep|留学生|りゅうがくせい|international student
+G2L14|彼|he|彼女|かのじょ|she; girlfriend
+G2L14|代|age; replace|時代|じだい|age; era
+G2L14|代|age; replace|電気代|でんきだい|electricity fee
+G2L14|留|to stay; to keep|留学生|りゅうがくせい|international student
+G2L14|留|to stay; to keep|留守|るす|absence; not at home
 G2L14|族|family; tribe|家族|かぞく|family
-G2L14|親|parent; intimate|親切|しんせつ|kind
-G2L14|切|cut|切る|きる|to cut
-G2L14|英|England; brilliant|英語|えいご|English language
-G2L14|店|store|店|みせ|store
-G2L14|去|leave; past|去年|きょねん|last year
-G2L14|急|hurry; sudden|急に|きゅうに|suddenly
-G2L14|乗|ride|乗る|のる|to ride
-G2L14|当|hit; this|本当|ほんとう|true; real
+G2L14|親|parent; intimacy|父親|ちちおや|father
+G2L14|親|parent; intimacy|親切な|しんせつな|kind
+G2L14|親|parent; intimacy|両親|りょうしん|parents
+G2L14|切|to cut|切る|きる|to cut
+G2L14|切|to cut|大切な|たいせつな|precious
+G2L14|切|to cut|切手|きって|postage stamp
+G2L14|英|English; excellent|英語|えいご|English language
+G2L14|英|English; excellent|英会話|えいかいわ|English conversation
+G2L14|店|shop|店|みせ|shop
+G2L14|店|shop|店員|てんいん|store clerk
+G2L14|去|past; to leave|去年|きょねん|last year
+G2L14|去|past; to leave|過去|かこ|the past
+G2L14|急|to hurry; emergency|急に|きゅうに|suddenly
+G2L14|急|to hurry; emergency|急ぐ|いそぐ|to hurry
+G2L14|急|to hurry; emergency|特急|とっきゅう|super express
+G2L14|乗|to ride|乗る|のる|to ride
+G2L14|乗|to ride|乗り物|のりもの|vehicle
+G2L14|当|to hit|本当に|ほんとうに|really
+G2L14|当|to hit|お弁当|おべんとう|boxed lunch
+G2L14|当|to hit|当たる|あたる|to hit
 G2L14|音|sound|音楽|おんがく|music
-G2L14|楽|pleasure; music|楽しい|たのしい|fun
-G2L14|医|medicine; doctor|医者|いしゃ|doctor
+G2L14|音|sound|音|おと|sound
+G2L14|音|sound|発音|はつおん|pronunciation
+G2L14|楽|pleasure|楽しい|たのしい|fun
+G2L14|楽|pleasure|楽器|がっき|musical instrument
+G2L14|楽|pleasure|楽な|らくな|easy; comfortable
+G2L14|医|doctor; medicine|医者|いしゃ|doctor
+G2L14|医|doctor; medicine|歯医者|はいしゃ|dentist
 G2L14|者|person|医者|いしゃ|doctor
-G2L15|死|death|死ぬ|しぬ|to die
+G2L14|者|person|若者|わかもの|young people
+G2L15|死|death; to die|死ぬ|しぬ|to die
 G2L15|意|mind; meaning|意味|いみ|meaning
-G2L15|味|taste|味|あじ|taste; flavor
-G2L15|注|pour; notes|注意|ちゅうい|caution; warning
+G2L15|意|mind; meaning|注意する|ちゅういする|to watch out
+G2L15|意|mind; meaning|意見|いけん|opinion
+G2L15|味|flavor; taste|意味|いみ|meaning
+G2L15|味|flavor; taste|趣味|しゅみ|hobby
+G2L15|味|flavor; taste|味|あじ|taste
+G2L15|注|to pour|注意する|ちゅういする|to watch out
+G2L15|注|to pour|注文する|ちゅうもんする|to order
 G2L15|夏|summer|夏|なつ|summer
+G2L15|夏|summer|夏休み|なつやすみ|summer vacation
 G2L15|魚|fish|魚|さかな|fish
+G2L15|魚|fish|金魚|きんぎょ|goldfish
 G2L15|寺|temple|お寺|おてら|temple
-G2L15|広|wide|広い|ひろい|spacious; wide
+G2L15|広|spacious; wide|広い|ひろい|wide; spacious
+G2L15|広|spacious; wide|広告|こうこく|advertisement
 G2L15|足|foot; leg|足|あし|foot; leg
-G2L15|転|roll; turn|自転車|じてんしゃ|bicycle
-G2L15|借|borrow|借りる|かりる|to borrow
-G2L15|走|run|走る|はしる|to run
-G2L15|建|build|建物|たてもの|building
-G2L15|地|ground|地下鉄|ちかてつ|subway
+G2L15|足|foot; leg|足りる|たりる|to be sufficient
+G2L15|転|to roll over|自転車|じてんしゃ|bicycle
+G2L15|転|to roll over|運転する|うんてんする|to drive
+G2L15|転|to roll over|転ぶ|ころぶ|to fall down
+G2L15|借|to borrow|借りる|かりる|to borrow
+G2L15|借|to borrow|借金|しゃっきん|debt
+G2L15|走|to run|走る|はしる|to run
 G2L15|場|place|場所|ばしょ|place
-G2L15|通|pass; commute|通う|かよう|to commute
-G2L16|供|offer; companion|子供|こども|child
-G2L16|世|world; generation|世界|せかい|world
-G2L16|界|boundary; world|世界|せかい|world
-G2L16|全|all; whole|全部|ぜんぶ|all
-G2L16|部|section; part|部屋|へや|room
-G2L16|始|begin|始まる|はじまる|(something) begins
+G2L15|場|place|工場|こうじょう|factory
+G2L15|場|place|駐車場|ちゅうしゃじょう|parking lot
+G2L15|建|to build|建物|たてもの|building
+G2L15|建|to build|建てる|たてる|to build
+G2L15|地|ground|地下|ちか|underground
+G2L15|地|ground|地図|ちず|map
+G2L15|地|ground|地震|じしん|earthquake
+G2L15|通|to pass; to commute|通る|とおる|to go through; to pass
+G2L15|通|to pass; to commute|通う|かよう|to commute
+G2L16|供|companion; offer|子供|こども|child
+G2L16|世|world; generation|世界|せかい|the world
+G2L16|世|world; generation|世話|せわ|care
+G2L16|界|world|世界|せかい|the world
+G2L16|全|all|全部|ぜんぶ|all
+G2L16|全|all|安全|あんぜん|safety
+G2L16|全|all|全く|まったく|entirely
+G2L16|部|part; section|全部|ぜんぶ|all
+G2L16|部|part; section|部屋|へや|room
+G2L16|部|part; section|部長|ぶちょう|department manager
+G2L16|始|to begin|始まる|はじまる|(something) begins
+G2L16|始|to begin|始める|はじめる|to begin (something)
 G2L16|週|week|毎週|まいしゅう|every week
-G2L16|以|from; than|以上|いじょう|or more; above
-G2L16|考|think; consider|考える|かんがえる|to think; consider
-G2L16|開|open|開ける|あける|to open (something)
-G2L16|屋|shop; roof|本屋|ほんや|bookstore
-G2L16|方|direction; person|方|かた|person (polite)
-G2L16|運|carry; luck|運動|うんどう|exercise
-G2L16|動|move|動く|うごく|to move
-G2L16|教|teach|教える|おしえる|to teach
+G2L16|週|week|先週|せんしゅう|last week
+G2L16|週|week|一週間|いっしゅうかん|one week
+G2L16|週|week|週末|しゅうまつ|weekend
+G2L16|考|to think; idea|考える|かんがえる|to think
+G2L16|開|to open|開ける|あける|to open (something)
+G2L16|開|to open|開く|あく|(something) opens
+G2L16|屋|shop; house|部屋|へや|room
+G2L16|屋|shop; house|本屋|ほんや|bookstore
+G2L16|屋|shop; house|魚屋|さかなや|fish shop
+G2L16|方|direction; person|味方|みかた|ally
+G2L16|方|direction; person|読み方|よみかた|way of reading
+G2L16|方|direction; person|夕方|ゆうがた|evening
+G2L16|運|transport; luck|運動|うんどう|exercise
+G2L16|運|transport; luck|運転|うんてん|driving
+G2L16|運|transport; luck|運ぶ|はこぶ|to carry
+G2L16|動|to move|運動|うんどう|exercise
+G2L16|動|to move|動く|うごく|to move
+G2L16|動|to move|自動車|じどうしゃ|automobile
+G2L16|教|to teach|教える|おしえる|to teach
+G2L16|教|to teach|教室|きょうしつ|classroom
+G2L16|教|to teach|教会|きょうかい|church
 G2L16|室|room|教室|きょうしつ|classroom
-G2L17|歳|age; years old|二十歳|はたち|20 years old
-G2L17|習|learn|習う|ならう|to learn
-G2L17|主|master; main|ご主人|ごしゅじん|(someone's) husband
-G2L17|結|tie; bind|結婚|けっこん|marriage
-G2L17|婚|marriage|結婚|けっこん|marriage
-G2L17|集|collect|集める|あつめる|to collect
-G2L17|発|departure; emit|発表|はっぴょう|presentation
-G2L17|表|express; surface|発表|はっぴょう|presentation
-G2L17|品|goods|品物|しなもの|goods; article
-G2L17|字|character; letter|漢字|かんじ|kanji
-G2L17|活|lively; active|生活|せいかつ|daily life
-G2L17|写|copy|写真|しゃしん|photograph
-G2L17|真|true; reality|写真|しゃしん|photograph
-G2L17|歩|walk|歩く|あるく|to walk
+G2L16|室|room|研究室|けんきゅうしつ|professor's office
+G2L16|以|by means of; compared with|～以外|～いがい|other than ...
+G2L16|以|by means of; compared with|以上|いじょう|... or more
+G2L17|野|field|分野|ぶんや|realm; field
+G2L17|野|field|小野さん|おのさん|Mr./Ms. Ono
+G2L17|野|field|長野|ながの|Nagano
 G2L17|野|field|野菜|やさい|vegetable
-G2L18|目|eye|目|め|eye
-G2L18|的|target; -ic|目的|もくてき|purpose
-G2L18|力|power|力|ちから|power; strength
-G2L18|洋|ocean; Western|洋服|ようふく|(Western) clothes
+G2L17|習|to learn|習う|ならう|to learn
+G2L17|習|to learn|練習|れんしゅう|practice
+G2L17|主|main; lord|主に|おもに|mainly
+G2L17|主|main; lord|ご主人|ごしゅじん|husband
+G2L17|歳|year; age|二十五歳|にじゅうごさい|twenty-five years old
+G2L17|歳|year; age|二十歳|はたち|twenty years old
+G2L17|集|to gather|集める|あつめる|to collect
+G2L17|発|to start; to reveal|発表する|はっぴょうする|to give a presentation
+G2L17|発|to start; to reveal|発音|はつおん|pronunciation
+G2L17|表|to express; surface|発表する|はっぴょうする|to give a presentation
+G2L17|表|to express; surface|表現|ひょうげん|expression
+G2L17|品|goods; refinement|作品|さくひん|work (of art, etc.)
+G2L17|品|goods; refinement|品物|しなもの|article of merchandise
+G2L17|写|to copy|写真|しゃしん|photograph
+G2L17|写|to copy|写す|うつす|to copy
+G2L17|真|true; reality|写真|しゃしん|photograph
+G2L17|真|true; reality|真ん中|まんなか|center
+G2L17|字|letter; character|文字|もじ|letter; character
+G2L17|字|letter; character|漢字|かんじ|Chinese character
+G2L17|活|lively|活動|かつどう|activity
+G2L17|活|lively|生活|せいかつ|life; living
+G2L17|結|to tie; to join|結婚する|けっこんする|to get married
+G2L17|結|to tie; to join|結果|けっか|result
+G2L17|婚|marriage|結婚する|けっこんする|to get married
+G2L17|婚|marriage|離婚|りこん|divorce
+G2L17|歩|to walk|歩く|あるく|to walk
+G2L17|歩|to walk|散歩する|さんぽする|to stroll
+G2L18|目|eye|目的|もくてき|purpose
+G2L18|目|eye|目|め|eyes
+G2L18|目|eye|二番目|にばんめ|the second
+G2L18|的|target; -ish|目的|もくてき|purpose
+G2L18|的|target; -ish|社会的|しゃかいてき|social
+G2L18|洋|ocean; overseas|洋服|ようふく|(Western) clothes
+G2L18|洋|ocean; overseas|洋食|ようしょく|Western food
 G2L18|服|clothes|服|ふく|clothes
+G2L18|服|clothes|制服|せいふく|uniform
 G2L18|堂|hall|食堂|しょくどう|cafeteria
-G2L18|授|give; teach|授業|じゅぎょう|class
-G2L18|業|business; industry|授業|じゅぎょう|class
-G2L18|試|try; test|試験|しけん|exam
-G2L18|験|test; effect|試験|しけん|exam
-G2L18|貸|lend|貸す|かす|to lend
-G2L18|図|map; drawing|図書館|としょかん|library
+G2L18|力|power|力仕事|ちからしごと|physical labor
+G2L18|力|power|努力|どりょく|endeavor
+G2L18|授|to instruct|授業|じゅぎょう|class
+G2L18|授|to instruct|教授|きょうじゅ|professor
+G2L18|業|business; vocation|授業|じゅぎょう|class
+G2L18|業|business; vocation|職業|しょくぎょう|occupation
+G2L18|試|test; to try|試験|しけん|exam
+G2L18|試|test; to try|試合|しあい|game; match
+G2L18|験|to examine|試験|しけん|exam
+G2L18|験|to examine|経験|けいけん|experience
+G2L18|貸|to lend; loan|貸す|かす|to lend
+G2L18|図|drawing; to devise|図書館|としょかん|library
+G2L18|図|drawing; to devise|地図|ちず|map
 G2L18|館|building; hall|図書館|としょかん|library
-G2L18|終|end|終わる|おわる|(something) ends
-G2L18|宿|lodge|宿題|しゅくだい|homework
-G2L18|題|topic; title|問題|もんだい|problem
+G2L18|館|building; hall|旅館|りょかん|Japanese inn
+G2L18|館|building; hall|映画館|えいがかん|movie theater
+G2L18|終|end|終わる|おわる|to come to an end
+G2L18|終|end|終わり|おわり|end
+G2L18|宿|inn; to lodge in|宿題|しゅくだい|homework
+G2L18|宿|inn; to lodge in|宿|やど|inn
+G2L18|題|title; topic|宿題|しゅくだい|homework
+G2L18|題|title; topic|問題|もんだい|problem; question
 G2L19|春|spring|春|はる|spring
+G2L19|春|spring|青春|せいしゅん|youth
 G2L19|秋|autumn|秋|あき|autumn
+G2L19|秋|autumn|秋学期|あきがっき|fall semester
 G2L19|冬|winter|冬|ふゆ|winter
+G2L19|冬|winter|冬休み|ふゆやすみ|winter vacation
 G2L19|花|flower|花|はな|flower
-G2L19|様|formal Mr./Ms.; manner|お客様|おきゃくさま|customer; guest
-G2L19|不|un-; non-|不便|ふべん|inconvenient
-G2L19|姉|older sister|お姉さん|おねえさん|(someone's) older sister
-G2L19|兄|older brother|お兄さん|おにいさん|(someone's) older brother
-G2L19|漢|China (Han)|漢字|かんじ|kanji
-G2L19|卒|graduate|卒業|そつぎょう|graduation
+G2L19|花|flower|花見|はなみ|flower viewing
+G2L19|花|flower|花火|はなび|fireworks
+G2L19|様|Mr.; Ms.; condition|～様|～さま|Mr./Ms. ...
+G2L19|様|Mr.; Ms.; condition|お客様|おきゃくさま|customer (respectful)
+G2L19|様|Mr.; Ms.; condition|皆様|みなさま|everyone
+G2L19|不|negative; non-|不安な|ふあんな|anxious; worried
+G2L19|不|negative; non-|不便|ふべん|inconvenience
+G2L19|姉|older sister|姉|あね|older sister
+G2L19|姉|older sister|お姉さん|おねえさん|older sister
+G2L19|兄|older brother|兄|あに|older brother
+G2L19|兄|older brother|お兄さん|おにいさん|older brother
+G2L19|兄|older brother|兄弟|きょうだい|brothers
+G2L19|漢|China|漢字|かんじ|Chinese character
+G2L19|卒|to graduate|卒業する|そつぎょうする|to graduate
+G2L19|卒|to graduate|卒業式|そつぎょうしき|graduation ceremony
 G2L19|工|craft; construction|工学|こうがく|engineering
-G2L19|研|polish; study|研究|けんきゅう|research
+G2L19|工|craft; construction|工場|こうじょう|factory
+G2L19|研|to polish; study|研究|けんきゅう|research
+G2L19|研|to polish; study|研究者|けんきゅうしゃ|researcher
 G2L19|究|research|研究|けんきゅう|research
-G2L19|質|quality; question|質問|しつもん|question
-G2L19|問|question; problem|問題|もんだい|problem
-G2L19|多|many|多い|おおい|many; a lot
-G2L20|皿|plate; dish|お皿|おさら|plate
+G2L19|質|quality; matter|質問|しつもん|question
+G2L19|問|question|質問|しつもん|question
+G2L19|問|question|問題|もんだい|problem; question
+G2L19|多|many; much|多い|おおい|many
+G2L19|多|many; much|多分|たぶん|probably
+G2L20|皿|plate|皿|さら|plate; dish
+G2L20|皿|plate|紙皿|かみざら|paper plate
 G2L20|声|voice|声|こえ|voice
-G2L20|茶|tea|お茶|おちゃ|green tea
-G2L20|止|stop|止める|とめる|to stop (something)
-G2L20|枚|(counter for flat things)|一枚|いちまい|one sheet
+G2L20|声|voice|声優|せいゆう|voice actor
+G2L20|茶|tea|お茶|おちゃ|Japanese tea
+G2L20|茶|tea|茶店|ちゃみせ|teahouse
+G2L20|茶|tea|紅茶|こうちゃ|black tea
+G2L20|茶|tea|喫茶店|きっさてん|cafe
+G2L20|止|to stop|止まる|とまる|(something) stops
+G2L20|止|to stop|中止する|ちゅうしする|to cancel
+G2L20|枚|sheet of ...|一枚|いちまい|one sheet
+G2L20|両|both|三両|さんりょう|three ryoo
 G2L20|両|both|両親|りょうしん|parents
-G2L20|無|nothing; un-|無理|むり|impossible
-G2L20|払|pay|払う|はらう|to pay
-G2L20|心|heart; mind|心配|しんぱい|worry
-G2L20|笑|laugh|笑う|わらう|to laugh
-G2L20|絶|discontinue; absolutely|絶対に|ぜったいに|definitely; absolutely
-G2L20|対|opposite; against|反対|はんたい|opposition
-G2L20|痛|painful|痛い|いたい|painful
-G2L20|最|most|最近|さいきん|recently
-G2L20|続|continue|続ける|つづける|to continue
-G2L21|信|believe; trust|信じる|しんじる|to believe
-G2L21|経|pass through; manage|経済|けいざい|economy
-G2L21|台|stand; (counter for machines)|台風|たいふう|typhoon
-G2L21|風|wind; style|風|かぜ|wind
+G2L20|両|both|両方|りょうほう|both
+G2L20|無|none|無理な|むりな|impossible
+G2L20|無|none|無料|むりょう|free of charge
+G2L20|払|to pay|払う|はらう|to pay
+G2L20|払|to pay|支払い|しはらい|payment
+G2L20|心|heart; mind|心|こころ|heart; mind
+G2L20|心|heart; mind|心配する|しんぱいする|to worry
+G2L20|心|heart; mind|安心な|あんしんな|safe; relieved
+G2L20|笑|to laugh|笑う|わらう|to laugh
+G2L20|笑|to laugh|笑顔|えがお|smiling face
+G2L20|絶|to discontinue|絶対に|ぜったいに|definitely
+G2L20|絶|to discontinue|絶える|たえる|to die out
+G2L20|対|opposite|絶対に|ぜったいに|definitely
+G2L20|対|opposite|反対する|はんたいする|to oppose
+G2L20|痛|pain|痛い|いたい|painful
+G2L20|痛|pain|頭痛|ずつう|headache
+G2L20|最|utmost|最悪|さいあく|the worst
+G2L20|最|utmost|最近|さいきん|recently
+G2L20|最|utmost|最高|さいこう|the best
+G2L20|最|utmost|最後に|さいごに|lastly
+G2L20|続|to continue|続ける|つづける|to continue
+G2L20|続|to continue|手続き|てつづき|procedure
+G2L21|信|to trust; to believe|信じる|しんじる|to believe
+G2L21|信|to trust; to believe|自信|じしん|confidence
+G2L21|信|to trust; to believe|信号|しんごう|traffic signal
+G2L21|経|to pass through|経験|けいけん|experience
+G2L21|経|to pass through|経済|けいざい|economy
+G2L21|台|stand|台風|たいふう|typhoon
+G2L21|台|stand|二台|にだい|two vehicles/machines
+G2L21|台|stand|台所|だいどころ|kitchen
+G2L21|風|wind|台風|たいふう|typhoon
+G2L21|風|wind|風|かぜ|wind
+G2L21|風|wind|お風呂|おふろ|bath
 G2L21|犬|dog|犬|いぬ|dog
-G2L21|重|heavy|重い|おもい|heavy
-G2L21|初|first; beginning|初めて|はじめて|for the first time
+G2L21|犬|dog|子犬|こいぬ|puppy
+G2L21|重|heavy; to pile up|重い|おもい|heavy; serious
+G2L21|重|heavy; to pile up|体重|たいじゅう|body weight
+G2L21|初|first|初めは|はじめは|at first
+G2L21|初|first|初めて|はじめて|first time
+G2L21|初|first|最初|さいしょ|first
 G2L21|若|young|若い|わかい|young
-G2L21|送|send|送る|おくる|to send
-G2L21|幸|happiness|幸せ|しあわせ|happy
-G2L21|計|measure; plan|時計|とけい|watch; clock
-G2L21|遅|late; slow|遅い|おそい|late; slow
-G2L21|配|distribute; worry|心配|しんぱい|worry
+G2L21|若|young|若者|わかもの|young people
+G2L21|送|to send|送る|おくる|to send
+G2L21|送|to send|放送|ほうそう|broadcast
+G2L21|幸|happiness|幸せな|しあわせな|happy
+G2L21|幸|happiness|不幸|ふこう|misfortune
+G2L21|計|to measure|時計|とけい|watch; clock
+G2L21|計|to measure|計画|けいかく|plan
+G2L21|遅|late|遅れる|おくれる|to be late
+G2L21|遅|late|乗り遅れる|のりおくれる|to miss (transportation)
+G2L21|遅|late|遅い|おそい|late
+G2L21|遅|late|遅刻する|ちこくする|to be late
+G2L21|配|to deliver|心配な|しんぱいな|worried about
+G2L21|配|to deliver|配る|くばる|to distribute
 G2L21|弟|younger brother|弟|おとうと|younger brother
+G2L21|弟|younger brother|兄弟|きょうだい|brothers
 G2L21|妹|younger sister|妹|いもうと|younger sister
-G2L22|記|write down; record|日記|にっき|diary
+G2L21|妹|younger sister|姉妹|しまい|sisters
+G2L22|記|to write down|日記|にっき|diary
+G2L22|記|to write down|記事|きじ|(news) article
 G2L22|銀|silver|銀行|ぎんこう|bank
-G2L22|回|times; turn|一回|いっかい|once
+G2L22|回|times; to turn|一回|いっかい|one time
+G2L22|回|times; to turn|回す|まわす|to turn
 G2L22|夕|evening|夕方|ゆうがた|evening
+G2L22|夕|evening|夕食|ゆうしょく|dinner
+G2L22|夕|evening|七夕|たなばた|Tanabata
+G2L22|黒|black|黒木さん|くろきさん|Mr./Ms. Kuroki
 G2L22|黒|black|黒い|くろい|black
-G2L22|用|business; use|用事|ようじ|errand; things to do
-G2L22|守|protect; obey|留守|るす|absence from home
-G2L22|末|end|週末|しゅうまつ|weekend
-G2L22|待|wait|待つ|まつ|to wait
-G2L22|残|remain; leave behind|残念|ざんねん|regrettable
-G2L22|番|number; turn|一番|いちばん|the most; number one
+G2L22|黒|black|黒板|こくばん|blackboard
+G2L22|用|task; to use|用事|ようじ|a thing to take care of
+G2L22|用|task; to use|用意する|よういする|to prepare
+G2L22|末|the end of|週末|しゅうまつ|weekend
+G2L22|末|the end of|期末試験|きまつしけん|final examination
+G2L22|待|to wait|待つ|まつ|to wait
+G2L22|待|to wait|招待|しょうたい|invitation
+G2L22|残|to remain|残業|ざんぎょう|overtime work
+G2L22|残|to remain|残す|のこす|to leave
+G2L22|残|to remain|残念|ざんねん|regrettable
 G2L22|駅|station|駅|えき|station
-G2L22|説|theory; explain|説明|せつめい|explanation
-G2L22|案|plan; proposal|案内|あんない|guidance
-G2L22|内|inside|案内|あんない|guidance
-G2L22|忘|forget|忘れる|わすれる|to forget
+G2L22|駅|station|東京駅|とうきょうえき|Tokyo Station
+G2L22|駅|station|駅員|えきいん|station attendant
+G2L22|番|order; number|一番|いちばん|the first
+G2L22|番|order; number|番号|ばんごう|number
+G2L22|番|order; number|交番|こうばん|police box
+G2L22|説|theory; to explain|説明する|せつめいする|to explain
+G2L22|説|theory; to explain|小説|しょうせつ|novel
+G2L22|案|idea; proposal|案内する|あんないする|to guide
+G2L22|案|idea; proposal|案内所|あんないじょ|information desk
+G2L22|内|inside; inner|案内する|あんないする|to guide
+G2L22|内|inside; inner|国内|こくない|domestic
+G2L22|内|inside; inner|内側|うちがわ|inside
+G2L22|忘|to forget|忘れる|わすれる|to forget
+G2L22|忘|to forget|忘れ物|わすれもの|lost article
+G2L22|守|to keep; to protect|守る|まもる|to keep (a promise)
+G2L22|守|to keep; to protect|留守|るす|absence; not at home
+G2L22|守|to keep; to protect|お守り|おまもり|charm
 G2L23|顔|face|顔|かお|face
+G2L23|顔|face|顔文字|かおもじ|emoticon
+G2L23|顔|face|笑顔|えがお|smiling face
 G2L23|悲|sad|悲しい|かなしい|sad
-G2L23|怒|angry|怒る|おこる|to get angry
-G2L23|違|differ|違う|ちがう|to be different; wrong
-G2L23|変|strange; change|大変|たいへん|tough; hard
-G2L23|比|compare|比べる|くらべる|to compare
-G2L23|情|feelings; emotion|表情|ひょうじょう|facial expression
-G2L23|感|feeling|感情|かんじょう|emotion
-G2L23|調|investigate; tune|調べる|しらべる|to look up; investigate
-G2L23|査|investigate|調査|ちょうさ|survey; investigation
+G2L23|悲|sad|悲劇|ひげき|tragedy
+G2L23|怒|to get angry|怒る|おこる|to get angry
+G2L23|怒|to get angry|怒り|いかり|anger
+G2L23|違|to differ|違う|ちがう|different
+G2L23|違|to differ|違い|ちがい|difference
+G2L23|違|to differ|間違える|まちがえる|to make a mistake
+G2L23|変|change; abnormal|変な|へんな|strange
+G2L23|変|change; abnormal|大変な|たいへんな|tough
+G2L23|変|change; abnormal|変える|かえる|to change (something)
+G2L23|比|to compare|比べる|くらべる|to compare
+G2L23|比|to compare|比較|ひかく|comparison
+G2L23|情|emotion; condition|表情|ひょうじょう|expression
+G2L23|情|emotion; condition|同情する|どうじょうする|to sympathize
+G2L23|情|emotion; condition|情報|じょうほう|information
+G2L23|感|to sense; to feel|感情|かんじょう|emotion
+G2L23|感|to sense; to feel|感動する|かんどうする|to be moved
+G2L23|感|to sense; to feel|感じる|かんじる|to feel
+G2L23|調|to investigate|調査|ちょうさ|survey; research
+G2L23|調|to investigate|調べる|しらべる|to look into
+G2L23|調|to investigate|調子|ちょうし|condition
+G2L23|査|to inspect|調査|ちょうさ|survey; research
+G2L23|査|to inspect|検査|けんさ|inspection
 G2L23|果|fruit; result|結果|けっか|result
-G2L23|化|change; -ize|文化|ぶんか|culture
-G2L23|横|side; horizontal|横|よこ|side
-G2L23|相|mutual; partner|相手|あいて|partner; the other party
+G2L23|果|fruit; result|果物|くだもの|fruit
+G2L23|化|to change into|文化|ぶんか|culture
+G2L23|化|to change into|化学|かがく|chemistry
+G2L23|化|to change into|お化け|おばけ|ghost
+G2L23|横|sideways|横|よこ|side
+G2L23|横|sideways|横書き|よこがき|horizontal writing
+G2L23|相|mutual|相手|あいて|partner
+G2L23|相|mutual|首相|しゅしょう|prime minister
+G2L23|相|mutual|相談|そうだん|consultation
+G2L23|答|answer|答える|こたえる|to answer
+G2L23|答|answer|答え|こたえ|answer
+G2L23|答|answer|回答|かいとう|reply; answer
 # Quartet I Lesson 1 (漢字リスト 001–045)
 Q1L1|賞|prize; reward|～賞|～しょう|~ Award; ~ Prize
 Q1L1|賞|prize; reward|受賞|じゅしょう|receiving an award

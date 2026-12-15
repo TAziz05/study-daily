@@ -171,7 +171,7 @@ def annotate(subj, q):
     if subj == "japanese":
         if q.get("k") == "kana":
             return
-        m = re.match(r"^(Genki II|Genki I|Quartet I) (L\d+|Greetings|Grammar Check) – (.*)$", t)
+        m = re.match(r"^(Genki II|Genki I|Quartet I) (L\d+|Greetings|Grammar Check|Exam Review) – (.*)$", t)
         book, num, rest = m.groups()
         q["g"], q["L"] = book, f"{book} {num}"
         if rest == "Kanji":

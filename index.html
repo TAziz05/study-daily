@@ -209,7 +209,7 @@ const isPost = q => q.g === "After the midterm";
 const isPre = q => q.g === "Before the midterm";
 const isL = name => q => q.L === name;
 // Lessons not yet covered in class stay in Practice but are left out of the daily quiz and runs
-const DAILY_MAX_LESSON = {"Quartet I": 2};
+const DAILY_MAX_LESSON = {"Quartet I": 3};
 function inDaily(q){
   const max = DAILY_MAX_LESSON[q.g]; if (!max) return true;
   const m = /L(\d+)$/.exec(q.L || ""); return !m || +m[1] <= max;
@@ -219,17 +219,26 @@ const kind = k => q => q.k === k;
 const CLASSES = [
   {key:"japanese", name:"Japanese", short:"日本語", blurb:"Genki I & II, Quartet I · grammar, kanji, vocab, katakana",
    slots:[
+     {key:"jp-final",   name:"Final prep (Quartet)", mark:"期", f:q => q.g === "Quartet I" && q.k === "grammar"},
      {key:"jp-grammar", name:"Grammar", mark:"文", f:kind("grammar")},
      {key:"jp-kanji",   name:"Kanji", mark:"漢", f:kind("kanji")},
      {key:"jp-vocab",   name:"Vocabulary", mark:"語", f:kind("vocab")},
      {key:"jp-kana",    name:"Katakana", mark:"カ", f:kind("kana")},
    ],
    run:[
-     {name:"Katakana", n:4, f:kind("kana")},
-     {name:"Vocabulary", n:4, f:kind("vocab")},
-     {name:"Kanji", n:4, f:kind("kanji")},
-     {name:"Grammar", n:4, f:kind("grammar")},
-     {name:"Final boss: everything", n:5, f:()=>true},
+     {name:"Quartet L1", n:4, f:q => q.L === "Quartet I L1" && q.k === "grammar"},
+     {name:"Quartet L2", n:4, f:q => q.L === "Quartet I L2" && q.k === "grammar"},
+     {name:"Keigo & brush-up grammar", n:4, f:q => q.L === "Quartet I Grammar Check" || /Special keigo/.test(q.t)},
+     {name:"Quartet L3", n:4, f:q => q.L === "Quartet I L3" && q.k === "grammar"},
+     {name:"Final boss: past-test mistakes", n:5, f:q => q.L === "Quartet I Exam Review"},
+   ],
+   examLabel:"Quartet final (L3 focus, L1–2, keigo)",
+   exam:[
+     {f:q => q.L === "Quartet I L3" && q.k === "grammar", n:10},
+     {f:q => q.L === "Quartet I Exam Review", n:8},
+     {f:q => q.L === "Quartet I Grammar Check", n:5},
+     {f:q => (q.L === "Quartet I L1" || q.L === "Quartet I L2") && q.k === "grammar", n:5},
+     {f:q => /^Quartet I L[123]$/.test(q.L) && q.k !== "grammar", n:2},
    ]},
   {key:"dataviz", name:"Data Visualization", short:"Viz", blurb:"Final: whole semester, weighted toward after the midterm",
    slots:[
@@ -655,8 +664,8 @@ function endExam(){
   const missed = ids.filter(id => !A[id].ok);
   const pre = ids.filter(id => !isPost(BY_ID[id]) && BY_ID[id].L !== "D3 & Vega-Lite").length;
   view.innerHTML = `<div class="card" style="--c:var(--${c.key})"><div class="empty" style="padding:10px 0 0">
-    <h2>${got}/${ids.length} · ${pct}%</h2><p>${pct>=90?"Exam-ready on this set.":pct>=75?"Solid. Go over the misses below.":"Worth another lap through the weak lectures below."} This exam had ${pre} questions from before the midterm (half straight from the midterm) and ${ids.length-pre} from D3 and after the midterm.</p></div>
-    <h2 class="section-title">By lecture</h2>
+    <h2>${got}/${ids.length} · ${pct}%</h2><p>${pct>=90?"Exam-ready on this set.":pct>=75?"Solid. Go over the misses below.":"Worth another lap through the weak lectures below."} ${c.key === "dataviz" ? `This exam had ${pre} questions from before the midterm (half straight from the midterm) and ${ids.length-pre} from D3 and after the midterm.` : ""}</p></div>
+    <h2 class="section-title">By lesson</h2>
     <div class="summary-grid breakdown">${order.map(L => { const [g,n] = by[L]; return `<div class="srow"><span class="name">${esc(L)}</span><span class="res ${g===n?"ok":g/n>=.5?"na":"no"}">${g}/${n}</span></div>`; }).join("")}</div>
     ${missed.length ? `<h2 class="section-title">Missed (${missed.length}) — added to Review</h2><div id="missed"></div>` : ""}
     <div class="actions"><button class="btn ghost" id="eBack">Back</button><button class="btn" id="eAgain">New exam</button></div></div>`;
@@ -679,7 +688,7 @@ function renderRun(){
     ${c.exam ? `<div class="card modecard" style="--c:var(--${c.key})">
       <div class="subj"><span class="dot"></span>Practice exam</div>
       <h3>30 questions shaped like the final</h3>
-      <p class="muted" style="margin:0">About a third from before the midterm (half of those straight from the midterm), the rest from D3/Vega-Lite and the lectures after the midterm. No feedback until the end, then a score by lecture and every miss explained.</p>
+      <p class="muted" style="margin:0">${c.key === "dataviz" ? "About a third from before the midterm (half of those straight from the midterm), the rest from D3/Vega-Lite and the lectures after the midterm." : "Mostly Quartet L3 grammar, plus your past chapter-test mistakes, keigo, and L1–2."} No feedback until the end, then a score by lesson and every miss explained.</p>
       <p class="small muted">${E.length ? `${E.length} taken · last ${last.got}/${last.n} · best ${best}%` : "Not taken yet."}</p>
       <div class="actions"><button class="btn" id="goExam">Start exam</button></div></div>` : ""}`;
   $("#goRunStart").onclick = () => startRun(c);
