@@ -1,12 +1,13 @@
 # Study Daily
 
-A personal daily study quiz for two classes: **Japanese** and **Data Visualization**. Pick a class first, then study it.
+A personal study tool with three tracks: **Data Visualization (final)**, **Japanese (final)** — Quartet L1–3, keigo — and **Japanese (general review)** — Genki I & II, Quartet, katakana.
 
-- **Today**: a short daily set. Japanese: one grammar, kanji, vocabulary and katakana question. Data Viz: one midterm-review, one D3/Vega-Lite, two after-the-midterm and one before-the-midterm question. Same all day on a given device.
+- **Today**: a short daily set per track, the same all day on a given device.
 - **Review**: missed questions come back 1, 3, 7 and 16 days later.
-- **Practice**: unlimited questions for any class. Pick a lesson (or reading), then the entire lesson or a single topic. Japanese lessons split into grammar, kanji and vocabulary, plus a Katakana section.
-- **Run**: the Finals Run, five stages that get harder, three hearts, one 50/50 and one Skip. Data Viz also has a 30-question practice exam shaped like the final, with a score by lecture at the end.
-- **Progress**: streak, accuracy, badges, and a stamp for every lesson (bronze/silver/gold as you master its questions).
+- **Practice**: unlimited multiple choice or **flashcards**, by lesson or topic, with an option to drill only new/missed/shaky questions.
+- **Learn**: study notes per lecture/lesson, a printable Viz **cheat sheet**, Japanese **reading passages and listening scripts** (T/F, multiple choice, Q&A), **作文 practice** with live checks and a model answer, and browsable **vocab/kanji lists** with meanings hidden.
+- **Run**: the Finals Run (five stages, three hearts, 50/50 and Skip) and a 30-question **practice exam** shaped like each final.
+- **Progress**: streak, accuracy, badges and bronze/silver/gold lesson stamps.
 - **Sync devices**: progress lives in each browser. Copy the sync code to move it to another device.
 
 ## Adding questions

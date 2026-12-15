@@ -260,7 +260,32 @@ def main():
         json.dumps(bank, ensure_ascii=False, separators=(",", ":")) + ";\nwindow.LESSONS = " + \
         json.dumps(lessons, ensure_ascii=False, separators=(",", ":")) + ";\nwindow.ID_ALIASES = " + \
         open(os.path.join(ROOT, "build", "id_aliases.json"), encoding="utf-8").read().strip() + ";\n"
+    js += "window.WORDS = " + json.dumps(word_lists(), ensure_ascii=False, separators=(",", ":")) + ";\n"
     open(os.path.join(ROOT, "questions.js"), "w", encoding="utf-8").write(js)
+
+
+def lesson_label(code):
+    book, n = BOOKS[code[:2]], code.split("L")[1]
+    return f"{book} " + ("Greetings" if n == "0" and code[:2] == "G1" else f"L{n}")
+
+
+def word_lists():
+    """Raw vocab and kanji rows for the browsable word lists: {lesson: {"v": [[w,r,m]], "k": [[k,meaning,word,reading,wm]]}}"""
+    out = {}
+    for f in sorted(glob.glob(os.path.join(ROOT, "build", "vocab_*.txt"))):
+        for line in open(f, encoding="utf-8"):
+            line = line.strip()
+            if not line or line.startswith("#"):
+                continue
+            lesson, word, reading, meaning = line.split("|")
+            out.setdefault(lesson_label(lesson), {"v": [], "k": []})["v"].append([word, reading, meaning])
+    for line in open(os.path.join(ROOT, "build", "kanji_data.txt"), encoding="utf-8"):
+        line = line.strip()
+        if not line or line.startswith("#"):
+            continue
+        lesson, k, meaning, word, reading, wm = line.split("|")
+        out.setdefault(lesson_label(lesson), {"v": [], "k": []})["k"].append([k, meaning, word, reading, wm])
+    return out
 
 
 if __name__ == "__main__":
