@@ -1,0 +1,1332 @@
+[
+ {
+  "t": "Activity – Minard's Map",
+  "g": "Before the midterm",
+  "T": "Encoding",
+  "s": "Group activity: Greatest Infographic Ever (Minard 1861)",
+  "q": "In Minard's map of Napoleon's 1812 campaign, what does the WIDTH of the band encode?",
+  "a": "The number of surviving troops",
+  "w": [
+   "The distance marched each day",
+   "The temperature on that day",
+   "The speed of the army"
+  ],
+  "e": "Band width ∝ troop count — the band shrinks from about 422,000 men to about 10,000."
+ },
+ {
+  "t": "Activity – Minard's Map",
+  "g": "Before the midterm",
+  "T": "Encoding",
+  "s": "Group activity: Greatest Infographic Ever (Minard 1861)",
+  "q": "In Minard's map, what does the band's COLOR (tan vs black) encode?",
+  "a": "Direction: advance vs retreat",
+  "w": [
+   "Which general led the troops",
+   "Day vs night marches",
+   "Summer vs winter"
+  ],
+  "e": "Tan = advancing toward Moscow; black = retreating."
+ },
+ {
+  "t": "Activity – Minard's Map",
+  "g": "Before the midterm",
+  "T": "Encoding",
+  "s": "Group activity: Greatest Infographic Ever (Minard 1861)",
+  "q": "What does the position of the band on the map encode?",
+  "a": "Geographic location",
+  "w": [
+   "The date of each battle",
+   "The number of troops",
+   "The temperature that day"
+  ],
+  "e": "Planar position follows the route across Russia."
+ },
+ {
+  "t": "Activity – Minard's Map",
+  "g": "Before the midterm",
+  "T": "Encoding",
+  "s": "Group activity: Greatest Infographic Ever (Minard 1861)",
+  "q": "The line chart under Minard's map shows which attribute against the retreat?",
+  "a": "Temperature (with dates)",
+  "w": [
+   "Troop count per day",
+   "River depth along the way",
+   "Distance left to Moscow"
+  ],
+  "e": "Temperature (below zero) is plotted along the retreat path, linked to places on the map."
+ },
+ {
+  "t": "Activity – Minard's Map",
+  "g": "Before the midterm",
+  "T": "Encoding",
+  "s": "Group activity: Greatest Infographic Ever (Minard 1861)",
+  "q": "How many data variables does Minard's map encode at once (the classic count)?",
+  "a": "About six",
+  "w": [
+   "Two",
+   "Three",
+   "Twelve"
+  ],
+  "e": "Troop count, latitude, longitude, direction, temperature, and date (plus place names) — that's why it's called the greatest infographic."
+ },
+ {
+  "t": "Activity – Minard's Map",
+  "g": "Before the midterm",
+  "T": "Events",
+  "s": "Group activity: Greatest Infographic Ever (Minard 1861)",
+  "q": "Which event can you read straight off Minard's chart as a sudden, large narrowing of the black band?",
+  "a": "A river crossing on the retreat",
+  "w": [
+   "The arrival in Moscow",
+   "The start of the march",
+   "A summer heat wave in June"
+  ],
+  "e": "Sharp drops at river crossings show huge losses; the chart shows where and roughly when, but not why — you need outside sources for causes."
+ },
+ {
+  "t": "Activity – Minard's Map",
+  "g": "Before the midterm",
+  "T": "Events",
+  "s": "Group activity: Greatest Infographic Ever (Minard 1861)",
+  "q": "Which can the Minard chart NOT tell you directly?",
+  "a": "Why the soldiers died at each point",
+  "w": [
+   "Where the army lost troops",
+   "Roughly how many troops remained",
+   "Which direction they were moving"
+  ],
+  "e": "Location and size of losses are visible; causes (cold, disease, battle) come from outside knowledge."
+ },
+ {
+  "t": "Activity – Coffee Menu Abstraction",
+  "g": "Before the midterm",
+  "T": "Attribute types",
+  "s": "Group activity: Coffee Shop Menu Abstraction",
+  "q": "On a coffee menu, 'Drink name' (Latte, Mocha, Cold Brew) is which attribute type?",
+  "a": "Categorical",
+  "w": [
+   "Ordinal",
+   "Quantitative",
+   "Sequential"
+  ],
+  "e": "No inherent order between drinks."
+ },
+ {
+  "t": "Activity – Coffee Menu Abstraction",
+  "g": "Before the midterm",
+  "T": "Attribute types",
+  "s": "Group activity: Coffee Shop Menu Abstraction",
+  "q": "On a coffee menu, 'Size' (Small, Medium, Large) is which attribute type?",
+  "a": "Ordinal",
+  "w": [
+   "Categorical with no order",
+   "Quantitative",
+   "Cyclic"
+  ],
+  "e": "Sizes have a clear order, but the labels aren't measurements."
+ },
+ {
+  "t": "Activity – Coffee Menu Abstraction",
+  "g": "Before the midterm",
+  "T": "Attribute types",
+  "s": "Group activity: Coffee Shop Menu Abstraction",
+  "q": "Size given as 12 oz, 16 oz, 20 oz is which attribute type?",
+  "a": "Quantitative",
+  "w": [
+   "Ordinal",
+   "Categorical",
+   "Nominal"
+  ],
+  "e": "Ounces are real magnitudes — you can subtract and compare ratios."
+ },
+ {
+  "t": "Activity – Coffee Menu Abstraction",
+  "g": "Before the midterm",
+  "T": "Attribute types",
+  "s": "Group activity: Coffee Shop Menu Abstraction",
+  "q": "Price ($4.25, $4.95, $5.45) is which attribute type?",
+  "a": "Quantitative",
+  "w": [
+   "Ordinal",
+   "Categorical",
+   "Diverging"
+  ],
+  "e": "Prices support arithmetic."
+ },
+ {
+  "t": "Activity – Coffee Menu Abstraction",
+  "g": "Before the midterm",
+  "T": "Derived attributes",
+  "s": "Group activity: Coffee Shop Menu Abstraction",
+  "q": "Which is a DERIVED attribute you could compute from a coffee menu?",
+  "a": "Price per ounce",
+  "w": [
+   "Drink name",
+   "Size label",
+   "Menu section heading"
+  ],
+  "e": "Derived = computed from existing attributes (price ÷ ounces), quantitative."
+ },
+ {
+  "t": "Activity – Coffee Menu Abstraction",
+  "g": "Before the midterm",
+  "T": "Derived attributes",
+  "s": "Group activity: Coffee Shop Menu Abstraction",
+  "q": "'Is this the cheapest drink in its section?' (yes/no) is a derived attribute of which type?",
+  "a": "Categorical",
+  "w": [
+   "Quantitative",
+   "Ordinal",
+   "Temporal"
+  ],
+  "e": "A yes/no flag is categorical (binary)."
+ },
+ {
+  "t": "Activity – Coffee Menu Abstraction",
+  "g": "Before the midterm",
+  "T": "Schema",
+  "s": "Group activity: Coffee Shop Menu Abstraction",
+  "q": "For a tidy table of a coffee menu with sizes, what should one row be?",
+  "a": "One drink in one size",
+  "w": [
+   "One whole menu section",
+   "One drink with all sizes in a cell",
+   "One price for the whole store"
+  ],
+  "e": "One row per observation: (drink, size) → price. Each attribute gets its own column."
+ },
+ {
+  "t": "Activity – Name That Channel",
+  "g": "Before the midterm",
+  "T": "Marks & channels",
+  "s": "Group activity: Name That Channel",
+  "q": "In the 'Name That Channel' activity, what three things did you identify for each visualization?",
+  "a": "Marks, attribute types, and channels",
+  "w": [
+   "Colors, fonts, and chart titles",
+   "Sources, authors, and the dates",
+   "Tasks, users, and design goals"
+  ],
+  "e": "Marks (0D/1D/2D), attribute types (categorical/ordinal/quantitative), and channels (position, color, shape…)."
+ },
+ {
+  "t": "Activity – Name That Channel",
+  "g": "Before the midterm",
+  "T": "Marks & channels",
+  "s": "Group activity: Name That Channel",
+  "q": "NYT's 'Where people in each state were born' uses a stacked area chart per state. What are the marks?",
+  "a": "2D areas",
+  "w": [
+   "0D points",
+   "1D lines only",
+   "3D volumes"
+  ],
+  "e": "Each birthplace group is a filled area (2D mark)."
+ },
+ {
+  "t": "Activity – Name That Channel",
+  "g": "Before the midterm",
+  "T": "Marks & channels",
+  "s": "Group activity: Name That Channel",
+  "q": "In that NYT chart, which channel encodes WHERE people were born (birthplace group)?",
+  "a": "Color hue",
+  "w": [
+   "Vertical position",
+   "Area size",
+   "Line width"
+  ],
+  "e": "Categorical attribute → hue."
+ },
+ {
+  "t": "Activity – Name That Channel",
+  "g": "Before the midterm",
+  "T": "Marks & channels",
+  "s": "Group activity: Name That Channel",
+  "q": "In that NYT chart, which channel encodes the SHARE of residents from each birthplace?",
+  "a": "Height of each band",
+  "w": [
+   "Color hue",
+   "Horizontal position",
+   "Line thickness"
+  ],
+  "e": "Share is quantitative → height/length within the stack. Horizontal position encodes year."
+ },
+ {
+  "t": "Activity – Name That Channel",
+  "g": "Before the midterm",
+  "T": "Marks & channels",
+  "s": "Group activity: Name That Channel",
+  "q": "The NYT charts are arranged in a grid roughly shaped like the U.S. map. Which channel encodes the state?",
+  "a": "Where each small chart sits",
+  "w": [
+   "Color hue of the areas",
+   "Size of each small chart",
+   "Line style of the borders"
+  ],
+  "e": "Small multiples placed by geography — the state is encoded by where the panel sits."
+ },
+ {
+  "t": "Activity – Name That Channel",
+  "g": "Before the midterm",
+  "T": "Marks & channels",
+  "s": "Group activity: Name That Channel",
+  "q": "A Starbucks drink diagram shows cups with stacked layers (espresso, milk, foam). Which channel shows HOW MUCH of each ingredient?",
+  "a": "Height of each layer",
+  "w": [
+   "Hue of the cup",
+   "Shape of the logo",
+   "Order of the drinks"
+  ],
+  "e": "Layer height (length) is quantitative amount; color/label identifies the ingredient."
+ },
+ {
+  "t": "Activity – Election Maps (Determine the Task)",
+  "g": "After the midterm",
+  "T": "What's encoded",
+  "s": "Group activity: Determine the Task (7 maps of the 2016 election)",
+  "q": "A county map colored solid red or blue by winner (the 'Try to impeach this' map). What does it mostly show?",
+  "a": "Land area won, not voters",
+  "w": [
+   "Number of votes per county",
+   "Electoral votes per state",
+   "Vote margin per county"
+  ],
+  "e": "Big, sparsely populated counties dominate the picture; population isn't encoded."
+ },
+ {
+  "t": "Activity – Election Maps (Determine the Task)",
+  "g": "After the midterm",
+  "T": "What's encoded",
+  "s": "Group activity: Determine the Task (7 maps of the 2016 election)",
+  "q": "A county map shaded from 'More Democratic' to 'More Republican'. What does it add over a winner-only map?",
+  "a": "The vote margin, with diverging color",
+  "w": [
+   "The number of voters in each county",
+   "Electoral votes for each of the states",
+   "Turnout changes over time"
+  ],
+  "e": "A diverging scale shows how lopsided each county was — but still weighted by land area."
+ },
+ {
+  "t": "Activity – Election Maps (Determine the Task)",
+  "g": "After the midterm",
+  "T": "What's encoded",
+  "s": "Group activity: Determine the Task (7 maps of the 2016 election)",
+  "q": "A map with circles on each county, circle size ∝ votes, color = who got more votes. What problem does it fix?",
+  "a": "Empty counties stop dominating",
+  "w": [
+   "It shows the electoral result",
+   "It removes all the overplotting",
+   "It shows margin with diverging color"
+  ],
+  "e": "Area now encodes votes, so cities stand out. Overlapping circles are a new problem."
+ },
+ {
+  "t": "Activity – Election Maps (Determine the Task)",
+  "g": "After the midterm",
+  "T": "What's encoded",
+  "s": "Group activity: Determine the Task (7 maps of the 2016 election)",
+  "q": "Two side-by-side maps, 'Votes for Trump' and 'Votes for Clinton', with bubbles ∝ votes per county. What technique is this?",
+  "a": "Small multiples",
+  "w": [
+   "A dot density map",
+   "A cartogram",
+   "A choropleth"
+  ],
+  "e": "Same encoding, different data subset per panel — easy to compare where each candidate got votes."
+ },
+ {
+  "t": "Activity – Election Maps (Determine the Task)",
+  "g": "After the midterm",
+  "T": "What's encoded",
+  "s": "Group activity: Determine the Task (7 maps of the 2016 election)",
+  "q": "A dasymetric dot density map with 1 dot = 1 vote. What does it convey best?",
+  "a": "Where voters live and how mixed they are",
+  "w": [
+   "Which candidate won each state",
+   "How many electoral votes each state has",
+   "The exact margin in every county"
+  ],
+  "e": "Dots sit where people are, so density shows population and red/blue mixing."
+ },
+ {
+  "t": "Activity – Election Maps (Determine the Task)",
+  "g": "After the midterm",
+  "T": "What's encoded",
+  "s": "Group activity: Determine the Task (7 maps of the 2016 election)",
+  "q": "A state map colored by winner with a bar on top showing 232 vs 306. What does the bar add?",
+  "a": "The electoral vote totals",
+  "w": [
+   "The popular vote per county",
+   "The turnout percentages",
+   "The population density"
+  ],
+  "e": "The bar shows the actual outcome; the map itself still sizes states by land area."
+ },
+ {
+  "t": "Activity – Election Maps (Determine the Task)",
+  "g": "After the midterm",
+  "T": "What's encoded",
+  "s": "Group activity: Determine the Task (7 maps of the 2016 election)",
+  "q": "A hexagon map where state size is adjusted by electoral votes. What kind of map is it?",
+  "a": "A cartogram",
+  "w": [
+   "A choropleth",
+   "A dot density map",
+   "A street map"
+  ],
+  "e": "Area now encodes electoral votes, not land — small, dense states like NJ grow."
+ },
+ {
+  "t": "Activity – Election Maps (Determine the Task)",
+  "g": "After the midterm",
+  "T": "What's encoded",
+  "s": "Group activity: Determine the Task (7 maps of the 2016 election)",
+  "q": "Which election map best answers 'who won the presidency and by how much?'",
+  "a": "The hex cartogram or 232/306 map",
+  "w": [
+   "The red-and-blue county map",
+   "The 1-dot-per-vote density map",
+   "The Trump-only bubble map"
+  ],
+  "e": "Electoral votes decide it; county maps show geography or votes, not the electoral outcome."
+ },
+ {
+  "t": "Activity – Election Maps (Determine the Task)",
+  "g": "After the midterm",
+  "T": "What's encoded",
+  "s": "Group activity: Determine the Task (7 maps of the 2016 election)",
+  "q": "Why can the 'Try to impeach this' county map mislead?",
+  "a": "Land area makes support look bigger",
+  "w": [
+   "It uses far too many different colors",
+   "It is missing a title and a legend",
+   "It uses a rainbow colormap"
+  ],
+  "e": "The popular vote was close; geography exaggerates the red share."
+ },
+ {
+  "t": "Activity – Design Critique",
+  "g": "After the midterm",
+  "T": "Critique",
+  "s": "Group activity: Design Critique (6 published visualizations)",
+  "q": "'What drives the world's largest economies?' uses four donut charts with leaders' photos in the middle. Main critique?",
+  "a": "Photo junk; angles hard to compare",
+  "w": [
+   "The data shown are fabricated",
+   "Donuts can never show shares",
+   "It really needs a 3D effect"
+  ],
+  "e": "Expressiveness/effectiveness: decorative faces add nothing; comparing sector shares across four donuts is easier with grouped or stacked bars."
+ },
+ {
+  "t": "Activity – Design Critique",
+  "g": "After the midterm",
+  "T": "Critique",
+  "s": "Group activity: Design Critique (6 published visualizations)",
+  "q": "In the economies donuts, total GDP ($31.82T, $20.65T…) appears only as text. What does that mean for the design?",
+  "a": "The key quantity isn't encoded visually",
+  "w": [
+   "Text is the best channel for magnitude",
+   "The donut sizes already encode GDP",
+   "It follows the effectiveness principle"
+  ],
+  "e": "All four donuts are the same size, so the big GDP difference is invisible unless you read the numbers."
+ },
+ {
+  "t": "Activity – Design Critique",
+  "g": "After the midterm",
+  "T": "Critique",
+  "s": "Group activity: Design Critique (6 published visualizations)",
+  "q": "An investor slide 'Same Store Revenues' shows −7.0%, −1.5%, −0.1%, 1.8%, 13.4%, with every bar rising from the −10% line. What's wrong?",
+  "a": "Bars start at −10%; drops look like gains",
+  "w": [
+   "Bars should be sorted by their value",
+   "Percentages cannot be shown with bars",
+   "The colors are not colorblind-safe"
+  ],
+  "e": "Bars encode length from a baseline — it must be 0%. Here negative years look like positive bars (black-hat scale choice)."
+ },
+ {
+  "t": "Activity – Design Critique",
+  "g": "After the midterm",
+  "T": "Critique",
+  "s": "Group activity: Design Critique (6 published visualizations)",
+  "q": "On that same slide, the last bar is '2021 YTD' in a darker color. What context issue does it raise?",
+  "a": "A partial year vs. full years",
+  "w": [
+   "The color is too dark to read",
+   "YTD means it is the oldest year",
+   "It is the only correct bar here"
+  ],
+  "e": "Year-to-date isn't comparable to full-year values, and the highlight draws the eye to it."
+ },
+ {
+  "t": "Activity – Design Critique",
+  "g": "After the midterm",
+  "T": "Critique",
+  "s": "Group activity: Design Critique (6 published visualizations)",
+  "q": "Reuters' 'Gun deaths in Florida' fills red from the top with 0 at the top of the y-axis. How do most readers misread it?",
+  "a": "They see a drop after 2005, not a rise",
+  "w": [
+   "They see a rise after 2005, not a drop",
+   "They cannot find the year 2005 at all",
+   "They think it is a grouped bar chart"
+  ],
+  "e": "Inverted y-axis: up is fewer deaths. Convention says up = more, so the rise after 'Stand Your Ground' looks like a drop."
+ },
+ {
+  "t": "Activity – Design Critique",
+  "g": "After the midterm",
+  "T": "Critique",
+  "s": "Group activity: Design Critique (6 published visualizations)",
+  "q": "Florence Nightingale's 'Diagram of the Causes of Mortality' is a polar area (rose) chart. What does each wedge's AREA encode?",
+  "a": "Deaths from one cause in a month",
+  "w": [
+   "Number of hospitals open that month",
+   "Temperature in the camp that month",
+   "Distance from the front"
+  ],
+  "e": "Twelve months around the circle; colored wedges for preventable disease, wounds, and other causes."
+ },
+ {
+  "t": "Activity – Design Critique",
+  "g": "After the midterm",
+  "T": "Critique",
+  "s": "Group activity: Design Critique (6 published visualizations)",
+  "q": "What was Nightingale's main message, and what makes it hard to read precisely?",
+  "a": "Disease killed most; areas are hard to compare",
+  "w": [
+   "Wounds killed most; the colors clash badly",
+   "Deaths stayed constant; there is no legend",
+   "Deaths fell to zero; the chart is too small"
+  ],
+  "e": "The huge blue wedges made the case for sanitation, but area and overlapping wedges limit precise comparison."
+ },
+ {
+  "t": "Activity – Design Critique",
+  "g": "After the midterm",
+  "T": "Critique",
+  "s": "Group activity: Design Critique (6 published visualizations)",
+  "q": "NYT's 'Young voters' chart draws an arrow per group from its 2020 margin to its 2024 margin. What chart type is this?",
+  "a": "An arrow (before/after) chart",
+  "w": [
+   "A stacked bar chart of voters",
+   "A pie chart for each voter group",
+   "A treemap of voters"
+  ],
+  "e": "Position on a shared D+/R+ axis shows each margin; the arrow shows direction and size of the shift — effective and expressive."
+ },
+ {
+  "t": "Activity – Design Critique",
+  "g": "After the midterm",
+  "T": "Critique",
+  "s": "Group activity: Design Critique (6 published visualizations)",
+  "q": "Which critique question asks 'Does it show just the data, or also useful embellishments?'",
+  "a": "The expressiveness principle",
+  "w": [
+   "The effectiveness principle",
+   "The context question",
+   "The color question"
+  ],
+  "e": "Expressiveness = all the data and only the data (are extras justified?). Effectiveness = best channel for the most important data."
+ },
+ {
+  "t": "Activity – White Hat / Black Hat",
+  "g": "After the midterm",
+  "T": "Black hat tricks",
+  "s": "Group activity: White Hat / Black Hat (Parts 1 & 2)",
+  "q": "Rule #1 for a black hat chart in this activity was:",
+  "a": "All numbers true; mislead by design",
+  "w": [
+   "You may change a few of the numbers",
+   "Leave out all the axis labels",
+   "Use a made-up data source"
+  ],
+  "e": "Misleading charts rarely contain false numbers — they mislead through axis, window, aggregation, title…"
+ },
+ {
+  "t": "Activity – White Hat / Black Hat",
+  "g": "After the midterm",
+  "T": "Black hat tricks",
+  "s": "Group activity: White Hat / Black Hat (Parts 1 & 2)",
+  "q": "An unemployment chart's y-axis starts at 9.5%, making a 0.3-point change look like a collapse. Which mechanism?",
+  "a": "Axis range / baseline",
+  "w": [
+   "Totals vs. rates",
+   "Dual axes",
+   "Color choice"
+  ],
+  "e": "Zooming the axis exaggerates small changes (fine for lines if labeled, deceptive when used to push a conclusion)."
+ },
+ {
+  "t": "Activity – White Hat / Black Hat",
+  "g": "After the midterm",
+  "T": "Black hat tricks",
+  "s": "Group activity: White Hat / Black Hat (Parts 1 & 2)",
+  "q": "Showing only 1998–2012 of global temperature to suggest warming 'stopped'. Which mechanism?",
+  "a": "Time window",
+  "w": [
+   "Aspect ratio",
+   "Binning",
+   "Sort order"
+  ],
+  "e": "Choosing the window controls the trend the reader sees; the full 1880–2025 record shows clear warming."
+ },
+ {
+  "t": "Activity – White Hat / Black Hat",
+  "g": "After the midterm",
+  "T": "Black hat tricks",
+  "s": "Group activity: White Hat / Black Hat (Parts 1 & 2)",
+  "q": "Comparing countries' total CO₂ instead of CO₂ per person to blame a populous country. Which mechanism?",
+  "a": "Totals vs. rates",
+  "w": [
+   "Axis baseline",
+   "3D effects",
+   "Sort order"
+  ],
+  "e": "Totals scale with population; per-person rates may tell the opposite story."
+ },
+ {
+  "t": "Activity – White Hat / Black Hat",
+  "g": "After the midterm",
+  "T": "Black hat tricks",
+  "s": "Group activity: White Hat / Black Hat (Parts 1 & 2)",
+  "q": "Two unrelated series on a dual-axis chart, scaled so their lines overlap. What does it falsely suggest?",
+  "a": "That the two series are related",
+  "w": [
+   "That one of the series is missing",
+   "That both share the same units",
+   "That the data are fabricated"
+  ],
+  "e": "Each axis range can be chosen freely, so any two lines can be made to 'track' each other."
+ },
+ {
+  "t": "Activity – White Hat / Black Hat",
+  "g": "After the midterm",
+  "T": "Black hat tricks",
+  "s": "Group activity: White Hat / Black Hat (Parts 1 & 2)",
+  "q": "A very wide, short line chart makes a steep rise look flat. Which mechanism?",
+  "a": "Aspect ratio",
+  "w": [
+   "Color",
+   "Binning",
+   "Totals vs. rates"
+  ],
+  "e": "Stretching width flattens slopes (banking to 45° is the honest default)."
+ },
+ {
+  "t": "Activity – White Hat / Black Hat",
+  "g": "After the midterm",
+  "T": "Black hat tricks",
+  "s": "Group activity: White Hat / Black Hat (Parts 1 & 2)",
+  "q": "What made a black hat chart 'succeed' in this activity?",
+  "a": "It could run in the news unnoticed",
+  "w": [
+   "It was obviously and clearly wrong",
+   "It broke the rules about the data",
+   "It had no title or axis labels"
+  ],
+  "e": "Plausibility is the goal — which is exactly why readers need to check axes, windows, and denominators."
+ },
+ {
+  "t": "Activity – White Hat / Black Hat",
+  "g": "After the midterm",
+  "T": "Black hat tricks",
+  "s": "Group activity: White Hat / Black Hat (Parts 1 & 2)",
+  "q": "In Part 2, when you flag a chart as black hat, what must you name?",
+  "a": "The design trick and its conclusion",
+  "w": [
+   "The software used to make it",
+   "The group that made the chart",
+   "Its exact underlying data values"
+  ],
+  "e": "E.g., 'The y-axis starts at 9.5%, which makes a 0.3-point change look like a collapse.'"
+ },
+ {
+  "t": "D3 & Vega-Lite",
+  "g": "Final exam prep",
+  "T": "Selections",
+  "s": "Lecture: D3 basics / Advanced D3 (selections, data, scales, axes)",
+  "q": "A page has 4 <p>. What does d3.select(\"p\").style(\"color\",\"steelblue\") color?",
+  "a": "Only the first <p>",
+  "w": [
+   "All four <p>",
+   "The last <p>",
+   "None until .enter() is called"
+  ],
+  "e": "select returns the first match only; use selectAll for all."
+ },
+ {
+  "t": "D3 & Vega-Lite",
+  "g": "Final exam prep",
+  "T": "Selections",
+  "s": "Lecture: D3 basics / Advanced D3 (selections, data, scales, axes)",
+  "q": "d3.selectAll(\"p\").append(\"span\").text(\" New\") does what?",
+  "a": "Adds a span to every <p>",
+  "w": [
+   "Adds one span to the page",
+   "Replaces every <p>",
+   "Adds a span to the first <p> only"
+  ],
+  "e": "Operations on a selection apply to every element — no loop needed (declarative)."
+ },
+ {
+  "t": "D3 & Vega-Lite",
+  "g": "Final exam prep",
+  "T": "Selections",
+  "s": "Lecture: D3 basics / Advanced D3 (selections, data, scales, axes)",
+  "q": "d3.selectAll(\"p > span\") selects:",
+  "a": "Spans directly inside a <p>",
+  "w": [
+   "All p and all span elements",
+   "The first span on the page",
+   "Paragraphs containing a span"
+  ],
+  "e": "Any CSS selector works, including parent > child."
+ },
+ {
+  "t": "D3 & Vega-Lite",
+  "g": "Final exam prep",
+  "T": "Data join",
+  "s": "Lecture: D3 basics / Advanced D3 (selections, data, scales, axes)",
+  "q": "In .attr(\"y\", (d, i) => i * 90 + 50), what are d and i?",
+  "a": "d = bound datum, i = index",
+  "w": [
+   "d = DOM node, i = id",
+   "d = domain, i = interval",
+   "d = data array, i = item count"
+  ],
+  "e": "First argument is the element's data, second is its index."
+ },
+ {
+  "t": "D3 & Vega-Lite",
+  "g": "Final exam prep",
+  "T": "Data join",
+  "s": "Lecture: D3 basics / Advanced D3 (selections, data, scales, axes)",
+  "q": "3 <rect>s exist; you call .data([127,61,256,71]).attr(...) with no enter. What happens?",
+  "a": "3 update; the 4th is not drawn",
+  "w": [
+   "4 rects appear on the page",
+   "An error is thrown by D3",
+   "All 4 values get averaged"
+  ],
+  "e": "The 4th datum sits in the enter selection until you append for it."
+ },
+ {
+  "t": "D3 & Vega-Lite",
+  "g": "Final exam prep",
+  "T": "Data join",
+  "s": "Lecture: D3 basics / Advanced D3 (selections, data, scales, axes)",
+  "q": "What does selection.join(\"rect\") do?",
+  "a": "Handles enter, update and exit at once",
+  "w": [
+   "Only removes the extra DOM elements",
+   "Only updates the existing rect elements",
+   "Joins two SVG elements together"
+  ],
+  "e": "D3 v5+ shortcut for the enter/update/exit pattern."
+ },
+ {
+  "t": "D3 & Vega-Lite",
+  "g": "Final exam prep",
+  "T": "Data join",
+  "s": "Lecture: D3 basics / Advanced D3 (selections, data, scales, axes)",
+  "q": "In the older pattern, why call .merge(bars) after enter().append()?",
+  "a": "So attrs hit both new and old elements",
+  "w": [
+   "To delete the exit selection first",
+   "To sort the data before drawing",
+   "To start a smooth transition"
+  ],
+  "e": "Enter and update are separate selections; merge combines them."
+ },
+ {
+  "t": "D3 & Vega-Lite",
+  "g": "Final exam prep",
+  "T": "Data join",
+  "s": "Lecture: D3 basics / Advanced D3 (selections, data, scales, axes)",
+  "q": "Why pass a key function like .data(data, d => d.product) when sorting bars?",
+  "a": "Each bar keeps its own datum (constancy)",
+  "w": [
+   "It sorts the bars by the product name",
+   "It speeds up rendering of the bars",
+   "It converts strings into numbers"
+  ],
+  "e": "Without a key, data is matched by index, so bars swap values instead of moving."
+ },
+ {
+  "t": "D3 & Vega-Lite",
+  "g": "Final exam prep",
+  "T": "Data join",
+  "s": "Lecture: D3 basics / Advanced D3 (selections, data, scales, axes)",
+  "q": "Bars live inside <g> groups with a rect and a text each. On update only the g's get new data. Fix?",
+  "a": "Re-select rect/text inside each g",
+  "w": [
+   "Call .enter() a second time",
+   "Remove all groups every time",
+   "Use a key function on the text"
+  ],
+  "e": "select() on a child propagates the parent's data; selectAll() does not."
+ },
+ {
+  "t": "D3 & Vega-Lite",
+  "g": "Final exam prep",
+  "T": "Scales",
+  "s": "Lecture: D3 basics / Advanced D3 (selections, data, scales, axes)",
+  "q": "Why use .domain([0, d3.max(data)]) and not [d3.min(data), d3.max(data)] for a bar chart?",
+  "a": "Bars must start at 0",
+  "w": [
+   "d3.min is slower",
+   "min would flip the axis",
+   "max ignores negative values"
+  ],
+  "e": "Using the data minimum would truncate bars and exaggerate differences."
+ },
+ {
+  "t": "D3 & Vega-Lite",
+  "g": "Final exam prep",
+  "T": "Scales",
+  "s": "Lecture: D3 basics / Advanced D3 (selections, data, scales, axes)",
+  "q": "colorScale = d3.scaleLinear().domain([min, 0, max]).range([\"darkred\",\"lightgray\",\"steelblue\"]). colorScale(0)?",
+  "a": "lightgray",
+  "w": [
+   "darkred",
+   "steelblue",
+   "black"
+  ],
+  "e": "A three-point (diverging) scale: negatives → red, zero → gray, positives → blue; D3 interpolates between."
+ },
+ {
+  "t": "D3 & Vega-Lite",
+  "g": "Final exam prep",
+  "T": "Scales",
+  "s": "Lecture: D3 basics / Advanced D3 (selections, data, scales, axes)",
+  "q": "What does .nice() do to a scale?",
+  "a": "Rounds the domain to round numbers",
+  "w": [
+   "Clamps all values to the range",
+   "Reverses the direction of the range",
+   "Sorts the data from small to large"
+  ],
+  "e": "e.g., [0, 247] → [0, 250] for cleaner ticks."
+ },
+ {
+  "t": "D3 & Vega-Lite",
+  "g": "Final exam prep",
+  "T": "Scales",
+  "s": "Lecture: D3 basics / Advanced D3 (selections, data, scales, axes)",
+  "q": "The lecture's warning about .clamp(true):",
+  "a": "Show that the scale is broken",
+  "w": [
+   "Never use it with bar charts",
+   "It turns it into an ordinal scale",
+   "It deletes the outliers from data"
+  ],
+  "e": "Clamping hides how big an outlier really is unless you flag it."
+ },
+ {
+  "t": "D3 & Vega-Lite",
+  "g": "Final exam prep",
+  "T": "Scales",
+  "s": "Lecture: D3 basics / Advanced D3 (selections, data, scales, axes)",
+  "q": "yScale = d3.scaleBand().domain(names).range([0, height]).padding(.1). What gives each bar's height?",
+  "a": "yScale.bandwidth()",
+  "w": [
+   "yScale.padding()",
+   "yScale.invert()",
+   "d3.max(names)"
+  ],
+  "e": "Band scales split the range into equal bands; bandwidth() is one band's size."
+ },
+ {
+  "t": "D3 & Vega-Lite",
+  "g": "Final exam prep",
+  "T": "Axes",
+  "s": "Lecture: D3 basics / Advanced D3 (selections, data, scales, axes)",
+  "q": "How do you draw an x axis from xScale?",
+  "a": "svg.append(\"g\").call(d3.axisBottom(x))",
+  "w": [
+   "svg.append(\"axis\").data(xScale).draw()",
+   "d3.select(xScale).draw(\"bottom-axis\")",
+   "svg.attr(\"axis\", d3.axisBottom)"
+  ],
+  "e": "Axis generators are called on a g element; move it with a translate transform."
+ },
+ {
+  "t": "D3 & Vega-Lite",
+  "g": "Final exam prep",
+  "T": "Axes",
+  "s": "Lecture: D3 basics / Advanced D3 (selections, data, scales, axes)",
+  "q": "The axis overlaps the bars at the top of the SVG. The lecture's fix:",
+  "a": "Add padding and translate the group",
+  "w": [
+   "Delete the axis from the chart",
+   "Switch the axis to a log scale",
+   "Rotate the whole SVG element"
+  ],
+  "e": "transform=\"translate(padding, padding)\" plus a larger SVG."
+ },
+ {
+  "t": "D3 & Vega-Lite",
+  "g": "Final exam prep",
+  "T": "Transitions",
+  "s": "Lecture: D3 basics / Advanced D3 (selections, data, scales, axes)",
+  "q": "selection.transition().duration(750).attr(\"width\", d => xScale(d)) does what?",
+  "a": "Animates width to the new value",
+  "w": [
+   "Sets width after a 750 ms wait",
+   "Deletes the elements after 750 ms",
+   "Repeats the update 750 times"
+  ],
+  "e": "D3 interpolates numbers, colors, positions and sizes."
+ },
+ {
+  "t": "D3 & Vega-Lite",
+  "g": "Final exam prep",
+  "T": "Shapes",
+  "s": "Lecture: D3 basics / Advanced D3 (selections, data, scales, axes)",
+  "q": "How is a line chart drawn in D3?",
+  "a": "d3.line() builds a <path> \"d\" string",
+  "w": [
+   "One <line> element per data point",
+   "A <polyline> made with d3.select",
+   "A band scale with one band per point"
+  ],
+  "e": "svg.append(\"path\").attr(\"d\", d3.line().x(...).y(...)(data))."
+ },
+ {
+  "t": "D3 & Vega-Lite",
+  "g": "Final exam prep",
+  "T": "Events",
+  "s": "Lecture: D3 basics / Advanced D3 (selections, data, scales, axes)",
+  "q": "button.on(\"click\", execute) does what?",
+  "a": "Runs execute on each click",
+  "w": [
+   "Runs execute immediately",
+   "Clicks the button once",
+   "Binds data to the button"
+  ],
+  "e": "on() attaches event listeners."
+ },
+ {
+  "t": "D3 & Vega-Lite",
+  "g": "Final exam prep",
+  "T": "Vega-Lite",
+  "s": "Lecture: Vega-Lite: A Grammar of Interactive Graphics",
+  "q": "Order these from lowest to highest level of abstraction:",
+  "a": "D3 → Vega → Vega-Lite",
+  "w": [
+   "Vega-Lite → Vega → D3",
+   "Vega → D3 → Vega-Lite",
+   "D3 → Vega-Lite → Vega"
+  ],
+  "e": "D3 = imperative primitives; Vega = declarative with explicit scales/axes; Vega-Lite infers them."
+ },
+ {
+  "t": "D3 & Vega-Lite",
+  "g": "Final exam prep",
+  "T": "Vega-Lite",
+  "s": "Lecture: Vega-Lite: A Grammar of Interactive Graphics",
+  "q": "What does Vega-Lite infer for you that Vega makes you declare?",
+  "a": "Scales, axes, and legends",
+  "w": [
+   "The data values",
+   "The mark's data source",
+   "Nothing; they're identical"
+  ],
+  "e": "Vega-Lite compiles down to a full Vega spec."
+ },
+ {
+  "t": "D3 & Vega-Lite",
+  "g": "Final exam prep",
+  "T": "Vega-Lite",
+  "s": "Lecture: Vega-Lite: A Grammar of Interactive Graphics",
+  "q": "When is D3 the better choice than Vega-Lite?",
+  "a": "A custom vis unlike standard charts",
+  "w": [
+   "A quick histogram while exploring",
+   "A standard bar chart of averages",
+   "A stacked bar of weather by month"
+  ],
+  "e": "Vega-Lite for exploration and standard charts; D3 for full control."
+ },
+ {
+  "t": "D3 & Vega-Lite",
+  "g": "Final exam prep",
+  "T": "Vega-Lite",
+  "s": "Lecture: Vega-Lite: A Grammar of Interactive Graphics",
+  "q": "In Vega-Lite, how do you load a CSV file instead of inline values?",
+  "a": "\"data\": {\"url\": \"seattle-weather.csv\"}",
+  "w": [
+   "\"data\": {\"values\": \"seattle-weather.csv\"}",
+   "\"mark\": \"csv\"",
+   "\"encoding\": {\"file\": ...}"
+  ],
+  "e": "values = inline rows; url = a file."
+ },
+ {
+  "t": "D3 & Vega-Lite",
+  "g": "Final exam prep",
+  "T": "Vega-Lite",
+  "s": "Lecture: Vega-Lite: A Grammar of Interactive Graphics",
+  "q": "Which spec draws a histogram of precipitation?",
+  "a": "x: binned precipitation; y: count",
+  "w": [
+   "x: precipitation; mark: tick",
+   "x: mean precipitation; y: date",
+   "color: precipitation; mark: bar"
+  ],
+  "e": "\"bin\": true on x and \"aggregate\": \"count\" on y (count needs no field)."
+ },
+ {
+  "t": "D3 & Vega-Lite",
+  "g": "Final exam prep",
+  "T": "Vega-Lite",
+  "s": "Lecture: Vega-Lite: A Grammar of Interactive Graphics",
+  "q": "\"timeUnit\": \"month\" on a 2012–2015 date field does what?",
+  "a": "Collapses all years onto 12 months",
+  "w": [
+   "Keeps each year-month separate",
+   "Converts dates to numbers",
+   "Drops all but one year"
+  ],
+  "e": "Jan 2012–2015 all become 'January'. Use \"yearmonth\" to keep years apart."
+ },
+ {
+  "t": "D3 & Vega-Lite",
+  "g": "Final exam prep",
+  "T": "Vega-Lite",
+  "s": "Lecture: Vega-Lite: A Grammar of Interactive Graphics",
+  "q": "Which transform adds a temp_range field?",
+  "a": "{\"calculate\": \"datum.temp_max - datum.temp_min\", \"as\": \"temp_range\"}",
+  "w": [
+   "{\"aggregate\": \"datum.temp_max - datum.temp_min\", \"as\": \"temp_range\"}",
+   "{\"bin\": \"datum.temp_max - datum.temp_min\", \"field\": \"temp_range\"}",
+   "{\"timeUnit\": \"temp_max - temp_min\", \"field\": \"range\"}"
+  ],
+  "e": "calculate evaluates an expression per row (datum) and names it with as."
+ },
+ {
+  "t": "D3 & Vega-Lite",
+  "g": "Final exam prep",
+  "T": "Vega-Lite",
+  "s": "Lecture: Vega-Lite: A Grammar of Interactive Graphics",
+  "q": "Bar mark + timeUnit month on x + count on y + color: weather. What do you get?",
+  "a": "A stacked bar chart",
+  "w": [
+   "A grouped bar chart",
+   "A pie chart per month",
+   "An error: too many channels"
+  ],
+  "e": "Adding color to bars that share an axis stacks them by default."
+ },
+ {
+  "t": "D3 & Vega-Lite",
+  "g": "Final exam prep",
+  "T": "Vega-Lite",
+  "s": "Lecture: Vega-Lite: A Grammar of Interactive Graphics",
+  "q": "How do you force 'sun' → yellow and 'rain' → blue?",
+  "a": "Color scale with domain + range",
+  "w": [
+   "\"type\": \"temporal\" on color",
+   "\"bin\": true on the color field",
+   "\"aggregate\": \"color\" on y"
+  ],
+  "e": "\"scale\": {\"domain\": [\"sun\",…], \"range\": [\"#e7ba52\",…]}."
+ },
+ {
+  "t": "D3 & Vega-Lite",
+  "g": "Final exam prep",
+  "T": "Vega-Lite",
+  "s": "Lecture: Vega-Lite: A Grammar of Interactive Graphics",
+  "q": "What does vegaEmbed(\"#vis\", spec) do?",
+  "a": "Compiles to Vega and renders into #vis",
+  "w": [
+   "Uploads the data to a remote server",
+   "Converts it to D3 code you can edit",
+   "Draws it only as a static PNG file"
+  ],
+  "e": "Renders SVG by default and adds export/editor links."
+ },
+ {
+  "t": "D3 Layouts & Maps",
+  "g": "Final exam prep",
+  "T": "Layouts",
+  "s": "Lecture: Advanced D3: Layouts",
+  "q": "What does a D3 layout like d3.pie() actually do?",
+  "a": "Computes angles/positions; draws nothing",
+  "w": [
+   "Draws the whole pie chart into the SVG",
+   "Creates the color scale for the slices",
+   "Creates the color scale for slices"
+  ],
+  "e": "You then draw with a generator like d3.arc()."
+ },
+ {
+  "t": "D3 Layouts & Maps",
+  "g": "Final exam prep",
+  "T": "Layouts",
+  "s": "Lecture: Advanced D3: Layouts",
+  "q": "d3.pie(data) returns objects with which fields?",
+  "a": "data, startAngle, endAngle",
+  "w": [
+   "x0, y0, x1, y1",
+   "source, target, value",
+   "x, y, vx, vy"
+  ],
+  "e": "Angles in radians; pass each to d3.arc() for the path."
+ },
+ {
+  "t": "D3 Layouts & Maps",
+  "g": "Final exam prep",
+  "T": "Layouts",
+  "s": "Lecture: Advanced D3: Layouts",
+  "q": "d3.chord(matrix): what does matrix[i][j] mean?",
+  "a": "Flow from node i to node j",
+  "w": [
+   "Distance from i to j",
+   "Whether i is the parent of j",
+   "Color of group i"
+  ],
+  "e": "Must be an n×n non-negative matrix."
+ },
+ {
+  "t": "D3 Layouts & Maps",
+  "g": "Final exam prep",
+  "T": "Layouts",
+  "s": "Lecture: Advanced D3: Layouts",
+  "q": "In a chord diagram, which generator draws the inner connecting bands?",
+  "a": "d3.ribbon()",
+  "w": [
+   "d3.arc()",
+   "d3.line()",
+   "d3.pie()"
+  ],
+  "e": "chords → d3.ribbon; chords.groups → d3.arc for the outer ring."
+ },
+ {
+  "t": "D3 Layouts & Maps",
+  "g": "Final exam prep",
+  "T": "Layouts",
+  "s": "Lecture: Advanced D3: Layouts",
+  "q": "Your tree data is a CSV with id and parentId columns. Which function builds the hierarchy?",
+  "a": "d3.stratify()",
+  "w": [
+   "d3.hierarchy()",
+   "d3.tree()",
+   "d3.chord()"
+  ],
+  "e": "hierarchy() is for already-nested JSON; stratify() turns tabular rows into a tree."
+ },
+ {
+  "t": "D3 Layouts & Maps",
+  "g": "Final exam prep",
+  "T": "Layouts",
+  "s": "Lecture: Advanced D3: Layouts",
+  "q": "After treemap(root), each node gets:",
+  "a": "x0, y0, x1, y1",
+  "w": [
+   "startAngle, endAngle",
+   "x, y, vx, vy",
+   "source, target"
+  ],
+  "e": "tree() gives x, y; treemap() gives rectangle bounds."
+ },
+ {
+  "t": "D3 Layouts & Maps",
+  "g": "Final exam prep",
+  "T": "Layouts",
+  "s": "Lecture: Advanced D3: Layouts",
+  "q": "Why must you call root.sum(...) before d3.treemap()?",
+  "a": "Areas need each node's total value",
+  "w": [
+   "To sort the colors of the nodes",
+   "To remove all of the leaf nodes",
+   "To compute the depth of the tree"
+  ],
+  "e": "Treemap sizes come from summed values (and root.sort orders them)."
+ },
+ {
+  "t": "D3 Layouts & Maps",
+  "g": "Final exam prep",
+  "T": "Force layout",
+  "s": "Lecture: Advanced D3: Layouts",
+  "q": "d3.forceManyBody() with the default strength −30 does what?",
+  "a": "Nodes repel each other",
+  "w": [
+   "Nodes attract each other",
+   "Links keep a fixed length",
+   "Nodes move to the center"
+  ],
+  "e": "Negative = repulsion (charge); positive = attraction (gravity)."
+ },
+ {
+  "t": "D3 Layouts & Maps",
+  "g": "Final exam prep",
+  "T": "Force layout",
+  "s": "Lecture: Advanced D3: Layouts",
+  "q": "Which force keeps linked nodes near a target distance?",
+  "a": "d3.forceLink()",
+  "w": [
+   "d3.forceCenter()",
+   "d3.forceCollide()",
+   "d3.forceManyBody()"
+  ],
+  "e": "forceLink acts like springs on edges only."
+ },
+ {
+  "t": "D3 Layouts & Maps",
+  "g": "Final exam prep",
+  "T": "Force layout",
+  "s": "Lecture: Advanced D3: Layouts",
+  "q": "Which force stops nodes from overlapping?",
+  "a": "d3.forceCollide()",
+  "w": [
+   "d3.forceCenter()",
+   "d3.forceX()",
+   "d3.forceLink()"
+  ],
+  "e": "Treats nodes as circles with a radius."
+ },
+ {
+  "t": "D3 Layouts & Maps",
+  "g": "Final exam prep",
+  "T": "Force layout",
+  "s": "Lecture: Advanced D3: Layouts",
+  "q": "How do you pin a node in place?",
+  "a": "Set its fx and fy",
+  "w": [
+   "Set its vx and vy to 0",
+   "Remove its links",
+   "Give it strength 0"
+  ],
+  "e": "fx/fy fix the position; the simulation updates x, y, vx, vy each tick."
+ },
+ {
+  "t": "D3 Layouts & Maps",
+  "g": "Final exam prep",
+  "T": "Force layout",
+  "s": "Lecture: Advanced D3: Layouts",
+  "q": "Why does a force simulation eventually stop moving?",
+  "a": "Alpha 'cools' each tick to a threshold",
+  "w": [
+   "It always runs for exactly 100 ticks",
+   "Nodes hit the edges of the SVG box",
+   "The data file finishes loading"
+  ],
+  "e": "Cooling (simulated annealing) settles into equilibrium."
+ },
+ {
+  "t": "D3 Layouts & Maps",
+  "g": "Final exam prep",
+  "T": "Force layout",
+  "s": "Lecture: Advanced D3: Layouts",
+  "q": "Why must you draw inside the callback of d3.json(\"miserables.json\")?",
+  "a": "Loading is asynchronous",
+  "w": [
+   "d3.json is slower than d3.csv",
+   "JSON can't be global",
+   "The force layout needs it twice"
+  ],
+  "e": "The data isn't available until the promise resolves; the UI doesn't freeze meanwhile."
+ },
+ {
+  "t": "D3 Layouts & Maps",
+  "g": "Final exam prep",
+  "T": "Maps",
+  "s": "Lecture: Maps",
+  "q": "Why does the lecture say maps are over-used?",
+  "a": "Position (best channel) goes to geography",
+  "w": [
+   "Maps cannot use color as a data channel",
+   "Maps always need very large GeoJSON files",
+   "Maps are too hard to code in D3"
+  ],
+  "e": "Use a map only when spatial position matters; otherwise a sorted bar chart may be better."
+ },
+ {
+  "t": "D3 Layouts & Maps",
+  "g": "Final exam prep",
+  "T": "Maps",
+  "s": "Lecture: Maps",
+  "q": "Which is TopoJSON's advantage over GeoJSON?",
+  "a": "Shared arcs make files ~80% smaller",
+  "w": [
+   "D3 can draw it without converting",
+   "It stores street names and roads",
+   "It needs no coordinates at all"
+  ],
+  "e": "D3 needs GeoJSON, so convert with topojson.feature()."
+ },
+ {
+  "t": "D3 Layouts & Maps",
+  "g": "Final exam prep",
+  "T": "Maps",
+  "s": "Lecture: Maps",
+  "q": "GeoJSON coordinates are latitude/longitude. What turns them into screen pixels?",
+  "a": "A projection (d3.geoAlbersUsa)",
+  "w": [
+   "A band scale (d3.scaleBand)",
+   "A pie layout (d3.pie)",
+   "A force (d3.forceCenter)"
+  ],
+  "e": "Then d3.geoPath(projection) turns features into SVG path strings."
+ },
+ {
+  "t": "D3 Layouts & Maps",
+  "g": "Final exam prep",
+  "T": "Maps",
+  "s": "Lecture: Maps",
+  "q": "Which D3 projection is built for a U.S. map with Alaska and Hawaii moved in?",
+  "a": "d3.geoAlbersUsa",
+  "w": [
+   "d3.geoMercator",
+   "d3.geoGnomonic",
+   "d3.geoEquirectangular"
+  ],
+  "e": "A composite Albers equal-area projection."
+ },
+ {
+  "t": "D3 Layouts & Maps",
+  "g": "Final exam prep",
+  "T": "Maps",
+  "s": "Lecture: Maps",
+  "q": "To place a city at (lat 40.7, lon −74.0), which call is right?",
+  "a": "projection([-74.0, 40.7])",
+  "w": [
+   "projection([40.7, -74.0])",
+   "d3.geoPath(40.7, -74.0)",
+   "scale(40.7)"
+  ],
+  "e": "Projections take [longitude, latitude] — x first."
+ },
+ {
+  "t": "D3 Layouts & Maps",
+  "g": "Final exam prep",
+  "T": "Maps",
+  "s": "Lecture: Maps",
+  "q": "To make a choropleth of agricultural output by state, what's the key step?",
+  "a": "Join each state's value to its shape",
+  "w": [
+   "Draw one circle in each state",
+   "Run a force layout on the states",
+   "Sort the states by land area"
+  ],
+  "e": "Then color each path with a sequential scale."
+ },
+ {
+  "t": "D3 Layouts & Maps",
+  "g": "Final exam prep",
+  "T": "Maps",
+  "s": "Lecture: Maps",
+  "q": "When should you use a street-map API (Google/OpenStreetMap) instead of a D3 data map?",
+  "a": "When exact location and zooming matter",
+  "w": [
+   "When comparing trends across states",
+   "When you want full control of colors",
+   "When showing a choropleth"
+  ],
+  "e": "Data maps = trends/comparison; street maps = precise places and multi-level zoom."
+ }
+]

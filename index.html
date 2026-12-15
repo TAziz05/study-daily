@@ -253,7 +253,7 @@ const TRACKS = [
    learn:["notes","cheatsheet"],
    slots:[
      {key:"dv-mid",  name:"Midterm review", mark:"M", f:isL("Midterm Review")},
-     {key:"dv-d3",   name:"D3 & Vega-Lite", mark:"D3", f:isL("D3 & Vega-Lite")},
+     {key:"dv-d3",   name:"D3, Vega-Lite & maps", mark:"D3", f:q => /^D3/.test(q.L)},
      {key:"dv-post1",name:"After the midterm", mark:"A", f:isPost},
      {key:"dv-post2",name:"After the midterm", mark:"A", f:isPost},
      {key:"dv-pre",  name:"Before the midterm", mark:"B", f:isPre},
@@ -261,16 +261,17 @@ const TRACKS = [
    run:[
      {name:"Before the midterm", n:4, f:isPre},
      {name:"Midterm review", n:4, f:isL("Midterm Review")},
-     {name:"D3 & Vega-Lite", n:4, f:isL("D3 & Vega-Lite")},
-     {name:"Tasks, critique, views, filtering", n:4, f:q => isPost(q) && /^1[5-8]/.test(q.L)},
+     {name:"D3, Vega-Lite & maps", n:4, f:q => /^D3/.test(q.L)},
+     {name:"Tasks, critique, views, filtering", n:4, f:q => isPost(q) && /^(1[5-8]|Activity)/.test(q.L)},
      {name:"Final boss: aggregation, tables, graphs", n:5, f:q => isPost(q) && /^(19|21)/.test(q.L)},
    ],
    examDesc:"About a third from before the midterm (half of those straight from the midterm), the rest from D3/Vega-Lite and the lectures after the midterm.",
    examParts:[
-     {f:isL("Midterm Review"), n:5}, {f:isPre, n:5}, {f:isL("D3 & Vega-Lite"), n:3},
+     {f:isL("Midterm Review"), n:5}, {f:isPre, n:4}, {f:q => /^D3/.test(q.L), n:3},
      {f:isL("15 – Tasks, Design & Evaluation"), n:3}, {f:isL("16 – Critiquing a Vis"), n:2},
-     {f:isL("17 – Views"), n:3}, {f:isL("18 – Filtering"), n:3}, {f:isL("19 – Aggregation"), n:3},
-     {f:isL("21 – Tabular Data"), n:2}, {f:isL("21 – Trees & Graphs"), n:1},
+     {f:isL("17 – Views"), n:2}, {f:isL("18 – Filtering"), n:2}, {f:isL("19 – Aggregation"), n:3},
+     {f:isL("21 – Tabular Data"), n:2}, {f:isL("21 – Trees & Graphs"), n:2},
+     {f:q => isPost(q) && /^Activity/.test(q.L), n:2},
    ]},
   {key:"jp-final", bank:"japanese", name:"Japanese", tag:"Final", short:"期末", exam:"2026-12-17T13:00",
    blurb:"Quartet L3 focus + L1–2, keigo · red book allowed", filter:isQ,
@@ -697,7 +698,7 @@ function learnNotes(c, body){
 function learnCheat(c, body){
   const N = (window.NOTES || {})[c.key] || [];
   body.innerHTML = `<div class="card"><p style="margin-top:0">A one-page (front and back) cheat sheet from the study notes, in two tiny columns. Print it, then cross out what you already know cold and hand-write your weak spots from Review and practice exams in the gaps.</p>
-    <div class="actions" style="justify-content:flex-start"><button class="btn" id="printCheat">Print cheat sheet</button></div></div>
+    <div class="actions" style="justify-content:flex-start"><a class="btn" href="viz-cheat-sheet.pdf" target="_blank" style="text-decoration:none">Open the PDF (front + back)</a><button class="btn ghost" id="printCheat">Print this page</button></div></div>
     <div id="printable" class="card" style="margin-top:12px;columns:2;column-gap:18px;font-size:13px">${N.map(n => `<h3 style="font-size:14px;margin:8px 0 4px;break-after:avoid">${esc(n.t)}</h3>${n.h}`).join("")}</div>`;
   $("#printCheat").onclick = () => window.print();
 }

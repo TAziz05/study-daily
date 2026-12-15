@@ -187,7 +187,7 @@ def annotate(subj, q):
     elif subj == "dataviz":
         q["L"] = t
         m = re.match(r"^(\d+)", t)
-        q["g"] = "Final exam prep" if not m else ("Before the midterm" if int(m.group(1)) <= 12 else "After the midterm")
+        q["g"] = q.get("g") or ("Final exam prep" if not m else ("Before the midterm" if int(m.group(1)) <= 12 else "After the midterm"))
     elif subj == "philosophy":
         if s.startswith("Lecture:"):
             q["g"], q["L"], q["T"] = "Lecture slides", re.sub(r"\s*\(.*$", "", s).replace("Lecture: ", "Lecture – "), t
@@ -208,8 +208,11 @@ def lesson_order(subj, qs):
             return (gi, n)
         if subj == "philosophy":
             return (0 if g == "Lecture slides" else 1, L)
-        if subj == "dataviz" and g == "Final exam prep":
-            return (-1, "0" if L.startswith("Midterm") else "1")
+        if subj == "dataviz":
+            rank = ["Final exam prep", "Before the midterm", "After the midterm"].index(g)
+            m = re.match(r"^(\d+)", L)
+            first = ["Midterm Review", "D3 & Vega-Lite", "D3 Layouts & Maps"]
+            return (rank, first.index(L) if L in first else int(m.group(1)) if m else 500, L)
         m = re.match(r"^L?(\d+)", L)
         return (int(m.group(1)) if m else 999, L)
     out = []

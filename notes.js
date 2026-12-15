@@ -49,11 +49,26 @@ dataviz: [
 <li><b>scaleLinear</b>: y = r0 + (x−d0)/(d1−d0)·(r1−r0). Extrapolates outside the domain unless <code>.clamp(true)</code>. Example: domain [0,100] range [300,0]: x(25)=225, x(125)=−75.</li>
 <li>Piecewise: domain [0,10,20,30] → range [0,100,120,220]: find the segment, interpolate. y(15)=110, y(25)=170.</li>
 <li><b>scaleOrdinal</b>: i-th domain value → i-th range value; <code>.unknown(v)</code> for missing values (otherwise it adds them and cycles the range). <b>scaleBand</b> gives <code>.bandwidth()</code> for bars. <code>.invert()</code> maps range → domain.</li>
-<li>SVG y grows downward → use <code>range([height, 0])</code>.</li></ul>`},
+<li>SVG y grows downward → use <code>range([height, 0])</code>.</li>
+<li>Bars: <code>.domain([0, d3.max(data)])</code> (start at 0). Diverging color: <code>scaleLinear().domain([min,0,max]).range(["darkred","lightgray","steelblue"])</code>. <code>.nice()</code> rounds the domain.</li>
+<li>Axes: <code>svg.append("g").attr("transform","translate(…)").call(d3.axisBottom(x))</code>. Transitions: <code>.transition().duration(ms)</code>. Lines: <code>d3.line().x(…).y(…)</code> → path "d". Key function <code>.data(data, d => d.id)</code> = object constancy. Groups: re-select children with select() to pass data down.</li></ul>`},
 {t:"Vega-Lite essentials", h:`<ul>
 <li>Spec = <b>data + mark + encoding</b>. Declarative (describe the chart) vs D3 imperative (write the steps).</li>
 <li>Types: <b>nominal</b> (categories), <b>ordinal</b> (ordered), <b>quantitative</b> (numbers), <b>temporal</b> (dates).</li>
-<li>Histogram: x with <code>"bin": true</code>, y <code>"aggregate": "count"</code>. Means: <code>"aggregate": "mean"</code>. Facets: <code>row</code>/<code>column</code>.</li></ul>`},
+<li>Histogram: x with <code>"bin": true</code>, y <code>"aggregate": "count"</code>. Means: <code>"aggregate": "mean"</code>. Facets: <code>row</code>/<code>column</code>.</li>
+<li>D3 (imperative primitives) → Vega (declarative, explicit scales/axes) → Vega-Lite (infers scales, axes, legends). <code>data.values</code> inline vs <code>data.url</code> file. <code>timeUnit: "month"</code> collapses years; <code>"yearmonth"</code> keeps them. <code>{"calculate": "datum.a - datum.b", "as": "c"}</code>. Color on bars → auto-stacked. Custom colors: <code>scale: {domain, range}</code>. <code>vegaEmbed("#vis", spec)</code>.</li></ul>`},
+{t:"Class activities (what to remember)", h:`<ul>
+<li><b>Minard (pre):</b> 6 variables — troop count = band <b>width</b>, lat/long = <b>position</b>, direction = <b>color</b> (tan advance, black retreat), temperature + dates on the line chart below. Shows where/how many died, not why.</li>
+<li><b>Coffee menu (pre):</b> drink = categorical, size label = ordinal, ounces/price = quantitative; derived: price per oz (Q), cheapest-in-section (C). Tidy table: one row per drink × size.</li>
+<li><b>Name That Channel (pre):</b> Internet Giants (rects/lines/text; position + color; company, rank, year). NYT birthplaces: 2D areas, hue = birthplace, height = share, x = year, panel position = state.</li>
+<li><b>Election maps (post):</b> winner county map = land area, not votes · diverging county shading = margin · bubbles ∝ votes = where votes are · small multiples per candidate · dot density (1 dot = 1 vote) = where people live · state map + 232/306 bar = outcome · hex <b>cartogram</b> = electoral votes.</li>
+<li><b>Design critique (post):</b> GDP donuts + faces = chart junk, total GDP not encoded · revenue bars from −10% make declines look like growth; 2021 YTD partial · Florida gun deaths = <b>inverted y-axis</b> · Nightingale rose = area per cause per month (disease dominates) · NYT young voters = arrow chart (good).</li>
+<li><b>White/black hat (post):</b> all numbers true; mislead with axis baseline, time window, totals vs. rates, dual axes, aspect ratio, binning, comparison group, color, 3D/area, sort, title. Name the trick + the conclusion it pushes.</li></ul>`},
+{t:"D3 layouts & maps", h:`<ul>
+<li>Layouts transform data; generators draw. <b>d3.pie</b> → startAngle/endAngle/padAngle → <b>d3.arc</b>. <b>d3.chord</b>(n×n, m[i][j] = flow i→j) → groups with d3.arc, chords with <b>d3.ribbon</b>.</li>
+<li>Hierarchy: <b>d3.hierarchy</b> (nested JSON) or <b>d3.stratify</b> (CSV with parent ids). <b>d3.tree</b> → x, y. <b>d3.treemap</b> → x0, y0, x1, y1 (call <b>root.sum</b> first, then sort).</li>
+<li>Force: <b>forceLink</b> (springs, link distance), <b>forceManyBody</b> (−30 default = repel), <b>forceCenter</b>, <b>forceCollide</b> (no overlap), forceX/Y; fx/fy pin a node; updates on "tick"; alpha cools to stop. d3.json is async.</li>
+<li>Maps: use only when position must be geographic. <b>GeoJSON</b> (lon/lat features) vs <b>TopoJSON</b> (shared arcs, ~80% smaller; topojson.feature → GeoJSON). <b>Projection</b> (geoAlbersUsa, geoMercator…) → <b>d3.geoPath</b>(projection). Points: projection([lon, lat]). Choropleth = join values to features by id/name.</li></ul>`},
 {t:"15 · Tasks, design, evaluation", h:`<ul>
 <li><b>Problem-driven</b> (design study, top-down from users) vs <b>technique-driven</b> (new algorithm, compare to others).</li>
 <li><b>Nested model</b>: domain → data/task abstraction → encoding/interaction idiom → algorithm. Wrong problem / wrong abstraction / wrong idiom / slow algorithm.</li>
