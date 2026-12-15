@@ -1,0 +1,129 @@
+<!doctype html><html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Viz cheat sheet – copy into Google Docs</title>
+<style>body{font-family:Arial,sans-serif;max-width:760px;margin:0 auto;padding:16px;font-size:14px;line-height:1.45;color:#111}
+.bar{position:sticky;top:0;background:#fff;padding:10px 0;border-bottom:1px solid #ddd;display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+button{font:600 15px Arial;padding:10px 16px;border-radius:8px;border:0;background:#1d2433;color:#fff;cursor:pointer}
+#msg{color:#2f7d4f;font-size:13px}h1{font-size:20px}h2{font-size:16px;margin:16px 0 4px}code{font-family:Consolas,monospace}
+ul,ol{margin:4px 0;padding-left:22px}</style></head><body>
+<div class="bar"><button id="copy">Copy all</button><span id="msg">Then paste into your Google Doc (Ctrl/⌘ + V).</span></div>
+<div id="sheet"><h1>DS 4630 Visualization — Final cheat sheet</h1>
+<h2>D3 essentials</h2><ul>
+<li><code>d3.select(sel)</code> → <b>first</b> match; <code>d3.selectAll(sel)</code> → <b>all</b>. <code>#id</code>, <code>.class</code>, <code>tag</code>.</li>
+<li>Data join (no key): n elements, m data → <b>update = min(n,m)</b>, <b>enter = m−n</b> (if more data), <b>exit = n−m</b> (if more elements). With a key function, match by key.</li>
+<li><code>.enter().append("rect")</code> creates; <code>.exit().remove()</code> deletes; <code>.join()</code> does both.</li>
+<li><b>scaleLinear</b>: y = r0 + (x−d0)/(d1−d0)·(r1−r0). Extrapolates outside the domain unless <code>.clamp(true)</code>. Example: domain [0,100] range [300,0]: x(25)=225, x(125)=−75.</li>
+<li>Piecewise: domain [0,10,20,30] → range [0,100,120,220]: find the segment, interpolate. y(15)=110, y(25)=170.</li>
+<li><b>scaleOrdinal</b>: i-th domain value → i-th range value; <code>.unknown(v)</code> for missing values (otherwise it adds them and cycles the range). <b>scaleBand</b> gives <code>.bandwidth()</code> for bars. <code>.invert()</code> maps range → domain.</li>
+<li>SVG y grows downward → use <code>range([height, 0])</code>.</li>
+<li>Bars: <code>.domain([0, d3.max(data)])</code> (start at 0). Diverging color: <code>scaleLinear().domain([min,0,max]).range(["darkred","lightgray","steelblue"])</code>. <code>.nice()</code> rounds the domain.</li>
+<li>Axes: <code>svg.append("g").attr("transform","translate(…)").call(d3.axisBottom(x))</code>. Transitions: <code>.transition().duration(ms)</code>. Lines: <code>d3.line().x(…).y(…)</code> → path "d". Key function <code>.data(data, d => d.id)</code> = object constancy. Groups: re-select children with select() to pass data down.</li></ul>
+<h2>Vega-Lite essentials</h2><ul>
+<li>Spec = <b>data + mark + encoding</b>. Declarative (describe the chart) vs D3 imperative (write the steps).</li>
+<li>Types: <b>nominal</b> (categories), <b>ordinal</b> (ordered), <b>quantitative</b> (numbers), <b>temporal</b> (dates).</li>
+<li>Histogram: x with <code>"bin": true</code>, y <code>"aggregate": "count"</code>. Means: <code>"aggregate": "mean"</code>. Facets: <code>row</code>/<code>column</code>.</li>
+<li>D3 (imperative primitives) → Vega (declarative, explicit scales/axes) → Vega-Lite (infers scales, axes, legends). <code>data.values</code> inline vs <code>data.url</code> file. <code>timeUnit: "month"</code> collapses years; <code>"yearmonth"</code> keeps them. <code>{"calculate": "datum.a - datum.b", "as": "c"}</code>. Color on bars → auto-stacked. Custom colors: <code>scale: {domain, range}</code>. <code>vegaEmbed("#vis", spec)</code>.</li></ul>
+<h2>D3 layouts & maps</h2><ul>
+<li>Layouts transform data; generators draw. <b>d3.pie</b> → startAngle/endAngle/padAngle → <b>d3.arc</b>. <b>d3.chord</b>(n×n, m[i][j] = flow i→j) → groups with d3.arc, chords with <b>d3.ribbon</b>.</li>
+<li>Hierarchy: <b>d3.hierarchy</b> (nested JSON) or <b>d3.stratify</b> (CSV with parent ids). <b>d3.tree</b> → x, y. <b>d3.treemap</b> → x0, y0, x1, y1 (call <b>root.sum</b> first, then sort).</li>
+<li>Force: <b>forceLink</b> (springs, link distance), <b>forceManyBody</b> (−30 default = repel), <b>forceCenter</b>, <b>forceCollide</b> (no overlap), forceX/Y; fx/fy pin a node; updates on "tick"; alpha cools to stop. d3.json is async.</li>
+<li>Maps: use only when position must be geographic. <b>GeoJSON</b> (lon/lat features) vs <b>TopoJSON</b> (shared arcs, ~80% smaller; topojson.feature → GeoJSON). <b>Projection</b> (geoAlbersUsa, geoMercator…) → <b>d3.geoPath</b>(projection). Points: projection([lon, lat]). Choropleth = join values to features by id/name.</li></ul>
+<h2>01 · Why visualize</h2><ul>
+<li><b>Goals:</b> record information · analyze/explore · <b>confirm</b> a hypothesis · <b>communicate</b> to others · enjoy.</li>
+<li>Vis works because it moves work from memory to the eyes (external memory) and uses fast pre-attentive perception.</li>
+<li>Anscombe-type lesson: summary stats can hide very different data — <b>always plot it</b>.</li></ul>
+<h2>03 · Perception & Gestalt</h2><ul>
+<li>Eye: sharp only in the <b>fovea</b>; we jump around with <b>saccades</b>. We judge <b>relatively</b> (edges, contrast), not absolutely.</li>
+<li><b>Simultaneous contrast:</b> the same gray looks lighter on dark and darker on light → equal map cells look different.</li>
+<li><b>Pre-attentive / popout:</b> one feature (color, size, orientation…) found instantly; <b>conjunctions</b> (red AND circle) are not pre-attentive.</li>
+<li><b>Gestalt:</b> similarity, proximity, connection, continuity, closure, figure/ground, common fate.</li>
+<li>Strength (midterm Q2): <b>enclosure &gt; connection &gt; similarity</b> (proximity also beats similarity).</li></ul>
+<h2>04 · Color</h2><ul>
+<li><b>RGB</b> = computers/screens (additive) · <b>CMYK</b> = printers (subtractive) · <b>HSV/HSL</b> = most intuitive to humans · <b>CIE LAB</b> = perceptually linear (equal distance ≈ equal perceived difference).</li>
+<li><b>Hue</b> → categorical (no order). <b>Luminance/saturation</b> → ordered data.</li>
+<li>Colormaps: categorical vs ordered; <b>sequential</b> (one direction) vs <b>diverging</b> (meaningful midpoint, two hues meeting at a neutral); segmented (steps) vs continuous; <b>univariate</b> (1 data variable) vs <b>bivariate</b> (2 variables, e.g., a 2-D color grid). Hue count ≠ number of variables.</li>
+<li>Rainbow maps: not perceptually ordered, false boundaries.</li>
+<li><b>Colorblindness</b> (red–green most common): use ColorBrewer colorblind-safe palettes, redundant cues (labels/shapes/patterns), test in grayscale. <b>Low vision</b>: high contrast, big fonts, allow zoom/SVG.</li>
+<li>"Get it right in black and white" — Maureen Stone.</li></ul>
+<h2>07 · Data abstraction</h2><ul>
+<li>What–Why–How framework. Dataset types: <b>tables</b>, <b>networks/trees</b>, <b>fields</b> (continuous grids), <b>geometry</b>.</li>
+<li>Attribute types: <b>categorical</b> (nominal; =, ≠) · <b>ordinal</b> (order, no real distances) · <b>quantitative</b> (arithmetic works).</li>
+<li>Midterm Q8: IDs → categorical; priority / container size → ordinal; <b>dates → quantitative</b>; margin → quantitative.</li>
+<li>Ordering direction: sequential, diverging, cyclic.</li>
+<li><b>Derived attributes</b>: computed from originals (e.g., temperature → hot/warm/cold). Data model vs conceptual model.</li></ul>
+<h2>09 · Marks & channels</h2><ul>
+<li><b>Marks</b> = geometric primitives: points (0D), lines (1D), areas (2D). Midterm key counted <b>bars as 2D</b> marks with the length channel. Varying a point's size doesn't make it 2D.</li>
+<li><b>Channels</b> control appearance. Magnitude ranking (best→worst): position on common scale &gt; position unaligned &gt; length &gt; angle/tilt &gt; <b>area</b> &gt; depth &gt; <b>color luminance/saturation</b> &gt; curvature &gt; volume.</li>
+<li>Identity ranking: spatial region &gt; color hue &gt; motion &gt; shape.</li>
+<li><b>Expressiveness</b>: show all the data and only the data (match channel type to attribute type). <b>Effectiveness</b>: most important attribute → most effective channel.</li>
+<li>Discriminability, <b>separable vs integral</b> channels (position+hue separable; width+height integral), popout.</li>
+<li>3D: occlusion, perspective distortion — avoid unless justified. Animation: good for storytelling/transitions, bad for comparing many changes (use small multiples).</li></ul>
+<h2>11 · Design & integrity</h2><ul>
+<li><b>Lie factor</b> = size of effect in graphic ÷ size of effect in data (should be ≈1).</li>
+<li><b>Data-ink ratio</b> = data-ink ÷ total ink (Tufte: maximize). <b>Chart junk</b>: decoration — sometimes helps memorability (it depends).</li>
+<li>Data density, small multiples, graphical excellence.</li>
+<li>Misleading: truncated axes on bars, dual-axis charts, insufficient context, area-for-1D scaling.</li></ul>
+<h2>12 · Tasks & interaction</h2><ul>
+<li>Actions: <b>analyze</b> (consume: discover / present / enjoy; produce: annotate / record / derive) → <b>search</b> → <b>query</b>.</li>
+<li>Search: target known? location known? <b>lookup</b> (both known) · <b>locate</b> (target known) · <b>browse</b> (location known) · <b>explore</b> (neither).</li>
+<li>Query: <b>identify</b> (one) · <b>compare</b> (some) · <b>summarize</b> (all).</li>
+<li>Interaction: change over time, rearrange, select & highlight, link, filter, navigate (pan/zoom/rotate; geometric vs <b>semantic zoom</b>).</li></ul>
+<h2>Class activities (what to remember)</h2><ul>
+<li><b>Minard (pre):</b> 6 variables — troop count = band <b>width</b>, lat/long = <b>position</b>, direction = <b>color</b> (tan advance, black retreat), temperature + dates on the line chart below. Shows where/how many died, not why.</li>
+<li><b>Coffee menu (pre):</b> drink = categorical, size label = ordinal, ounces/price = quantitative; derived: price per oz (Q), cheapest-in-section (C). Tidy table: one row per drink × size.</li>
+<li><b>Name That Channel (pre):</b> Internet Giants (rects/lines/text; position + color; company, rank, year). NYT birthplaces: 2D areas, hue = birthplace, height = share, x = year, panel position = state.</li>
+<li><b>Election maps (post):</b> winner county map = land area, not votes · diverging county shading = margin · bubbles ∝ votes = where votes are · small multiples per candidate · dot density (1 dot = 1 vote) = where people live · state map + 232/306 bar = outcome · hex <b>cartogram</b> = electoral votes.</li>
+<li><b>Design critique (post):</b> GDP donuts + faces = chart junk, total GDP not encoded · revenue bars from −10% make declines look like growth; 2021 YTD partial · Florida gun deaths = <b>inverted y-axis</b> · Nightingale rose = area per cause per month (disease dominates) · NYT young voters = arrow chart (good).</li>
+<li><b>White/black hat (post):</b> all numbers true; mislead with axis baseline, time window, totals vs. rates, dual axes, aspect ratio, binning, comparison group, color, 3D/area, sort, title. Name the trick + the conclusion it pushes.</li></ul>
+<h2>15 · Tasks, design, evaluation</h2><ul>
+<li><b>Problem-driven</b> (design study, top-down from users) vs <b>technique-driven</b> (new algorithm, compare to others).</li>
+<li><b>Nested model</b>: domain → data/task abstraction → encoding/interaction idiom → algorithm. Wrong problem / wrong abstraction / wrong idiom / slow algorithm.</li>
+<li>Gene exercise: derive groups, compare, outliers → heatmap (or parallel coords); topology → node-link linked by highlighting. Not DR (hides raw data), not SPLOM (30 dims), not matrix/treemap for topology.</li>
+<li>Wicked problems; "form follows function"; avoid <b>premature design commitment</b> — think broad: know → consider → propose → select.</li>
+<li>Design methods: creativity workshops, <b>parallel prototyping</b>, Five Design-Sheets (1 brainstorm, 2–4 designs, 5 realization), paper prototyping, wireframes.</li>
+<li>Evaluation: controlled experiment (high internal, low ecological validity) ↔ field study (high external). Quantitative vs qualitative; objective (time, errors) vs subjective (ratings). Heuristic eval, think-aloud, <b>Wizard of Oz</b>, eye tracking, insight-based, log analysis.</li>
+<li>Lam 2011 scopes: pre-design, design, prototype, deployment, re-design.</li></ul>
+<h2>16 · Critiquing (8 steps)</h2><ol>
+<li>Data &amp; tasks/intent</li><li>Marks &amp; channels</li><li>Effectiveness (best channel for key data?)</li><li>Expressiveness (all the data, only the data; is chart junk justified?)</li><li>Scales (bars from 0, log vs linear)</li><li>Context</li><li>Would derived data be better?</li><li>Other: no unjustified 3D, linear time, color/colorblind, Gestalt, popout, interaction, legends/labels</li></ol>
+<p>Classic catch: scaling circles by <b>diameter</b> exaggerates (area grows with the square).</p>
+<h2>17 · Views</h2><ul>
+<li>Multiple views trade display space for working memory ("eyes over memory").</li>
+<li>Linked views: what to show (encoding same / <b>multiform</b>; data all / subset / none) + how to interact (<b>linked highlighting</b>, <b>shared navigation</b>).</li>
+<li>Same encoding + different subsets = <b>small multiples</b>. Summary + zoomed = <b>overview + detail</b>.</li>
+<li><b>Partition</b> into views by categorical attributes (SPLOM, trellis: panel vs partitioning variables, HiVE, treemap).</li>
+<li><b>Layer</b>/superimpose in one view (overlays, glyphs, streamgraph, edge bundling).</li>
+<li><b>Focus + context</b>: elision (SpaceTree), DOI (Furnas), superimpose (magic lens), distort (fisheye, hyperbolic). Distortion hurts relative spatial judgments.</li></ul>
+<h2>18 · Filtering</h2><ul>
+<li><b>Filter</b> (remove), <b>de-emphasize</b> (grey out, keep context), <b>aggregate</b> (summarize).</li>
+<li>Kinds: range, categorical, text, top-k, derived attribute, visual selection (brush).</li>
+<li>Combine: <b>AND across widgets, OR within a widget</b>. AND only shrinks; OR only grows. Movie example: [1980–1995] AND Action = 3; OR = 6.</li>
+<li>Crossfilter/brushing filters linked charts. <b>Latency</b> ≥500 ms → people explore less.</li>
+<li>Attribute filtering: drop near-constant/redundant; rank-by-feature; <b>scagnostics</b>.</li>
+<li>Scented widgets; say what's hidden ("54 of 392"). Filtering can manufacture false findings → explore on half, confirm on the other half.</li></ul>
+<h2>19 · Aggregation</h2><ul>
+<li>Histogram bin: <b>bin = floor(k·(x−min)/(max−min))</b>; the max lands in bin k → put it in the last bin (k−1).</li>
+<li>Bin width rules: Sturges k = log₂n + 1; Scott; Freedman–Diaconis — starting points only. <b>Offset</b> matters too. KDE: <b>bandwidth</b> ≈ bin width.</li>
+<li>2D: overplotting → hexbins colored by count (log scale), 2D density contours. Not 3D bars.</li>
+<li>Box plots can hide shapes → show points/violins. <b>SD</b> = spread of individuals; <b>SE/CI</b> = uncertainty of the mean.</li>
+<li>Pearson = linear; Spearman = Pearson on ranks (monotonic); a ring gives r≈0. Residuals should look like noise.</li>
+<li>k-means &amp; PCA: <b>standardize</b> first. PCA = orthogonal directions of max variance; scree plot (keep 80–90%); biplot arrows same direction = correlated. Linear only.</li>
+<li><b>LDA</b> uses labels to separate classes. <b>MDS</b> preserves pairwise distances. Isomap = geodesic. <b>t-SNE/UMAP</b> keep local neighborhoods; cluster sizes and gaps mean nothing; perplexity ≈ neighbors.</li>
+<li>Pitfalls: Anscombe, <b>MAUP</b> (region boundaries), <b>ecological fallacy</b> (group → individual), <b>Simpson's paradox</b> (trend reverses when pooled).</li></ul>
+<h2>21 · Tabular data</h2><ul>
+<li>Keys → layout: 1 key list, 2 keys matrix, 3 volume, many recursive subdivision. Spatial channels are most effective.</li>
+<li>Task → chart: magnitude = sorted bars/dot plot · part-to-whole = stacked bar (pie only 2–3 parts), waffle, treemap · distribution = histogram/box+points · deviation = diverging bars/colors, arrow chart · change over time = line, small multiples, log scale · ranking = sorted bars, bump chart · correlation = scatterplot, matrix, SPLOM, parallel coords.</li>
+<li>Sort bars unless natural order; bars start at 0 (dots/lines needn't). No lines between categories. Bank to 45° (Cleveland; Talbot says ~60°).</li>
+<li>Horizon graphs, streamgraphs (big picture, not exact values), connected scatterplots, waterfall.</li>
+<li>SPLOM ~20 dims, 500–1k records. <b>Parallel coordinates</b>: items = polylines; positive correlation = parallel lines, negative = cross at one point; only adjacent axes compare → reorder + brush; overplotting → transparency/bundling/clustering.</li>
+<li>Tables: right-align numbers, same precision, light gridlines, units in headers.</li></ul>
+<h2>21 · Trees & graphs</h2><ul>
+<li>Degree = number of edges at a node; undirected adjacency matrix has 2 entries per edge. Tree = connected + acyclic.</li>
+<li>Tree layouts: node-link, layered (icicle, sunburst), indentation (lots of scrolling), enclosure (<b>treemap</b>: sizes, hard to read depth).</li>
+<li><b>Reingold–Tilford</b>: bottom-up, pack subtrees, center parents, no crossings, same subtrees drawn the same.</li>
+<li><b>Sugiyama</b>: layered, for DAGs with top-down order.</li>
+<li><b>Force-directed</b>: repulsion C·m₁m₂/d² on all pairs (2× distance → ¼ force); springs C·(d−L) on edges only. O(n²) per step → <b>Barnes–Hut</b> O(n log n). Local minima → simulated annealing. Dense graphs → hairball.</li>
+<li><b>Matrix</b> for large/dense graphs and adjacency (needs good ordering — clustering); <b>node-link</b> for paths in small sparse graphs. NodeTrix hybrid.</li>
+<li>Edge bundling (hard to trace one edge), arc, chord, <b>Sankey</b> (flow width), PivotGraph, motif glyphs.</li></ul></div>
+<script>
+document.getElementById("copy").onclick=async()=>{const el=document.getElementById("sheet"),m=document.getElementById("msg");
+try{await navigator.clipboard.write([new ClipboardItem({"text/html":new Blob([el.innerHTML],{type:"text/html"}),"text/plain":new Blob([el.innerText],{type:"text/plain"})})]);m.textContent="Copied! Paste into Google Docs."}
+catch(e){const r=document.createRange();r.selectNodeContents(el);const s=getSelection();s.removeAllRanges();s.addRange(r);m.textContent="Everything is selected — press Ctrl/⌘ + C, then paste."}};
+</script></body></html>

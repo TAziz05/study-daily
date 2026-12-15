@@ -698,7 +698,7 @@ function learnNotes(c, body){
 function learnCheat(c, body){
   const N = (window.NOTES || {})[c.key] || [];
   body.innerHTML = `<div class="card"><p style="margin-top:0">A one-page (front and back) cheat sheet from the study notes, in two tiny columns. Print it, then cross out what you already know cold and hand-write your weak spots from Review and practice exams in the gaps.</p>
-    <div class="actions" style="justify-content:flex-start"><a class="btn" href="viz-cheat-sheet.pdf" target="_blank" style="text-decoration:none">Open the PDF (front + back)</a><button class="btn ghost" id="printCheat">Print this page</button></div></div>
+    <div class="actions" style="justify-content:flex-start"><a class="btn" href="viz-cheat-sheet.pdf" target="_blank" style="text-decoration:none">Open the PDF (front + back)</a><a class="btn ghost" href="viz-cheat-sheet-copy.html" target="_blank" style="text-decoration:none">Copy for Google Docs</a><button class="btn ghost" id="printCheat">Print this page</button></div></div>
     <div id="printable" class="card" style="margin-top:12px;columns:2;column-gap:18px;font-size:13px">${N.map(n => `<h3 style="font-size:14px;margin:8px 0 4px;break-after:avoid">${esc(n.t)}</h3>${n.h}`).join("")}</div>`;
   $("#printCheat").onclick = () => window.print();
 }
