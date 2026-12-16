@@ -190,7 +190,7 @@ def annotate(subj, q):
         if t == "Midterm Review":
             q["g"] = "Before the midterm"
         elif t.startswith("D3"):
-            q["g"] = "After the midterm"
+            q["g"] = "Before the midterm"  # D3, Vega-Lite, D3 Maps & Layouts were weeks 1-6 (schedule)
         else:
             q["g"] = q.get("g") or ("Before the midterm" if m and int(m.group(1)) <= 12 else "After the midterm")
     elif subj == "philosophy":
@@ -216,8 +216,8 @@ def lesson_order(subj, qs):
         if subj == "dataviz":
             rank = ["After the midterm", "Before the midterm"].index(g)
             m = re.match(r"^(\d+)", L)
-            first = ["Midterm Review", "D3 & Vega-Lite", "D3 Layouts & Maps"]
-            return (rank, first.index(L) if L in first else int(m.group(1)) if m else 500, L)
+            order = {"Midterm Review": -1, "D3 & Vega-Lite": 13, "D3 Layouts & Maps": 14}
+            return (rank, order[L] if L in order else int(m.group(1)) if m else 500, L)
         m = re.match(r"^L?(\d+)", L)
         return (int(m.group(1)) if m else 999, L)
     out = []
