@@ -835,12 +835,39 @@ function numOk(input, ans){
 const typeable = q => q.a.length <= 24 && !/[;:]/.test(q.a);
 
 // ---------- hard mode: 6 choices ----------
+// Extra options come only from "sibling" questions: ones that share at least one
+// option with this question (same family of answers, e.g. attribute types).
+const SAME_MEANING = [["categorical","nominal"],["quantitative","numerical","numeric"],["ordinal","ordered"]];
+const sameMeaning = (a, b) => SAME_MEANING.some(g => g.includes(a) && g.includes(b));
+const optIndex = {};
+function optionIndex(bank){
+  if (optIndex[bank]) return optIndex[bank];
+  const idx = new Map();
+  for (const o of BANK[bank] || []) for (const v of [o.a, ...o.w]) {
+    const k = norm(v); if (!idx.has(k)) idx.set(k, []); idx.get(k).push(o);
+  }
+  return optIndex[bank] = idx;
+}
+window.__hard = (q, s) => hardChoices(q, s);
 function hardChoices(q, salt){
   if (q.tf || q.w.length < 3) return choicesFor(q, salt);
-  const c = C(), base = new Set([q.a, ...q.w].map(norm));
-  let cands = all(c).filter(o => o.L === q.L && o.id !== q.id && (!q.k || o.k === q.k) && !base.has(norm(o.a)) && o.T !== q.T);
-  if (cands.length < 2) cands = all(c).filter(o => o.L === q.L && o.id !== q.id && !base.has(norm(o.a)));
-  const extra = [...new Set(shuffled(cands, hash(q.id + "hard")).map(o => o.a))].filter(a => !base.has(norm(a))).slice(0, 2);
+  const c = C(), idx = optionIndex(c.bank), mine = [q.a, ...q.w].map(norm), base = new Set(mine);
+  const score = new Map(), text = new Map();
+  for (const k of mine) for (const o of idx.get(k) || []) {
+    if (o.id === q.id) continue;
+    const opts = [o.a, ...o.w], shared = opts.filter(v => base.has(norm(v))).length;
+    for (const v of opts) {
+      const n = norm(v);
+      if (base.has(n) || mine.some(m => sameMeaning(m, n))) continue;
+      score.set(n, Math.max(score.get(n) || 0, shared)); text.set(n, v);
+    }
+  }
+  const len = q.a.length + q.w.reduce((t, w) => t + w.length, 0) / 1;
+  const avg = len / 4;
+  const ranked = [...score.keys()]
+    .filter(n => text.get(n).length <= Math.max(avg * 2.2, avg + 12))
+    .sort((a, b) => (score.get(b) - score.get(a)) || (hash(q.id + a) - hash(q.id + b)));
+  const extra = ranked.slice(0, 2).map(n => text.get(n));
   return shuffled([q.a, ...q.w, ...extra], hash(q.id + salt));
 }
 
