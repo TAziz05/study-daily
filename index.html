@@ -179,6 +179,7 @@ code{background:var(--surface-2);padding:1px 5px;border-radius:5px;font-size:.92
 .mknav button{min-width:34px;height:32px;padding:0 8px;border-radius:8px;border:1.5px solid var(--line);background:var(--surface);color:var(--ink);font:inherit;font-size:13px;cursor:pointer}
 .mknav button.some{border-color:var(--c)} .mknav button.full{background:var(--c);border-color:var(--c);color:#fff} .mknav button.cur{outline:2px solid var(--ink);outline-offset:1px}
 .mktime{font:600 18px ui-monospace,Menlo,monospace;padding:4px 10px;border-radius:8px;background:var(--surface-2)} .mktime.low{color:var(--bad)}
+.conceptnote{margin:10px 0 0}.conceptnote summary{font-size:14px}
 .mkpick{display:grid;gap:8px;margin-top:10px}.mkpick .btn{display:flex;flex-direction:column;align-items:flex-start;text-align:left;padding:10px 14px}.mkpick .btn span{font-weight:400;font-size:13px;opacity:.8}
 .mkbox{border:1.5px solid var(--line);border-radius:8px;padding:8px 12px;margin:6px 0 10px;font-size:16px}
 .btn.sel,.choice.sel{border-color:var(--c)!important;background:color-mix(in srgb,var(--c) 14%,var(--surface))!important}
@@ -481,6 +482,33 @@ function topicBefore(q){
   if (q.k) return `${q.L} · ${/^Workbook/.test(q.T || "") ? "Workbook" : ({grammar:"Grammar", kanji:"Kanji", vocab:"Vocabulary"})[q.k]}`;
   return q.L || q.t;
 }
+// ---------- link a question to the study notes for its concept ----------
+function noteFor(q){
+  const key = q.subject === "dataviz" ? "dataviz" : "jp-final", N = (window.NOTES || {})[key] || [];
+  const find = re => N.find(n => re.test(n.t));
+  if (q.subject === "dataviz") {
+    const L = q.L || "", T = q.T || "";
+    if (L === "Midterm Review") return find(/Color|Colou/.test(T) || /Colormap|Accessib/.test(T) ? /^04/ : /Gestalt|Percep/.test(T) ? /^03/ : /Data types/.test(T) ? /^07/ : /^09/);
+    if (/^D3 &/.test(L)) return find(/vega|"mark"|encoding/i.test(q.q + " " + q.a) ? /Vega-Lite essentials/ : /D3 essentials/);
+    if (/^D3 Layouts/.test(L)) return find(/D3 layouts/);
+    if (/^Activity/.test(L)) return find(/Class activities/);
+    if (/^21 – Tab/.test(L)) return find(/^21 · Tab/);
+    if (/^21 – Tree/.test(L)) return find(/^21 · Tree/);
+    const m = /^(\d+)/.exec(L); return m ? find(new RegExp("^" + m[1] + " ·")) : null;
+  }
+  const t = q.t || "";
+  if (q.g !== "Quartet I") return null;
+  if (/keigo|敬語/i.test(t)) return find(/Keigo table/);
+  if (/Who does|あげる\/くれる|授受/.test(t)) return find(/Who does/);
+  if (/style|そうだ|らしい\/ようだ|作文/i.test(t) && /Grammar Check|Exam Review/.test(t)) return find(/Brush-up|作文/);
+  if (/Exam Review/.test(t)) return find(/Exam format/);
+  const m = /Quartet I L(\d)/.exec(t); return m ? find(new RegExp("^L" + m[1] + " grammar")) : null;
+}
+window.__noteFor = q => noteFor(q);
+function noteBox(q, open = false){
+  const n = noteFor(q); if (!n) return "";
+  return `<details class="note conceptnote" ${open ? "open" : ""}><summary>📖 Study the concept: <span ${ja(n.t)}>${esc(n.t)}</span></summary><div class="nb" ${q.subject === "japanese" ? 'lang="ja"' : ""}>${n.h}</div></details>`;
+}
 function questionCard(q, {stepsHtml="", mode, onDone, answered=null, salt="", quiet=false, hard=false}){
   const opts = hard ? hardChoices(q, salt) : choicesFor(q, salt);
   const el = document.createElement("div");
@@ -502,6 +530,7 @@ function questionCard(q, {stepsHtml="", mode, onDone, answered=null, salt="", qu
       <div class="verdict ${ok?"ok":"no"}">${ok?"Correct.":"Not quite."}${ok?"":` The answer is <span ${ja(q.a)}>“${esc(q.a)}”</span>.`}</div>
       <div ${ja(q.e)}>${esc(q.e)}</div>
       <div class="src">Source: ${esc(q.s)}</div></div>
+      ${noteBox(q, !ok && mode !== "exam" && mode !== "view")}
       <div class="actions"></div>`;
     return ok;
   }
@@ -1413,11 +1442,15 @@ function renderMockResults(){
           <div class="small" style="margin-top:4px;white-space:pre-wrap" ${ja(yours)}><b>You:</b> ${esc(yours)}</div>
           ${p.type === "essay" ? essayReview(p, v || "") : `<div class="small" style="margin-top:2px" ${ja(right)}><b>${p.type === "qa" || p.type === "write" || p.type === "keigo" ? "Model" : "Answer"}:</b> ${esc(right)}</div>`}
           ${p.e ? `<div class="small muted" style="margin-top:2px" ${ja(p.e)}>${esc(p.e)}</div>` : ""}
+          ${p.qid && BY_ID[p.qid] && g != null && g < p.pts ? noteBox(BY_ID[p.qid]) : ""}
           ${g == null || (p.type !== "mc" && p.type !== "tf" && p.type !== "tf2") ? `<div class="row" style="gap:6px;margin-top:6px">${(p.type === "essay" ? [1, .8, .6, .4, .2, 0].map(f => Math.round(p.pts * f * 2) / 2) : [p.pts, p.pts / 2, 0]).map(x => `<button class="btn ghost small ${g === x ? "sel" : ""}" data-g="${p.key}" data-x="${x}">${x === p.pts ? "Full" : x === 0 ? "0" : fmt(x)}</button>`).join("")}</div>` : ""}
         </div>`; }).join("")}`;
     box.appendChild(card);
   });
-  box.querySelectorAll("[data-g]").forEach(b => b.onclick = () => { m.self[b.dataset.g] = +b.dataset.x; save(); const y = window.scrollY; renderMockResults(); window.scrollTo({top:y}); });
+  box.querySelectorAll("[data-g]").forEach(b => b.onclick = () => { m.self[b.dataset.g] = +b.dataset.x;
+    const pp = parts.find(x => x.p.key === b.dataset.g).p;
+    if (pp.qid && BY_ID[pp.qid] && pp.type === "write") { if (+b.dataset.x < pp.pts) state.review[pp.qid] = {step:0, due:addDays(TODAY, REVIEW_STEPS[0])}; }
+    save(); const y = window.scrollY; renderMockResults(); window.scrollTo({top:y}); });
   if (!pending.length && !m.logged) { m.logged = true; const H = state.mocks[c.key] = state.mocks[c.key] || []; H.push({d:TODAY, got:fmt(got), n:tot, size:m.size || "full"}); award(c, "exam"); if (pct >= 90) award(c, "exam90"); save(); }
   $("#mkBack").onclick = () => { state.mock = null; save(); renderRun(); };
   $("#mkAgain").onclick = () => startMock(c, m.size || "full");
