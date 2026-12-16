@@ -243,7 +243,7 @@ def main():
     for subj, qs in bank.items():
         ids, keep = set(), []
         for q in qs:
-            assert q["a"] not in q["w"] and len(set(q["w"])) == 3, q
+            assert q["a"] not in q["w"] and (len(set(q["w"])) == 3 or (q.get("tf") and len(q["w"]) == 1)), q
             q["id"] = qid(q)
             if q["id"] in ids and "Vocabulary" in q["t"] and q["t"].startswith("Quartet"):
                 q["id"] = hashlib.sha1((q["q"] + "|" + q["a"] + "|" + q["t"]).encode("utf-8")).hexdigest()[:10]

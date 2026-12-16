@@ -1,0 +1,2993 @@
+[
+ {
+  "t": "Quartet I L1 – Workbook: 読み物1 ○×チェック",
+  "s": "Quartet I workbook answer key, p.3",
+  "q": "○ or ×? 「となりのトトロ」という映画は、2003 年にアカデミー賞を取った。",
+  "a": "×",
+  "w": [
+   "○"
+  ],
+  "e": "Workbook p.3 answer key.",
+  "tf": true
+ },
+ {
+  "t": "Quartet I L1 – Workbook: 読み物1 ○×チェック",
+  "s": "Quartet I workbook answer key, p.3",
+  "q": "○ or ×? 大人が宮﨑監督のアニメを見たら、つまらないと思うだろう。",
+  "a": "×",
+  "w": [
+   "○"
+  ],
+  "e": "Workbook p.3 answer key.",
+  "tf": true
+ },
+ {
+  "t": "Quartet I L1 – Workbook: 読み物1 ○×チェック",
+  "s": "Quartet I workbook answer key, p.3",
+  "q": "○ or ×? スタッフは何回も絵を描き直さなければいけないことがある。",
+  "a": "○",
+  "w": [
+   "×"
+  ],
+  "e": "Workbook p.3 answer key.",
+  "tf": true
+ },
+ {
+  "t": "Quartet I L1 – Workbook: 読み物1 ○×チェック",
+  "s": "Quartet I workbook answer key, p.3",
+  "q": "○ or ×? 宮﨑監督は今も朝9 時から次の日の朝5 時まで仕事をしている。",
+  "a": "×",
+  "w": [
+   "○"
+  ],
+  "e": "Workbook p.3 answer key.",
+  "tf": true
+ },
+ {
+  "t": "Quartet I L1 – Workbook: 読み物1 ○×チェック",
+  "s": "Quartet I workbook answer key, p.3",
+  "q": "○ or ×? 宮﨑監督は高校の時にアニメに興味を持つようになった。",
+  "a": "○",
+  "w": [
+   "×"
+  ],
+  "e": "Workbook p.3 answer key.",
+  "tf": true
+ },
+ {
+  "t": "Quartet I L1 – Workbook: 読み物 指示詞・問いかけ",
+  "s": "Quartet I workbook answer key, p.3",
+  "q": "「これ」は何を指しますか。\n【＿＿】を指します。",
+  "a": "「千と千尋の神隠し」",
+  "w": [
+   "必ず1 回は笑わせる",
+   "「VW」という言葉",
+   "アニメに興味を持つ"
+  ],
+  "e": "Workbook p.3 answer key."
+ },
+ {
+  "t": "Quartet I L1 – Workbook: 読み物1 内容質問",
+  "s": "Quartet I workbook answer key, p.4",
+  "q": "②【＿＿】が描きます。",
+  "a": "スタッフ",
+  "w": [
+   "宮﨑監督",
+   "アニメ会社",
+   "東京"
+  ],
+  "e": "Workbook p.4 answer key."
+ },
+ {
+  "t": "Quartet I L1 – Workbook: 読み物1 内容質問",
+  "s": "Quartet I workbook answer key, p.4",
+  "q": "4.「怒ったこともあるらしい」とありますが、①だれが、②どうして、「怒った」のですか。\n①【＿＿】が怒りました。",
+  "a": "宮﨑監督",
+  "w": [
+   "スタッフ",
+   "アニメ会社",
+   "東京"
+  ],
+  "e": "Workbook p.4 answer key."
+ },
+ {
+  "t": "Quartet I L1 – Workbook: 読み物1 内容質問",
+  "s": "Quartet I workbook answer key, p.4",
+  "q": "② スタッフが描いた肉の絵が【＿＿】からです。",
+  "a": "ゴムのようだった",
+  "w": [
+   "アカデミー名誉賞",
+   "アニメに興味を持つ",
+   "宮﨑監督の作品"
+  ],
+  "e": "Workbook p.4 answer key."
+ },
+ {
+  "t": "Quartet I L1 – Workbook: 読み物1 内容質問",
+  "s": "Quartet I workbook answer key, p.4",
+  "q": "5.宮﨑監督はどうして美しくて芸術的なアニメが作れるのですか。\n【＿＿】からです。",
+  "a": "スタッフにも自分にも厳しい",
+  "w": [
+   "絵もストーリーもすばらしい",
+   "アニメに興味を持つ",
+   "ベルリン国際映画祭"
+  ],
+  "e": "Workbook p.4 answer key. This one is open-ended in the workbook, so other answers using the same pattern can also be right — learn the pattern and this model sentence."
+ },
+ {
+  "t": "Quartet I L1 – Workbook: 読み物1 内容質問",
+  "s": "Quartet I workbook answer key, p.4",
+  "q": "6.「愛され続ける」とありますが、①何が愛され続けるのですか。②どうしてですか。\n①【＿＿】が愛され続けます。",
+  "a": "宮﨑監督の作品",
+  "w": [
+   "アカデミー名誉賞",
+   "ゴムのようだった",
+   "ベルリン国際映画祭"
+  ],
+  "e": "Workbook p.4 answer key."
+ },
+ {
+  "t": "Quartet I L1 – Workbook: 読み物1 内容質問",
+  "s": "Quartet I workbook answer key, p.4",
+  "q": "②【＿＿】からです。",
+  "a": "絵もストーリーもすばらしい",
+  "w": [
+   "スタッフにも自分にも厳しい",
+   "ベルリン国際映画祭",
+   "アニメに興味を持つ"
+  ],
+  "e": "Workbook p.4 answer key. This one is open-ended in the workbook, so other answers using the same pattern can also be right — learn the pattern and this model sentence."
+ },
+ {
+  "t": "Quartet I L1 – Workbook: 読み物1 内容質問",
+  "s": "Quartet I workbook answer key, p.4",
+  "q": "① 宮﨑駿は1941 年に【＿＿】で生まれた。",
+  "a": "東京",
+  "w": [
+   "宮﨑監督",
+   "スタッフ",
+   "アニメ会社"
+  ],
+  "e": "Workbook p.4 answer key."
+ },
+ {
+  "t": "Quartet I L1 – Workbook: 読み物1 内容質問",
+  "s": "Quartet I workbook answer key, p.4",
+  "q": "② 高校の時、【＿＿】ようになった。",
+  "a": "アニメに興味を持つ",
+  "w": [
+   "ベルリン国際映画祭",
+   "アカデミー名誉賞",
+   "ゴムのようだった"
+  ],
+  "e": "Workbook p.4 answer key."
+ },
+ {
+  "t": "Quartet I L1 – Workbook: 読み物1 内容質問",
+  "s": "Quartet I workbook answer key, p.4",
+  "q": "③大学を卒業した後、【＿＿】に就職した。",
+  "a": "アニメ会社",
+  "w": [
+   "スタッフ",
+   "宮﨑監督",
+   "宮﨑監督の作品"
+  ],
+  "e": "Workbook p.4 answer key."
+ },
+ {
+  "t": "Quartet I L1 – Workbook: 読み物1 内容質問",
+  "s": "Quartet I workbook answer key, p.4",
+  "q": "④ アニメ映画をたくさん作って、【＿＿】などにも出品した。",
+  "a": "ベルリン国際映画祭",
+  "w": [
+   "アニメに興味を持つ",
+   "ゴムのようだった",
+   "アカデミー名誉賞"
+  ],
+  "e": "Workbook p.4 answer key."
+ },
+ {
+  "t": "Quartet I L1 – Workbook: 読み物1 内容質問",
+  "s": "Quartet I workbook answer key, p.4",
+  "q": "⑤ 2014 年に【＿＿】を取った。",
+  "a": "アカデミー名誉賞",
+  "w": [
+   "ゴムのようだった",
+   "ベルリン国際映画祭",
+   "宮﨑監督の作品"
+  ],
+  "e": "Workbook p.4 answer key."
+ },
+ {
+  "t": "Quartet I L1 – Workbook: 読み物2 ○×チェック",
+  "s": "Quartet I workbook answer key, p.5",
+  "q": "○ or ×? 山中教授はiPS 細胞を作ったので、ノーベル賞をもらった。",
+  "a": "○",
+  "w": [
+   "×"
+  ],
+  "e": "Workbook p.5 answer key.",
+  "tf": true
+ },
+ {
+  "t": "Quartet I L1 – Workbook: 読み物2 ○×チェック",
+  "s": "Quartet I workbook answer key, p.5",
+  "q": "○ or ×? 山中教授がiPS 細胞を作った後、難しい病気の人を助けられるようになった。",
+  "a": "×",
+  "w": [
+   "○"
+  ],
+  "e": "Workbook p.5 answer key.",
+  "tf": true
+ },
+ {
+  "t": "Quartet I L1 – Workbook: 読み物2 ○×チェック",
+  "s": "Quartet I workbook answer key, p.5",
+  "q": "○ or ×? 山中教授は研究者になる前、病院の医者だった。",
+  "a": "○",
+  "w": [
+   "×"
+  ],
+  "e": "Workbook p.5 answer key.",
+  "tf": true
+ },
+ {
+  "t": "Quartet I L1 – Workbook: 読み物2 ○×チェック",
+  "s": "Quartet I workbook answer key, p.5",
+  "q": "○ or ×? 山中教授は講演の時によく「すまん」と言ってあやまる。",
+  "a": "×",
+  "w": [
+   "○"
+  ],
+  "e": "Workbook p.5 answer key.",
+  "tf": true
+ },
+ {
+  "t": "Quartet I L1 – Workbook: 読み物2 ○×チェック",
+  "s": "Quartet I workbook answer key, p.5",
+  "q": "○ or ×? 山中教授は、成功するためには多くの失敗が必要だと考えている。",
+  "a": "○",
+  "w": [
+   "×"
+  ],
+  "e": "Workbook p.5 answer key.",
+  "tf": true
+ },
+ {
+  "t": "Quartet I L1 – Workbook: 読み物 指示詞・問いかけ",
+  "s": "Quartet I workbook answer key, p.5",
+  "q": "（1）「そのこと」\n【＿＿】ことを指します。",
+  "a": "学生時代に柔道やラグビーをしていて、何回もけがをした",
+  "w": [
+   "病気をなおすための方法がなくて苦しんでいる人がたくさんいるのを",
+   "iPS の技術をベッドサイドに届けて多くの患者を救うこと",
+   "知って、ショックを受けた"
+  ],
+  "e": "Workbook p.5 answer key. This one is open-ended in the workbook, so other answers using the same pattern can also be right — learn the pattern and this model sentence."
+ },
+ {
+  "t": "Quartet I L1 – Workbook: 読み物 指示詞・問いかけ",
+  "s": "Quartet I workbook answer key, p.5",
+  "q": "（2）「それ」\n【＿＿】",
+  "a": "病気をなおすための方法がなくて苦しんでいる人がたくさんいるのを",
+  "w": [
+   "学生時代に柔道やラグビーをしていて、何回もけがをした",
+   "iPS の技術をベッドサイドに届けて多くの患者を救うこと",
+   "知って、ショックを受けた"
+  ],
+  "e": "Workbook p.5 answer key. This one is open-ended in the workbook, so other answers using the same pattern can also be right — learn the pattern and this model sentence."
+ },
+ {
+  "t": "Quartet I L1 – Workbook: 読み物 指示詞・問いかけ",
+  "s": "Quartet I workbook answer key, p.5",
+  "q": "【＿＿】ことを指します。",
+  "a": "知って、ショックを受けた",
+  "w": [
+   "「VW」という言葉",
+   "スタッフにも自分にも厳しい",
+   "絵もストーリーもすばらしい"
+  ],
+  "e": "Workbook p.5 answer key. This one is open-ended in the workbook, so other answers using the same pattern can also be right — learn the pattern and this model sentence."
+ },
+ {
+  "t": "Quartet I L1 – Workbook: 読み物 指示詞・問いかけ",
+  "s": "Quartet I workbook answer key, p.5",
+  "q": "（3）「これ」\n【＿＿】を指します。",
+  "a": "「VW」という言葉",
+  "w": [
+   "ベルリン国際映画祭",
+   "アカデミー名誉賞",
+   "知って、ショックを受けた"
+  ],
+  "e": "Workbook p.5 answer key."
+ },
+ {
+  "t": "Quartet I L1 – Workbook: 読み物2 内容質問",
+  "s": "Quartet I workbook answer key, p.6",
+  "q": "3.山中教授は講演の時に何をするようにしていますか。\n【＿＿】ようにしています。",
+  "a": "必ず1 回は笑わせる",
+  "w": [
+   "「千と千尋の神隠し」",
+   "「がんばる」という意味です。",
+   "「VW」という言葉"
+  ],
+  "e": "Workbook p.6 answer key."
+ },
+ {
+  "t": "Quartet I L1 – Workbook: 読み物2 内容質問",
+  "s": "Quartet I workbook answer key, p.6",
+  "q": "5.山中教授が言っている「人生の目標」とは何ですか。\n【＿＿】です。",
+  "a": "iPS の技術をベッドサイドに届けて多くの患者を救うこと",
+  "w": [
+   "「目標を決める」という意味です。",
+   "学生時代に柔道やラグビーをしていて、何回もけがをした",
+   "病気をなおすための方法がなくて苦しんでいる人がたくさんいるのを"
+  ],
+  "e": "Workbook p.6 answer key. This one is open-ended in the workbook, so other answers using the same pattern can also be right — learn the pattern and this model sentence."
+ },
+ {
+  "t": "Quartet I L1 – Workbook: 読み物2 内容質問",
+  "s": "Quartet I workbook answer key, p.6",
+  "q": "6.「ＶVisionとＷWork hard」は、それぞれどういう意味ですか。\n・Ｖ （Vision）【＿＿】",
+  "a": "「目標を決める」という意味です。",
+  "w": [
+   "「がんばる」という意味です。",
+   "必ず1 回は笑わせる",
+   "絵もストーリーもすばらしい"
+  ],
+  "e": "Workbook p.6 answer key. This one is open-ended in the workbook, so other answers using the same pattern can also be right — learn the pattern and this model sentence."
+ },
+ {
+  "t": "Quartet I L1 – Workbook: 読み物2 内容質問",
+  "s": "Quartet I workbook answer key, p.6",
+  "q": "・Ｗ （Work hard）【＿＿】",
+  "a": "「がんばる」という意味です。",
+  "w": [
+   "「目標を決める」という意味です。",
+   "必ず1 回は笑わせる",
+   "スタッフにも自分にも厳しい"
+  ],
+  "e": "Workbook p.6 answer key. This one is open-ended in the workbook, so other answers using the same pattern can also be right — learn the pattern and this model sentence."
+ },
+ {
+  "t": "Quartet I L1 – Workbook: ～なら",
+  "s": "Quartet I workbook answer key, p.7",
+  "q": "（1）留学生 : ちょっと郵便局に行ってきます。\nホストマザー:【＿＿】なら、切手を買ってきて。",
+  "a": "郵便局に行く",
+  "w": [
+   "空港に着いた",
+   "風邪をひいた",
+   "がきっかけで"
+  ],
+  "e": "Workbook p.7 answer key."
+ },
+ {
+  "t": "Quartet I L1 – Workbook: ～なら",
+  "s": "Quartet I workbook answer key, p.7",
+  "q": "（2）A : ああ、頭が痛い……。\nB :【＿＿】、【＿＿】ほうがいいですよ。",
+  "a": "頭が痛いなら、薬 ／ を飲んだ",
+  "w": [
+   "ジョージによると、研 ／ はトマトが食べられない",
+   "リスニングの練 ／ 習をしておいたほうがいいですよ",
+   "おいしいケーキが食べたいなら ／ ブランという店のケーキがおすすめだよ"
+  ],
+  "e": "Workbook p.7 answer key. This one is open-ended in the workbook, so other answers using the same pattern can also be right — learn the pattern and this model sentence."
+ },
+ {
+  "t": "Quartet I L1 – Workbook: ～なら",
+  "s": "Quartet I workbook answer key, p.7",
+  "q": "（3）A : あれ？ 私のめがねがない！\nB :【＿＿】なら、テレビの上にあったよ。",
+  "a": "めがね",
+  "w": [
+   "わかる",
+   "話せる",
+   "らしい"
+  ],
+  "e": "Workbook p.7 answer key."
+ },
+ {
+  "t": "Quartet I L1 – Workbook: ～なら",
+  "s": "Quartet I workbook answer key, p.7",
+  "q": "B : グエンさん。一緒にお昼ご飯を食べようって言ってたんだけど。\nA :【＿＿】、よ。",
+  "a": "グエンさんなら、食堂に行った",
+  "w": [
+   "コンビニ、ありますよ",
+   "日本の小説を読むために勉強",
+   "人がたくさんいて楽しかった"
+  ],
+  "e": "Workbook p.7 answer key. This one is open-ended in the workbook, so other answers using the same pattern can also be right — learn the pattern and this model sentence."
+ },
+ {
+  "t": "Quartet I L1 – Workbook: ～なら",
+  "s": "Quartet I workbook answer key, p.7",
+  "q": "（5）A : この近くに、スーパーはありませんか？\nB :スーパーはないですねえ。でも、【＿＿】なら、。",
+  "a": "コンビニ、ありますよ",
+  "w": [
+   "缶づめを開けるための",
+   "日本のことをもっと知る",
+   "10 冊借りられる"
+  ],
+  "e": "Workbook p.7 answer key."
+ },
+ {
+  "t": "Quartet I L1 – Workbook: ～なら",
+  "s": "Quartet I workbook answer key, p.7",
+  "q": "（7）A : おいしいケーキが食べたいなあ。\nB :【＿＿】、【＿＿】。",
+  "a": "おいしいケーキが食べたいなら ／ ブランという店のケーキがおすすめだよ",
+  "w": [
+   "頭が痛いなら、薬 ／ を飲んだ",
+   "ジョージによると、研 ／ はトマトが食べられない",
+   "病気をなおすための方法がなくて苦しんでいる人がたくさんいるのを"
+  ],
+  "e": "Workbook p.7 answer key. This one is open-ended in the workbook, so other answers using the same pattern can also be right — learn the pattern and this model sentence."
+ },
+ {
+  "t": "Quartet I L1 – Workbook: ～とおり（に）／Nどおり（に）",
+  "s": "Quartet I workbook answer key, p.7",
+  "q": "【＿＿】【 とおり ・ どおり 】、富士山はきれいだった。",
+  "a": "聞いていた",
+  "w": [
+   "らしくない",
+   "風邪をひいた",
+   "によると"
+  ],
+  "e": "Workbook p.7 answer key."
+ },
+ {
+  "t": "Quartet I L1 – Workbook: ～とおり（に）／Nどおり（に）",
+  "s": "Quartet I workbook answer key, p.7",
+  "q": "雨が降らなかったら、予定どおり【＿＿】。",
+  "a": "ピクニックに行きましょう",
+  "w": [
+   "新しい彼女ができたらしい",
+   "聞いていた、道がきれいな",
+   "日本のことをもっと知る"
+  ],
+  "e": "Workbook p.7 answer key. This one is open-ended in the workbook, so other answers using the same pattern can also be right — learn the pattern and this model sentence."
+ },
+ {
+  "t": "Quartet I L1 – Workbook: Mixed practice (B/C pages)",
+  "s": "Quartet I workbook answer key, p.8",
+  "q": "（4）A : 昨日のパーティー、どうだった？\nB :思ったとおり、【＿＿】よ。",
+  "a": "人がたくさんいて楽しかった",
+  "w": [
+   "レシピどおり （に）",
+   "日本の小説を読むために勉強",
+   "新しい彼女ができたらしい"
+  ],
+  "e": "Workbook p.8 answer key. This one is open-ended in the workbook, so other answers using the same pattern can also be right — learn the pattern and this model sentence."
+ },
+ {
+  "t": "Quartet I L1 – Workbook: Mixed practice (B/C pages)",
+  "s": "Quartet I workbook answer key, p.8",
+  "q": "（5）A : 日本料理、作ってみたんだって？ どうだった？\nB :【＿＿】うーん、作ったんだけど、",
+  "a": "レシピどおり （に）",
+  "w": [
+   "人がたくさんいて楽しかった",
+   "コンビニ、ありますよ",
+   "10 冊借りられる"
+  ],
+  "e": "Workbook p.8 answer key."
+ },
+ {
+  "t": "Quartet I L1 – Workbook: ～らしい",
+  "s": "Quartet I workbook answer key, p.8",
+  "q": "（2）A : ジョージ、今日学校に来てなかったね。どうしたのかな……。\nB :【＿＿】らしいよ。",
+  "a": "風邪をひいた",
+  "w": [
+   "らしくない",
+   "空港に着いた",
+   "がきっかけで"
+  ],
+  "e": "Workbook p.8 answer key."
+ },
+ {
+  "t": "Quartet I L1 – Workbook: ～らしい",
+  "s": "Quartet I workbook answer key, p.8",
+  "q": "（3）A : 森田さん、最近とてもうれしそうだけど、何かあったのかな。\nB :【＿＿】よ。",
+  "a": "新しい彼女ができたらしい",
+  "w": [
+   "ピクニックに行きましょう",
+   "聞いていた、道がきれいな",
+   "食べられるようになった"
+  ],
+  "e": "Workbook p.8 answer key. This one is open-ended in the workbook, so other answers using the same pattern can also be right — learn the pattern and this model sentence."
+ },
+ {
+  "t": "Quartet I L1 – Workbook: ～らしい",
+  "s": "Quartet I workbook answer key, p.8",
+  "q": "昔は「力が強く、人に弱いところを見せない人が【＿＿】らしい人だ」と考え",
+  "a": "男",
+  "w": [
+   "女",
+   "わかる",
+   "話せる"
+  ],
+  "e": "Workbook p.8 answer key."
+ },
+ {
+  "t": "Quartet I L1 – Workbook: ～らしい",
+  "s": "Quartet I workbook answer key, p.8",
+  "q": "私はスカートやワンピースみたいな【＿＿】らしい服より、ジーンズのほうが",
+  "a": "女",
+  "w": [
+   "男",
+   "話せる",
+   "めがね"
+  ],
+  "e": "Workbook p.8 answer key."
+ },
+ {
+  "t": "Quartet I L1 – Workbook: ～らしい",
+  "s": "Quartet I workbook answer key, p.8",
+  "q": "もう10 月だが、まだ毎日暑くて、全然秋【＿＿】。",
+  "a": "らしくない",
+  "w": [
+   "風邪をひいた",
+   "聞いていた",
+   "毎日作る"
+  ],
+  "e": "Workbook p.8 answer key."
+ },
+ {
+  "t": "Quartet I L1 – Workbook: ～ために／～ためのN",
+  "s": "Quartet I workbook answer key, p.9",
+  "q": "【＿＿】ために車を買いたい。",
+  "a": "父にプレゼントする",
+  "w": [
+   "缶づめを開けるための",
+   "留学するための",
+   "10 冊借りられる"
+  ],
+  "e": "Workbook p.9 answer key."
+ },
+ {
+  "t": "Quartet I L1 – Workbook: ～ために／～ためのN",
+  "s": "Quartet I workbook answer key, p.9",
+  "q": "（2）A : 何のために日本語を勉強しているんですか。\nB :【＿＿】しています。",
+  "a": "日本の小説を読むために勉強",
+  "w": [
+   "缶づめを開けるための",
+   "人がたくさんいて楽しかった",
+   "父にプレゼントする"
+  ],
+  "e": "Workbook p.9 answer key. This one is open-ended in the workbook, so other answers using the same pattern can also be right — learn the pattern and this model sentence."
+ },
+ {
+  "t": "Quartet I L1 – Workbook: ～ために／～ためのN",
+  "s": "Quartet I workbook answer key, p.9",
+  "q": "（3）A : 何をしに東京に行くの？\nB :【＿＿】んだ。",
+  "a": "インターンシップの面接を受けるために行く",
+  "w": [
+   "日本の小説を読むために勉強",
+   "毎日スーパーで買い物をするようになった",
+   "授業料を払うためにアルバイトをしています。"
+  ],
+  "e": "Workbook p.9 answer key. This one is open-ended in the workbook, so other answers using the same pattern can also be right — learn the pattern and this model sentence."
+ },
+ {
+  "t": "Quartet I L1 – Workbook: ～ために／～ためのN",
+  "s": "Quartet I workbook answer key, p.9",
+  "q": "キッチンは【＿＿】ためのところだ。",
+  "a": "料理する",
+  "w": [
+   "とおりに",
+   "毎日作る",
+   "によると"
+  ],
+  "e": "Workbook p.9 answer key."
+ },
+ {
+  "t": "Quartet I L1 – Workbook: ～ために／～ためのN",
+  "s": "Quartet I workbook answer key, p.9",
+  "q": "（2）A : どうしてそんなにたくさんアルバイトをしてるの？\nB :【＿＿】お金が必要なんだ。",
+  "a": "留学するための",
+  "w": [
+   "父にプレゼントする",
+   "政治を勉強する",
+   "食べ物を温める"
+  ],
+  "e": "Workbook p.9 answer key."
+ },
+ {
+  "t": "Quartet I L1 – Workbook: ～ために／～ためのN",
+  "s": "Quartet I workbook answer key, p.9",
+  "q": "子: えっ、缶切り？\n母:そう。【＿＿】道具 だよ。",
+  "a": "缶づめを開けるための",
+  "w": [
+   "父にプレゼントする",
+   "日本の小説を読むために勉強",
+   "レシピどおり （に）"
+  ],
+  "e": "Workbook p.9 answer key."
+ },
+ {
+  "t": "Quartet I L1 – Workbook: ～ようになる",
+  "s": "Quartet I workbook answer key, p.9",
+  "q": "1年日本にいるが、最近やっと日本人の会話が少し【＿＿】ようになった。",
+  "a": "わかる",
+  "w": [
+   "話せる",
+   "めがね",
+   "らしい"
+  ],
+  "e": "Workbook p.9 answer key."
+ },
+ {
+  "t": "Quartet I L1 – Workbook: ～ようになる",
+  "s": "Quartet I workbook answer key, p.9",
+  "q": "前はなっとうが食べられなかったが、今は【＿＿】。",
+  "a": "食べられるようになった",
+  "w": [
+   "10 冊借りられる",
+   "日本のことをもっと知る",
+   "レシピどおり （に）"
+  ],
+  "e": "Workbook p.9 answer key. This one is open-ended in the workbook, so other answers using the same pattern can also be right — learn the pattern and this model sentence."
+ },
+ {
+  "t": "Quartet I L1 – Workbook: ～ようになる",
+  "s": "Quartet I workbook answer key, p.9",
+  "q": "この町に来てから、【＿＿】。",
+  "a": "毎日スーパーで買い物をするようになった",
+  "w": [
+   "ピーマンが食べられるようになった",
+   "バイオリンが弾けるようになりたいです",
+   "できるだけアイコンタクトをするようにし"
+  ],
+  "e": "Workbook p.9 answer key. This one is open-ended in the workbook, so other answers using the same pattern can also be right — learn the pattern and this model sentence."
+ },
+ {
+  "t": "Quartet I L1 – Workbook: ～ようになる",
+  "s": "Quartet I workbook answer key, p.9",
+  "q": "（4）A : 大学の図書館は本が5 冊しか借りられないから、あまり便利じゃないよね。\nB :【＿＿】そうだね。でも、来月からようになるらしいよ。",
+  "a": "10 冊借りられる",
+  "w": [
+   "食べられるようになった",
+   "父にプレゼントする",
+   "すぐ辞書で調べる"
+  ],
+  "e": "Workbook p.9 answer key."
+ },
+ {
+  "t": "Quartet I L1 – Workbook: ～ようになる",
+  "s": "Quartet I workbook answer key, p.9",
+  "q": "（5）A : 子どもの時は苦手だったけど、大人になってできるようになったことってある？\nB :そうだなあ。【＿＿】よ。",
+  "a": "ピーマンが食べられるようになった",
+  "w": [
+   "毎日スーパーで買い物をするようになった",
+   "食べられるようになった",
+   "お店の入ったオフィスビルができる"
+  ],
+  "e": "Workbook p.9 answer key. This one is open-ended in the workbook, so other answers using the same pattern can also be right — learn the pattern and this model sentence."
+ },
+ {
+  "t": "Quartet I L1 – Workbook: Mixed practice (B/C pages)",
+  "s": "Quartet I workbook answer key, p.10",
+  "q": "（6）A : どんなことができるようになりたいですか。\nB :【＿＿】。",
+  "a": "バイオリンが弾けるようになりたいです",
+  "w": [
+   "できるだけアイコンタクトをするようにし",
+   "家に帰ったら手を洗うようにしている",
+   "インターンシップの面接を受けるために行く"
+  ],
+  "e": "Workbook p.10 answer key. This one is open-ended in the workbook, so other answers using the same pattern can also be right — learn the pattern and this model sentence."
+ },
+ {
+  "t": "Quartet I L1 – Workbook: ～ようにする",
+  "s": "Quartet I workbook answer key, p.10",
+  "q": "漢字の読み方がわからない時は、【＿＿】ようにしている。",
+  "a": "すぐ辞書で調べる",
+  "w": [
+   "きれいな字で書く",
+   "漢字の試験がある",
+   "甘い物は食べすぎ"
+  ],
+  "e": "Workbook p.10 answer key."
+ },
+ {
+  "t": "Quartet I L1 – Workbook: ～ようにする",
+  "s": "Quartet I workbook answer key, p.10",
+  "q": "発表する時は、【＿＿】たほうがいい。",
+  "a": "できるだけアイコンタクトをするようにし",
+  "w": [
+   "家に帰ったら手を洗うようにしている",
+   "インターンシップの面接を受けるために行く",
+   "毎日スーパーで買い物をするようになった"
+  ],
+  "e": "Workbook p.10 answer key. This one is open-ended in the workbook, so other answers using the same pattern can also be right — learn the pattern and this model sentence."
+ },
+ {
+  "t": "Quartet I L1 – Workbook: ～ようにする",
+  "s": "Quartet I workbook answer key, p.10",
+  "q": "風邪をひきたくないので、【＿＿】。",
+  "a": "家に帰ったら手を洗うようにしている",
+  "w": [
+   "できるだけアイコンタクトをするようにし",
+   "お店の入ったオフィスビルができる",
+   "ピーマンが食べられるようになった"
+  ],
+  "e": "Workbook p.10 answer key. This one is open-ended in the workbook, so other answers using the same pattern can also be right — learn the pattern and this model sentence."
+ },
+ {
+  "t": "Quartet I L1 – Workbook: ～ようにする",
+  "s": "Quartet I workbook answer key, p.10",
+  "q": "先生:作文の宿題は【＿＿】ようにしてください。",
+  "a": "きれいな字で書く",
+  "w": [
+   "すぐ辞書で調べる",
+   "漢字の試験がある",
+   "日本語だけで話す"
+  ],
+  "e": "Workbook p.10 answer key."
+ },
+ {
+  "t": "Quartet I L1 – Workbook: Nによると",
+  "s": "Quartet I workbook answer key, p.10",
+  "q": "先生によると、来週【＿＿】そうだ。",
+  "a": "漢字の試験がある",
+  "w": [
+   "日本語だけで話す",
+   "すぐ辞書で調べる",
+   "きれいな字で書く"
+  ],
+  "e": "Workbook p.10 answer key."
+ },
+ {
+  "t": "Quartet I L1 – Workbook: Nによると",
+  "s": "Quartet I workbook answer key, p.10",
+  "q": "【＿＿】、【＿＿】らしい。",
+  "a": "ジョージによると、研 ／ はトマトが食べられない",
+  "w": [
+   "リスニングの練 ／ 習をしておいたほうがいいですよ",
+   "頭が痛いなら、薬 ／ を飲んだ",
+   "おいしいケーキが食べたいなら ／ ブランという店のケーキがおすすめだよ"
+  ],
+  "e": "Workbook p.10 answer key. This one is open-ended in the workbook, so other answers using the same pattern can also be right — learn the pattern and this model sentence."
+ },
+ {
+  "t": "Quartet I L1 – Workbook: Nによると",
+  "s": "Quartet I workbook answer key, p.10",
+  "q": "（4）A : 駅の前に新しいビルが建てられていますね。\nB :ええ。駅員さんによると、【＿＿】そうですよ。",
+  "a": "お店の入ったオフィスビルができる",
+  "w": [
+   "ピーマンが食べられるようになった",
+   "家に帰ったら手を洗うようにしている",
+   "バイオリンが弾けるようになりたいです"
+  ],
+  "e": "Workbook p.10 answer key. This one is open-ended in the workbook, so other answers using the same pattern can also be right — learn the pattern and this model sentence."
+ },
+ {
+  "t": "Quartet I L1 – Workbook: Mixed practice (B/C pages)",
+  "s": "Quartet I workbook answer key, p.11",
+  "q": "1.の言葉を使って、文や会話を完成させなさい。同じ言葉は一度しか使えません。\n新聞【＿＿】、日本の経済はよくなっているそうだ。",
+  "a": "によると",
+  "w": [
+   "とおりに",
+   "といえば",
+   "毎日作る"
+  ],
+  "e": "Workbook p.11 answer key."
+ },
+ {
+  "t": "Quartet I L1 – Workbook: Mixed practice (B/C pages)",
+  "s": "Quartet I workbook answer key, p.11",
+  "q": "部長に言われた【＿＿】したのに、文句を言われてしまった。",
+  "a": "とおりに",
+  "w": [
+   "によると",
+   "毎日作る",
+   "といえば"
+  ],
+  "e": "Workbook p.11 answer key."
+ },
+ {
+  "t": "Quartet I L1 – Workbook: Mixed practice (B/C pages)",
+  "s": "Quartet I workbook answer key, p.11",
+  "q": "世界で有名な日本の映画【＿＿】、宮﨑監督の映画だろう。",
+  "a": "といえば",
+  "w": [
+   "とおりに",
+   "毎日作る",
+   "によると"
+  ],
+  "e": "Workbook p.11 answer key."
+ },
+ {
+  "t": "Quartet I L1 – Workbook: Mixed practice (B/C pages)",
+  "s": "Quartet I workbook answer key, p.11",
+  "q": "高校の時、日本人留学生が私の学校に来たこと【＿＿】、",
+  "a": "がきっかけで",
+  "w": [
+   "和食が作れる",
+   "食べ物を温める",
+   "政治を勉強する"
+  ],
+  "e": "Workbook p.11 answer key."
+ },
+ {
+  "t": "Quartet I L1 – Workbook: Mixed practice (B/C pages)",
+  "s": "Quartet I workbook answer key, p.11",
+  "q": "留学生A :【＿＿】日本おみやげが買いたいんだけど、何がいいと思う？",
+  "a": "らしい",
+  "w": [
+   "話せる",
+   "といえば",
+   "わかる"
+  ],
+  "e": "Workbook p.11 answer key."
+ },
+ {
+  "t": "Quartet I L1 – Workbook: Mixed practice (B/C pages)",
+  "s": "Quartet I workbook answer key, p.11",
+  "q": "【＿＿】ためにホストファミリーと毎晩話します。",
+  "a": "日本のことをもっと知る",
+  "w": [
+   "食べられるようになった",
+   "日本語だけで話す",
+   "予定がない、旅行しない"
+  ],
+  "e": "Workbook p.11 answer key. This one is open-ended in the workbook, so other answers using the same pattern can also be right — learn the pattern and this model sentence."
+ },
+ {
+  "t": "Quartet I L1 – Workbook: Mixed practice (B/C pages)",
+  "s": "Quartet I workbook answer key, p.11",
+  "q": "電子レンジは【＿＿】ためのものだ。",
+  "a": "食べ物を温める",
+  "w": [
+   "政治を勉強する",
+   "がきっかけで",
+   "和食が作れる"
+  ],
+  "e": "Workbook p.11 answer key."
+ },
+ {
+  "t": "Quartet I L1 – Workbook: Mixed practice (B/C pages)",
+  "s": "Quartet I workbook answer key, p.11",
+  "q": "私は【＿＿】ために大学に入りました。",
+  "a": "政治を勉強する",
+  "w": [
+   "食べ物を温める",
+   "和食が作れる",
+   "日本語だけで話す"
+  ],
+  "e": "Workbook p.11 answer key."
+ },
+ {
+  "t": "Quartet I L1 – Workbook: Mixed practice (B/C pages)",
+  "s": "Quartet I workbook answer key, p.11",
+  "q": "日本人と話す時は、【＿＿】ようにしています。",
+  "a": "日本語だけで話す",
+  "w": [
+   "食べ物を温める",
+   "政治を勉強する",
+   "和食が作れる"
+  ],
+  "e": "Workbook p.11 answer key."
+ },
+ {
+  "t": "Quartet I L1 – Workbook: Mixed practice (B/C pages)",
+  "s": "Quartet I workbook answer key, p.11",
+  "q": "（5）A : 敬語がなかなか覚えられないんだけど、どうしたらいいかなあ。\nB :【＿＿】ようにしたらどう？",
+  "a": "先生と話す時はもっと敬語を使う",
+  "w": [
+   "日本のことをもっと知る",
+   "グエンさんなら、食堂に行った",
+   "日本の小説を読むために勉強"
+  ],
+  "e": "Workbook p.11 answer key. This one is open-ended in the workbook, so other answers using the same pattern can also be right — learn the pattern and this model sentence."
+ },
+ {
+  "t": "Quartet I L1 – Workbook: Mixed practice (B/C pages)",
+  "s": "Quartet I workbook answer key, p.11",
+  "q": "最近日本語が前より【＿＿】ようになったので、うれしい。",
+  "a": "話せる",
+  "w": [
+   "らしい",
+   "毎日作る",
+   "わかる"
+  ],
+  "e": "Workbook p.11 answer key."
+ },
+ {
+  "t": "Quartet I L1 – Workbook: Mixed practice (B/C pages)",
+  "s": "Quartet I workbook answer key, p.11",
+  "q": "【＿＿】ようになりたいから、",
+  "a": "和食が作れる",
+  "w": [
+   "がきっかけで",
+   "食べ物を温める",
+   "政治を勉強する"
+  ],
+  "e": "Workbook p.11 answer key."
+ },
+ {
+  "t": "Quartet I L1 – Workbook: Mixed practice (B/C pages)",
+  "s": "Quartet I workbook answer key, p.11",
+  "q": "【＿＿】ようにしています。",
+  "a": "毎日作る",
+  "w": [
+   "といえば",
+   "によると",
+   "とおりに"
+  ],
+  "e": "Workbook p.11 answer key."
+ },
+ {
+  "t": "Quartet I L1 – Workbook: Mixed practice (B/C pages)",
+  "s": "Quartet I workbook answer key, p.12",
+  "q": "健康のために、【＿＿】ないようにしたほうがいい。",
+  "a": "甘い物は食べすぎ",
+  "w": [
+   "空港に着いた",
+   "きれいな字で書く",
+   "漢字の試験がある"
+  ],
+  "e": "Workbook p.12 answer key."
+ },
+ {
+  "t": "Quartet I L1 – Workbook: Mixed practice (B/C pages)",
+  "s": "Quartet I workbook answer key, p.12",
+  "q": "（10）A : 来年日本に留学するんです。\nB :【＿＿】日本に留学するなら、【＿＿】。",
+  "a": "リスニングの練 ／ 習をしておいたほうがいいですよ",
+  "w": [
+   "ジョージによると、研 ／ はトマトが食べられない",
+   "おいしいケーキが食べたいなら ／ ブランという店のケーキがおすすめだよ",
+   "頭が痛いなら、薬 ／ を飲んだ"
+  ],
+  "e": "Workbook p.12 answer key. This one is open-ended in the workbook, so other answers using the same pattern can also be right — learn the pattern and this model sentence."
+ },
+ {
+  "t": "Quartet I L1 – Workbook: Mixed practice (B/C pages)",
+  "s": "Quartet I workbook answer key, p.12",
+  "q": "（11）A : あーあ、3 日も休みがあるのに、何も予定がなくて……。\nB :【＿＿】なら、一緒に？",
+  "a": "予定がない、旅行しない",
+  "w": [
+   "聞いていた、道がきれいな",
+   "甘い物は食べすぎ",
+   "日本のことをもっと知る"
+  ],
+  "e": "Workbook p.12 answer key. This one is open-ended in the workbook, so other answers using the same pattern can also be right — learn the pattern and this model sentence."
+ },
+ {
+  "t": "Quartet I L1 – Workbook: Mixed practice (B/C pages)",
+  "s": "Quartet I workbook answer key, p.12",
+  "q": "予定どおりに【＿＿】。",
+  "a": "空港に着いた",
+  "w": [
+   "甘い物は食べすぎ",
+   "郵便局に行く",
+   "がきっかけで"
+  ],
+  "e": "Workbook p.12 answer key."
+ },
+ {
+  "t": "Quartet I L1 – Workbook: Mixed practice (B/C pages)",
+  "s": "Quartet I workbook answer key, p.12",
+  "q": "日本に来て、日本は【＿＿】とおり、国だ",
+  "a": "聞いていた、道がきれいな",
+  "w": [
+   "予定がない、旅行しない",
+   "甘い物は食べすぎ",
+   "ピクニックに行きましょう"
+  ],
+  "e": "Workbook p.12 answer key. This one is open-ended in the workbook, so other answers using the same pattern can also be right — learn the pattern and this model sentence."
+ },
+ {
+  "t": "Quartet I L1 – Workbook: Mixed practice (B/C pages)",
+  "s": "Quartet I workbook answer key, p.12",
+  "q": "・【＿＿】",
+  "a": "授業料を払うためにアルバイトをしています。",
+  "w": [
+   "好きな物を買うためにアルバイトをしています。",
+   "毎日スーパーで買い物をするようになった",
+   "できるだけアイコンタクトをするようにし"
+  ],
+  "e": "Workbook p.12 answer key. This one is open-ended in the workbook, so other answers using the same pattern can also be right — learn the pattern and this model sentence."
+ },
+ {
+  "t": "Quartet I L1 – Workbook: Mixed practice (B/C pages)",
+  "s": "Quartet I workbook answer key, p.12",
+  "q": "・【＿＿】",
+  "a": "好きな物を買うためにアルバイトをしています。",
+  "w": [
+   "授業料を払うためにアルバイトをしています。",
+   "聞いていた、道がきれいな",
+   "インターンシップの面接を受けるために行く"
+  ],
+  "e": "Workbook p.12 answer key. This one is open-ended in the workbook, so other answers using the same pattern can also be right — learn the pattern and this model sentence."
+ },
+ {
+  "t": "Quartet I L2 – Workbook: 読み物1 ○×チェック",
+  "s": "Quartet I workbook answer key, p.15",
+  "q": "○ or ×? ジョージは今、日本にいる。",
+  "a": "○",
+  "w": [
+   "×"
+  ],
+  "e": "Workbook p.15 answer key.",
+  "tf": true
+ },
+ {
+  "t": "Quartet I L2 – Workbook: 読み物1 ○×チェック",
+  "s": "Quartet I workbook answer key, p.15",
+  "q": "○ or ×? ジョージは寮に住んでいるようだ。",
+  "a": "×",
+  "w": [
+   "○"
+  ],
+  "e": "Workbook p.15 answer key.",
+  "tf": true
+ },
+ {
+  "t": "Quartet I L2 – Workbook: 読み物1 ○×チェック",
+  "s": "Quartet I workbook answer key, p.15",
+  "q": "○ or ×? ジョージの大学は毎年春に異文化交流イベントを行っている。",
+  "a": "×",
+  "w": [
+   "○"
+  ],
+  "e": "Workbook p.15 answer key.",
+  "tf": true
+ },
+ {
+  "t": "Quartet I L2 – Workbook: 読み物1 ○×チェック",
+  "s": "Quartet I workbook answer key, p.15",
+  "q": "○ or ×? 異文化交流イベントでは、留学生が町の人に自分の国についていろいろなこ",
+  "a": "○",
+  "w": [
+   "×"
+  ],
+  "e": "Workbook p.15 answer key.",
+  "tf": true
+ },
+ {
+  "t": "Quartet I L2 – Workbook: 読み物1 ○×チェック",
+  "s": "Quartet I workbook answer key, p.15",
+  "q": "○ or ×? ジョージがこのメールを書いたのは2 月だ。",
+  "a": "×",
+  "w": [
+   "○"
+  ],
+  "e": "Workbook p.15 answer key.",
+  "tf": true
+ },
+ {
+  "t": "Quartet I L2 – Workbook: 読み物1 内容質問",
+  "s": "Quartet I workbook answer key, p.16",
+  "q": "3.ジョージはどうしてもっと和食について知りたくなりましたか。\n【＿＿】からです。",
+  "a": "ホストファミリーにおせち料理の一つ一つの意味や作り方を教えてもらった",
+  "w": [
+   "日本にいる時しか経験できないし、将来就職する時にもきっと役に立つだろう",
+   "市の国際交流課の仕事を手伝いながら、小・中学校やコミュニティーセンター",
+   "で異文化交流イベントを毎週行う"
+  ],
+  "e": "Workbook p.16 answer key. This one is open-ended in the workbook, so other answers using the same pattern can also be right — learn the pattern and this model sentence."
+ },
+ {
+  "t": "Quartet I L2 – Workbook: 読み物1 内容質問",
+  "s": "Quartet I workbook answer key, p.16",
+  "q": "4.ジョージはどうして鈴木先生にメールをしましたか。\n【＿＿】からです。【＿＿】",
+  "a": "状を書いてほしい ／ 推薦",
+  "w": [
+   "鈴木先生、佐 ／ 藤先生",
+   "鈴木先生 ／ 日本の大学のペン",
+   "薦状のお願いのメールをした ／ 突然、推"
+  ],
+  "e": "Workbook p.16 answer key. This one is open-ended in the workbook, so other answers using the same pattern can also be right — learn the pattern and this model sentence."
+ },
+ {
+  "t": "Quartet I L2 – Workbook: 読み物1 内容質問",
+  "s": "Quartet I workbook answer key, p.16",
+  "q": "ですか。\n【＿＿】",
+  "a": "市の国際交流課の仕事を手伝いながら、小・中学校やコミュニティーセンター",
+  "w": [
+   "ホストファミリーにおせち料理の一つ一つの意味や作り方を教えてもらった",
+   "日本にいる時しか経験できないし、将来就職する時にもきっと役に立つだろう",
+   "で異文化交流イベントを毎週行う"
+  ],
+  "e": "Workbook p.16 answer key. This one is open-ended in the workbook, so other answers using the same pattern can also be right — learn the pattern and this model sentence."
+ },
+ {
+  "t": "Quartet I L2 – Workbook: 読み物1 内容質問",
+  "s": "Quartet I workbook answer key, p.16",
+  "q": "【＿＿】プログラムです。",
+  "a": "で異文化交流イベントを毎週行う",
+  "w": [
+   "お花見は桜を見るだけではない",
+   "と思った",
+   "（ジョージが送った）"
+  ],
+  "e": "Workbook p.16 answer key. This one is open-ended in the workbook, so other answers using the same pattern can also be right — learn the pattern and this model sentence."
+ },
+ {
+  "t": "Quartet I L2 – Workbook: 読み物1 内容質問",
+  "s": "Quartet I workbook answer key, p.16",
+  "q": "6.ジョージはどうしてこのインターンシップに申し込むことにしたのですか。\n【＿＿】",
+  "a": "日本にいる時しか経験できないし、将来就職する時にもきっと役に立つだろう",
+  "w": [
+   "市の国際交流課の仕事を手伝いながら、小・中学校やコミュニティーセンター",
+   "ホストファミリーにおせち料理の一つ一つの意味や作り方を教えてもらった",
+   "で異文化交流イベントを毎週行う"
+  ],
+  "e": "Workbook p.16 answer key. This one is open-ended in the workbook, so other answers using the same pattern can also be right — learn the pattern and this model sentence."
+ },
+ {
+  "t": "Quartet I L2 – Workbook: 読み物1 内容質問",
+  "s": "Quartet I workbook answer key, p.16",
+  "q": "からです。【＿＿】",
+  "a": "と思った",
+  "w": [
+   "ジョージ",
+   "桜の木の下",
+   "6"
+  ],
+  "e": "Workbook p.16 answer key."
+ },
+ {
+  "t": "Quartet I L2 – Workbook: 読み物1 内容質問",
+  "s": "Quartet I workbook answer key, p.16",
+  "q": "②どうしてそう思っているのですか。\n①【＿＿】が申し訳ないと思っています。",
+  "a": "ジョージ",
+  "w": [
+   "と思った",
+   "桜の木の下",
+   "6"
+  ],
+  "e": "Workbook p.16 answer key."
+ },
+ {
+  "t": "Quartet I L2 – Workbook: 読み物1 内容質問",
+  "s": "Quartet I workbook answer key, p.16",
+  "q": "②【＿＿】からです。【＿＿】",
+  "a": "薦状のお願いのメールをした ／ 突然、推",
+  "w": [
+   "状を書いてほしい ／ 推薦",
+   "ジョージ ／ いろいろな話ができるの",
+   "鈴木先生、推 ／ 薦状を書いてくださった"
+  ],
+  "e": "Workbook p.16 answer key. This one is open-ended in the workbook, so other answers using the same pattern can also be right — learn the pattern and this model sentence."
+ },
+ {
+  "t": "Quartet I L2 – Workbook: 読み物2 ○×チェック",
+  "s": "Quartet I workbook answer key, p.17",
+  "q": "○ or ×? ジョージがこの手紙を書いた時は、まだ寒い季節だった。",
+  "a": "×",
+  "w": [
+   "○"
+  ],
+  "e": "Workbook p.17 answer key.",
+  "tf": true
+ },
+ {
+  "t": "Quartet I L2 – Workbook: 読み物2 ○×チェック",
+  "s": "Quartet I workbook answer key, p.17",
+  "q": "○ or ×? ジョージはインターンシッププログラムで、日本についての理解が深まった。",
+  "a": "○",
+  "w": [
+   "×"
+  ],
+  "e": "Workbook p.17 answer key.",
+  "tf": true
+ },
+ {
+  "t": "Quartet I L2 – Workbook: 読み物2 ○×チェック",
+  "s": "Quartet I workbook answer key, p.17",
+  "q": "○ or ×? ジョージはアルバイトで小学生に英語を教える予定だ。",
+  "a": "×",
+  "w": [
+   "○"
+  ],
+  "e": "Workbook p.17 answer key.",
+  "tf": true
+ },
+ {
+  "t": "Quartet I L2 – Workbook: 読み物2 ○×チェック",
+  "s": "Quartet I workbook answer key, p.17",
+  "q": "○ or ×? ジョージは日本の大学のペンはつまらないと思っている。",
+  "a": "×",
+  "w": [
+   "○"
+  ],
+  "e": "Workbook p.17 answer key.",
+  "tf": true
+ },
+ {
+  "t": "Quartet I L2 – Workbook: 読み物2 ○×チェック",
+  "s": "Quartet I workbook answer key, p.17",
+  "q": "○ or ×? ジョージは夏休みが終わったらアメリカに帰る予定だ。",
+  "a": "×",
+  "w": [
+   "○"
+  ],
+  "e": "Workbook p.17 answer key.",
+  "tf": true
+ },
+ {
+  "t": "Quartet I L2 – Workbook: 読み物2 ○×チェック",
+  "s": "Quartet I workbook answer key, p.17",
+  "q": "（1）お礼の表現の「～てくださって、ありがとうございました」は何行目にありますか。\n【＿＿】行目",
+  "a": "6",
+  "w": [
+   "ジョージ",
+   "と思った",
+   "桜の木の下"
+  ],
+  "e": "Workbook p.17 answer key."
+ },
+ {
+  "t": "Quartet I L2 – Workbook: 読み物2 ○×チェック",
+  "s": "Quartet I workbook answer key, p.17",
+  "q": "（2）ジョージは、①だれが、②何をしたことについて、お礼を伝えていますか。\n①【＿＿】が ②【＿＿】ことについて",
+  "a": "鈴木先生、推 ／ 薦状を書いてくださった",
+  "w": [
+   "薦状のお願いのメールをした ／ 突然、推",
+   "ジョージ ／ いろいろな話ができるの",
+   "鈴木先生 ／ 日本の大学のペン"
+  ],
+  "e": "Workbook p.17 answer key. This one is open-ended in the workbook, so other answers using the same pattern can also be right — learn the pattern and this model sentence."
+ },
+ {
+  "t": "Quartet I L2 – Workbook: 読み物2 内容質問",
+  "s": "Quartet I workbook answer key, p.18",
+  "q": "したか。\n【＿＿】ということを発見しました。",
+  "a": "お花見は桜を見るだけではない",
+  "w": [
+   "（ジョージが送った）",
+   "で異文化交流イベントを毎週行う",
+   "鈴木先生に会って"
+  ],
+  "e": "Workbook p.18 answer key. This one is open-ended in the workbook, so other answers using the same pattern can also be right — learn the pattern and this model sentence."
+ },
+ {
+  "t": "Quartet I L2 – Workbook: 読み物2 内容質問",
+  "s": "Quartet I workbook answer key, p.18",
+  "q": "4.「そこ」はどこを指しますか。\n【＿＿】を指します。",
+  "a": "桜の木の下",
+  "w": [
+   "ジョージ",
+   "と思った",
+   "鈴木先生に会って"
+  ],
+  "e": "Workbook p.18 answer key."
+ },
+ {
+  "t": "Quartet I L2 – Workbook: 読み物2 内容質問",
+  "s": "Quartet I workbook answer key, p.18",
+  "q": "5.どうしてジョージは別の国際交流活動を始めることになったのですか。\n【＿＿】からです。",
+  "a": "インターンシッププログラムで友達になった人に誘われた",
+  "w": [
+   "お花見は桜を見るだけではない",
+   "（ジョージが送った）",
+   "ホストファミリーにおせち料理の一つ一つの意味や作り方を教えてもらった"
+  ],
+  "e": "Workbook p.18 answer key. This one is open-ended in the workbook, so other answers using the same pattern can also be right — learn the pattern and this model sentence."
+ },
+ {
+  "t": "Quartet I L2 – Workbook: 読み物2 内容質問",
+  "s": "Quartet I workbook answer key, p.18",
+  "q": "②「うれしい」の主語はだれですか。\n【＿＿】",
+  "a": "（ジョージが送った）",
+  "w": [
+   "鈴木先生に会って",
+   "お花見は桜を見るだけではない",
+   "桜の木の下"
+  ],
+  "e": "Workbook p.18 answer key."
+ },
+ {
+  "t": "Quartet I L2 – Workbook: 読み物2 内容質問",
+  "s": "Quartet I workbook answer key, p.18",
+  "q": "①【＿＿】が【＿＿】を気に入ります。",
+  "a": "鈴木先生 ／ 日本の大学のペン",
+  "w": [
+   "ジョージ ／ いろいろな話ができるの",
+   "鈴木先生、佐 ／ 藤先生",
+   "状を書いてほしい ／ 推薦"
+  ],
+  "e": "Workbook p.18 answer key. This one is open-ended in the workbook, so other answers using the same pattern can also be right — learn the pattern and this model sentence."
+ },
+ {
+  "t": "Quartet I L2 – Workbook: 読み物2 内容質問",
+  "s": "Quartet I workbook answer key, p.18",
+  "q": "7.「楽しみにしています」とありますが、だれが何を楽しみにしていますか。\n【＿＿】",
+  "a": "鈴木先生に会って",
+  "w": [
+   "（ジョージが送った）",
+   "桜の木の下",
+   "ジョージ"
+  ],
+  "e": "Workbook p.18 answer key."
+ },
+ {
+  "t": "Quartet I L2 – Workbook: 読み物2 内容質問",
+  "s": "Quartet I workbook answer key, p.18",
+  "q": "【＿＿】が【＿＿】を楽しみにしています。",
+  "a": "ジョージ ／ いろいろな話ができるの",
+  "w": [
+   "鈴木先生 ／ 日本の大学のペン",
+   "鈴木先生、佐 ／ 藤先生",
+   "薦状のお願いのメールをした ／ 突然、推"
+  ],
+  "e": "Workbook p.18 answer key. This one is open-ended in the workbook, so other answers using the same pattern can also be right — learn the pattern and this model sentence."
+ },
+ {
+  "t": "Quartet I L2 – Workbook: 読み物2 内容質問",
+  "s": "Quartet I workbook answer key, p.18",
+  "q": "ますか。③この「よろしく」はだれからのあいさつですか。\n①【＿＿】が ②【＿＿】に「よろしく」と伝えます。",
+  "a": "鈴木先生、佐 ／ 藤先生",
+  "w": [
+   "鈴木先生 ／ 日本の大学のペン",
+   "状を書いてほしい ／ 推薦",
+   "ジョージ ／ いろいろな話ができるの"
+  ],
+  "e": "Workbook p.18 answer key. This one is open-ended in the workbook, so other answers using the same pattern can also be right — learn the pattern and this model sentence."
+ },
+ {
+  "t": "Quartet I L2 – Workbook: 読み物2 内容質問",
+  "s": "Quartet I workbook answer key, p.18",
+  "q": "③【＿＿】からのあいさつです。",
+  "a": "ジョージ",
+  "w": [
+   "桜の木の下",
+   "と思った",
+   "鈴木先生に会って"
+  ],
+  "e": "Workbook p.18 answer key."
+ },
+ {
+  "t": "Quartet I L2 – Workbook: ～てくる／～ていく",
+  "s": "Quartet I workbook answer key, p.19",
+  "q": "今、5 月です。最近【＿＿】ました。",
+  "a": "暑くなってき",
+  "w": [
+   "減っていく",
+   "暑くなっていく",
+   "やせてきました"
+  ],
+  "e": "Workbook p.19 answer key."
+ },
+ {
+  "t": "Quartet I L2 – Workbook: ～てくる／～ていく",
+  "s": "Quartet I workbook answer key, p.19",
+  "q": "これからもっと【＿＿】でしょう。",
+  "a": "暑くなっていく",
+  "w": [
+   "やせてきました",
+   "暑くなってき",
+   "便利になっていく"
+  ],
+  "e": "Workbook p.19 answer key."
+ },
+ {
+  "t": "Quartet I L2 – Workbook: ～てくる／～ていく",
+  "s": "Quartet I workbook answer key, p.19",
+  "q": "（2） ストレスで最近あまり食べられないので、\nこのごろ【＿＿】。",
+  "a": "やせてきました",
+  "w": [
+   "暑くなっていく",
+   "便利になっていく",
+   "暑くなってき"
+  ],
+  "e": "Workbook p.19 answer key."
+ },
+ {
+  "t": "Quartet I L2 – Workbook: ～てくる／～ていく",
+  "s": "Quartet I workbook answer key, p.19",
+  "q": "（3） テクノロジーのおかげで、これから私たちの生活はもっと\n【＿＿】でしょう。",
+  "a": "便利になっていく",
+  "w": [
+   "暑くなっていく",
+   "やせてきました",
+   "暑くなってき"
+  ],
+  "e": "Workbook p.19 answer key."
+ },
+ {
+  "t": "Quartet I L2 – Workbook: ～てくる／～ていく",
+  "s": "Quartet I workbook answer key, p.19",
+  "q": "（4） 日本では結婚しない人が増えているので、将来子どもの数が\n【＿＿】と思います。",
+  "a": "減っていく",
+  "w": [
+   "暑くなってき",
+   "ことになっ",
+   "ようになり"
+  ],
+  "e": "Workbook p.19 answer key."
+ },
+ {
+  "t": "Quartet I L2 – Workbook: ～てくる／～ていく",
+  "s": "Quartet I workbook answer key, p.19",
+  "q": "（5） 前は敬語が話せませんでしたが、アルバイトを始めてから\n敬語が【＿＿】。",
+  "a": "話せるようになってきました",
+  "w": [
+   "くつをぬぐことになっている",
+   "便利になっていく",
+   "毎日日本のニュースを見る"
+  ],
+  "e": "Workbook p.19 answer key. This one is open-ended in the workbook, so other answers using the same pattern can also be right — learn the pattern and this model sentence."
+ },
+ {
+  "t": "Quartet I L2 – Workbook: しか～ない",
+  "s": "Quartet I workbook answer key, p.19",
+  "q": "昨日【＿＿】しかので、今日の試",
+  "a": "30 分、勉強しなかった",
+  "w": [
+   "毎日日本のニュースを見る",
+   "勉強すれ、（勉強）する",
+   "話せるようになってきました"
+  ],
+  "e": "Workbook p.19 answer key. This one is open-ended in the workbook, so other answers using the same pattern can also be right — learn the pattern and this model sentence."
+ },
+ {
+  "t": "Quartet I L2 – Workbook: Mixed practice (B/C pages)",
+  "s": "Quartet I workbook answer key, p.20",
+  "q": "「お子様メニュー」は【＿＿】しか。",
+  "a": "子ども、注文できない",
+  "w": [
+   "までしか開いていない",
+   "会うことになっている",
+   "駅まで車で送ってくれた"
+  ],
+  "e": "Workbook p.20 answer key."
+ },
+ {
+  "t": "Quartet I L2 – Workbook: Mixed practice (B/C pages)",
+  "s": "Quartet I workbook answer key, p.20",
+  "q": "（6）A : あれ、この店閉まってる。朝は開いていたのに……。\nB :夜はやっていなくて、3 時【＿＿】みたいだよ。",
+  "a": "までしか開いていない",
+  "w": [
+   "子ども、注文できない",
+   "会うことになっている",
+   "経済のクラスを取る"
+  ],
+  "e": "Workbook p.20 answer key."
+ },
+ {
+  "t": "Quartet I L2 – Workbook: Mixed practice (B/C pages)",
+  "s": "Quartet I workbook answer key, p.20",
+  "q": "（7）A : 家族に日本のものを送りたいんだけど、何がいいと思う？\nB :【＿＿】はどう？ 日本【＿＿】からいいと思うよ。",
+  "a": "このお菓子 ／ でしか買えない",
+  "w": [
+   "種類 ／ が多けれ、多い、いい",
+   "胞の研究ができた ／ iPS 細",
+   "見られない、温 ／ 泉に入っている猿"
+  ],
+  "e": "Workbook p.20 answer key. This one is open-ended in the workbook, so other answers using the same pattern can also be right — learn the pattern and this model sentence."
+ },
+ {
+  "t": "Quartet I L2 – Workbook: ～ことにする",
+  "s": "Quartet I workbook answer key, p.20",
+  "q": "来学期、【＿＿】ことにしました。",
+  "a": "経済のクラスを取る",
+  "w": [
+   "日本語だけで話す",
+   "毎日日本のニュースを見る",
+   "までしか開いていない"
+  ],
+  "e": "Workbook p.20 answer key."
+ },
+ {
+  "t": "Quartet I L2 – Workbook: ～ことにする",
+  "s": "Quartet I workbook answer key, p.20",
+  "q": "日本語の勉強のために【＿＿】ことにしています。",
+  "a": "毎日日本のニュースを見る",
+  "w": [
+   "経済のクラスを取る",
+   "お父さんが手伝ってくれた",
+   "30 分、勉強しなかった"
+  ],
+  "e": "Workbook p.20 answer key. This one is open-ended in the workbook, so other answers using the same pattern can also be right — learn the pattern and this model sentence."
+ },
+ {
+  "t": "Quartet I L2 – Workbook: ～ことにする",
+  "s": "Quartet I workbook answer key, p.20",
+  "q": "旅行に行った時は、必ず【＿＿】。",
+  "a": "おみやげを買って帰ることにしています",
+  "w": [
+   "毎日1 時間、運動することにしています",
+   "100 円、持っていない、貸せない",
+   "毎日日本のニュースを見る"
+  ],
+  "e": "Workbook p.20 answer key. This one is open-ended in the workbook, so other answers using the same pattern can also be right — learn the pattern and this model sentence."
+ },
+ {
+  "t": "Quartet I L2 – Workbook: ～ことにする",
+  "s": "Quartet I workbook answer key, p.20",
+  "q": "B : ううん。今学期はアルバイトをしすぎて勉強する時間がなくなってしまった\n【＿＿】から、来学期はアルバイトをことにしたよ。",
+  "a": "しない",
+  "w": [
+   "ピアノ",
+   "気をつけ",
+   "気に入っ"
+  ],
+  "e": "Workbook p.20 answer key."
+ },
+ {
+  "t": "Quartet I L2 – Workbook: ～ことにする",
+  "s": "Quartet I workbook answer key, p.20",
+  "q": "（5）先生: ルームメートとよく日本語で話しますか。\n学生: はい。【＿＿】ことにしています。",
+  "a": "日本語だけで話す",
+  "w": [
+   "経済のクラスを取る",
+   "賞がもらえました",
+   "便利になっていく"
+  ],
+  "e": "Workbook p.20 answer key."
+ },
+ {
+  "t": "Quartet I L2 – Workbook: ～ことにする",
+  "s": "Quartet I workbook answer key, p.20",
+  "q": "（6）A : 健康のために、何か気をつけていますか。\nB :ええ、【＿＿】。",
+  "a": "毎日1 時間、運動することにしています",
+  "w": [
+   "おみやげを買って帰ることにしています",
+   "JET プログラムで日本に行けることになり",
+   "教えてくれたおかげ、試験でいい点を取る"
+  ],
+  "e": "Workbook p.20 answer key. This one is open-ended in the workbook, so other answers using the same pattern can also be right — learn the pattern and this model sentence."
+ },
+ {
+  "t": "Quartet I L2 – Workbook: Mixed practice (B/C pages)",
+  "s": "Quartet I workbook answer key, p.21",
+  "q": "6.「おかげ」を使った表現\nホストマザーが【＿＿】おかげで、遅刻しなかった。",
+  "a": "駅まで車で送ってくれた",
+  "w": [
+   "勉強すれ、（勉強）する",
+   "お父さんが手伝ってくれた",
+   "賞がもらえました"
+  ],
+  "e": "Workbook p.21 answer key. This one is open-ended in the workbook, so other answers using the same pattern can also be right — learn the pattern and this model sentence."
+ },
+ {
+  "t": "Quartet I L2 – Workbook: Mixed practice (B/C pages)",
+  "s": "Quartet I workbook answer key, p.21",
+  "q": "この大学に入れたおかげで、【＿＿】。【＿＿】",
+  "a": "胞の研究ができた ／ iPS 細",
+  "w": [
+   "見られない、温 ／ 泉に入っている猿",
+   "このお菓子 ／ でしか買えない",
+   "種類 ／ が多けれ、多い、いい"
+  ],
+  "e": "Workbook p.21 answer key. This one is open-ended in the workbook, so other answers using the same pattern can also be right — learn the pattern and this model sentence."
+ },
+ {
+  "t": "Quartet I L2 – Workbook: Mixed practice (B/C pages)",
+  "s": "Quartet I workbook answer key, p.21",
+  "q": "友達が【＿＿】で、ことができた。",
+  "a": "教えてくれたおかげ、試験でいい点を取る",
+  "w": [
+   "お父さんが手伝ってくれた",
+   "毎日1 時間、運動することにしています",
+   "おみやげを買って帰ることにしています"
+  ],
+  "e": "Workbook p.21 answer key. This one is open-ended in the workbook, so other answers using the same pattern can also be right — learn the pattern and this model sentence."
+ },
+ {
+  "t": "Quartet I L2 – Workbook: Mixed practice (B/C pages)",
+  "s": "Quartet I workbook answer key, p.21",
+  "q": "（4）店長: 小川さん、もうけがは大丈夫ですか。\n小川:【＿＿】ええ、、歩けるようになりました。",
+  "a": "おかげさまで",
+  "w": [
+   "ようになった",
+   "暑くなってき",
+   "賞がもらえました"
+  ],
+  "e": "Workbook p.21 answer key."
+ },
+ {
+  "t": "Quartet I L2 – Workbook: Mixed practice (B/C pages)",
+  "s": "Quartet I workbook answer key, p.21",
+  "q": "（5）ホストファーザー: 昨日のスピーチの発表、うまくいきましたか。\n留学生【＿＿】 :おかげで、",
+  "a": "お父さんが手伝ってくれた",
+  "w": [
+   "勉強すれ、（勉強）する",
+   "駅まで車で送ってくれた",
+   "30 分、勉強しなかった"
+  ],
+  "e": "Workbook p.21 answer key. This one is open-ended in the workbook, so other answers using the same pattern can also be right — learn the pattern and this model sentence."
+ },
+ {
+  "t": "Quartet I L2 – Workbook: Mixed practice (B/C pages)",
+  "s": "Quartet I workbook answer key, p.21",
+  "q": "【＿＿】。",
+  "a": "賞がもらえました",
+  "w": [
+   "おかげさまで",
+   "便利になっていく",
+   "日本語だけで話す"
+  ],
+  "e": "Workbook p.21 answer key."
+ },
+ {
+  "t": "Quartet I L2 – Workbook: Mixed practice (B/C pages)",
+  "s": "Quartet I workbook answer key, p.21",
+  "q": "（5）A : 日本の歴史はおもしろいですね。\nB :ええ。【＿＿】ば、ほどおもしろくなりますね。",
+  "a": "勉強すれ、（勉強）する",
+  "w": [
+   "駅まで車で送ってくれた",
+   "お父さんが手伝ってくれた",
+   "賞がもらえました"
+  ],
+  "e": "Workbook p.21 answer key. This one is open-ended in the workbook, so other answers using the same pattern can also be right — learn the pattern and this model sentence."
+ },
+ {
+  "t": "Quartet I L2 – Workbook: Mixed practice (B/C pages)",
+  "s": "Quartet I workbook answer key, p.21",
+  "q": "A :【＿＿】どうすればが上手になりますか。",
+  "a": "ピアノ",
+  "w": [
+   "しない",
+   "ことにし",
+   "気に入っ"
+  ],
+  "e": "Workbook p.21 answer key."
+ },
+ {
+  "t": "Quartet I L2 – Workbook: Mixed practice (B/C pages)",
+  "s": "Quartet I workbook answer key, p.21",
+  "q": "B :【＿＿】。【＿＿】",
+  "a": "すれば （練習）するほど上手になりますよ ／ 練習",
+  "w": [
+   "胞の研究ができた ／ iPS 細",
+   "種類 ／ が多けれ、多い、いい",
+   "インターンシッププログラムで友達になった人に誘われた"
+  ],
+  "e": "Workbook p.21 answer key. This one is open-ended in the workbook, so other answers using the same pattern can also be right — learn the pattern and this model sentence."
+ },
+ {
+  "t": "Quartet I L2 – Workbook: ～ことになる",
+  "s": "Quartet I workbook answer key, p.22",
+  "q": "アメリカでは、車は道の右側を走る【＿＿】。",
+  "a": "ことになっている",
+  "w": [
+   "会うことになっている",
+   "日本語だけで話す",
+   "便利になっていく"
+  ],
+  "e": "Workbook p.22 answer key."
+ },
+ {
+  "t": "Quartet I L2 – Workbook: ～ことになる",
+  "s": "Quartet I workbook answer key, p.22",
+  "q": "日本では家に入る時、【＿＿】。",
+  "a": "くつをぬぐことになっている",
+  "w": [
+   "会うことになっている",
+   "ことになっている",
+   "話せるようになってきました"
+  ],
+  "e": "Workbook p.22 answer key. This one is open-ended in the workbook, so other answers using the same pattern can also be right — learn the pattern and this model sentence."
+ },
+ {
+  "t": "Quartet I L2 – Workbook: ～ことになる",
+  "s": "Quartet I workbook answer key, p.22",
+  "q": "（5）会社の人: 金曜日の4 時に面接に来られますか。\n学生 :すみません。その時間は大学の先生に【＿＿】ので、",
+  "a": "会うことになっている",
+  "w": [
+   "ことになっている",
+   "くつをぬぐことになっている",
+   "勉強すれ、（勉強）する"
+  ],
+  "e": "Workbook p.22 answer key."
+ },
+ {
+  "t": "Quartet I L2 – Workbook: ～ことになる",
+  "s": "Quartet I workbook answer key, p.22",
+  "q": "別の日にしていただけませんか。\n学生:先生のおかげで、【＿＿】ました。",
+  "a": "JET プログラムで日本に行けることになり",
+  "w": [
+   "毎日1 時間、運動することにしています",
+   "くつをぬぐことになっている",
+   "会うことになっている"
+  ],
+  "e": "Workbook p.22 answer key. This one is open-ended in the workbook, so other answers using the same pattern can also be right — learn the pattern and this model sentence."
+ },
+ {
+  "t": "Quartet I L2 – Workbook: ～ことになる",
+  "s": "Quartet I workbook answer key, p.22",
+  "q": "お酒を飲みすぎると体に悪いので、なるべく飲まない【＿＿】てい",
+  "a": "ようにし",
+  "w": [
+   "ことにし",
+   "ことになっ",
+   "ようになり"
+  ],
+  "e": "Workbook p.22 answer key."
+ },
+ {
+  "t": "Quartet I L2 – Workbook: ～ことになる",
+  "s": "Quartet I workbook answer key, p.22",
+  "q": "日本の生活を経験するために、日本に留学する【＿＿】ました。",
+  "a": "ことにし",
+  "w": [
+   "ようにし",
+   "ことになっ",
+   "気に入っ"
+  ],
+  "e": "Workbook p.22 answer key."
+ },
+ {
+  "t": "Quartet I L2 – Workbook: ～ことになる",
+  "s": "Quartet I workbook answer key, p.22",
+  "q": "日本語のクラスでは英語を話してはいけない【＿＿】ています。",
+  "a": "ことになっ",
+  "w": [
+   "ようになり",
+   "ようにし",
+   "ことにし"
+  ],
+  "e": "Workbook p.22 answer key."
+ },
+ {
+  "t": "Quartet I L2 – Workbook: ～ことになる",
+  "s": "Quartet I workbook answer key, p.22",
+  "q": "学生は学期の最後に期末試験を受ける【＿＿】ています。",
+  "a": "ことになっ",
+  "w": [
+   "ようになり",
+   "ことにし",
+   "ようにし"
+  ],
+  "e": "Workbook p.22 answer key."
+ },
+ {
+  "t": "Quartet I L2 – Workbook: ～ことになる",
+  "s": "Quartet I workbook answer key, p.22",
+  "q": "アニメを見て、日本に興味を持つ【＿＿】ました。",
+  "a": "ようになり",
+  "w": [
+   "ことになっ",
+   "ことにし",
+   "ようにし"
+  ],
+  "e": "Workbook p.22 answer key."
+ },
+ {
+  "t": "Quartet I L2 – Workbook: ～ことになる",
+  "s": "Quartet I workbook answer key, p.22",
+  "q": "私は曜日で着る服を決めていて、月曜日はピンクのシャツを着る【＿＿】",
+  "a": "ことにし",
+  "w": [
+   "ようにし",
+   "のようだ",
+   "気に入っ"
+  ],
+  "e": "Workbook p.22 answer key."
+ },
+ {
+  "t": "Quartet I L2 – Workbook: Mixed practice (B/C pages)",
+  "s": "Quartet I workbook answer key, p.23",
+  "q": "いろいろな国の留学生がいるのが【＿＿】て、この大学に入った。",
+  "a": "気に入っ",
+  "w": [
+   "ようにし",
+   "のようだ",
+   "気をつけ"
+  ],
+  "e": "Workbook p.23 answer key."
+ },
+ {
+  "t": "Quartet I L2 – Workbook: Mixed practice (B/C pages)",
+  "s": "Quartet I workbook answer key, p.23",
+  "q": "絵理さんは歌が上手で、まるで歌手【＿＿】。",
+  "a": "のようだ",
+  "w": [
+   "ようにし",
+   "気をつけ",
+   "気に入っ"
+  ],
+  "e": "Workbook p.23 answer key."
+ },
+ {
+  "t": "Quartet I L2 – Workbook: Mixed practice (B/C pages)",
+  "s": "Quartet I workbook answer key, p.23",
+  "q": "（3）先生 : 宿題の作文を返します。Aさん、助詞の間違いがいくつかありましたよ。\n学生A : すみません。書いている時は、なかなか間違いに【＿＿】",
+  "a": "気がつかない",
+  "w": [
+   "ようになった",
+   "ことになった",
+   "ことにした"
+  ],
+  "e": "Workbook p.23 answer key."
+ },
+ {
+  "t": "Quartet I L2 – Workbook: Mixed practice (B/C pages)",
+  "s": "Quartet I workbook answer key, p.23",
+  "q": "私が目上の人と話す時に【＿＿】ていることは、丁寧に話すことです。",
+  "a": "気をつけ",
+  "w": [
+   "気に入っ",
+   "ようにし",
+   "のようだ"
+  ],
+  "e": "Workbook p.23 answer key."
+ },
+ {
+  "t": "Quartet I L2 – Workbook: Mixed practice (B/C pages)",
+  "s": "Quartet I workbook answer key, p.23",
+  "q": "私は日本語を勉強するために留学する【＿＿】。",
+  "a": "ことにした",
+  "w": [
+   "ことになっ",
+   "気をつけ",
+   "ようになった"
+  ],
+  "e": "Workbook p.23 answer key."
+ },
+ {
+  "t": "Quartet I L2 – Workbook: Mixed practice (B/C pages)",
+  "s": "Quartet I workbook answer key, p.23",
+  "q": "前は興味がなかったが、最近、よく日本の音楽を聞く【＿＿】。",
+  "a": "ようになった",
+  "w": [
+   "気がつかない",
+   "ことになった",
+   "ことになっ"
+  ],
+  "e": "Workbook p.23 answer key."
+ },
+ {
+  "t": "Quartet I L2 – Workbook: Mixed practice (B/C pages)",
+  "s": "Quartet I workbook answer key, p.23",
+  "q": "新しい文法を練習するために、これからは作文で使う【＿＿】たい。",
+  "a": "ようにし",
+  "w": [
+   "のようだ",
+   "気に入っ",
+   "気をつけ"
+  ],
+  "e": "Workbook p.23 answer key."
+ },
+ {
+  "t": "Quartet I L2 – Workbook: Mixed practice (B/C pages)",
+  "s": "Quartet I workbook answer key, p.23",
+  "q": "（4）A : うれしそうですね。何かいいことがあったんですか。\nB :実は、さっき面接の結果が来て、奨学金がもらえる【＿＿】",
+  "a": "ことになった",
+  "w": [
+   "気がつかない",
+   "ようになった",
+   "ことにした"
+  ],
+  "e": "Workbook p.23 answer key."
+ },
+ {
+  "t": "Quartet I L2 – Workbook: Mixed practice (B/C pages)",
+  "s": "Quartet I workbook answer key, p.23",
+  "q": "（5）日本人: 日本語のクラスでは、英語を話してはいけないの？\nあなた:うん、クラスでは日本語で話す【＿＿】ているよ。",
+  "a": "ことになっ",
+  "w": [
+   "ことにした",
+   "ようにし",
+   "ことになった"
+  ],
+  "e": "Workbook p.23 answer key."
+ },
+ {
+  "t": "Quartet I L2 – Workbook: Mixed practice (B/C pages)",
+  "s": "Quartet I workbook answer key, p.24",
+  "q": "前はできませんでしたが、最近【＿＿】てきました。",
+  "a": "日本の新聞が読めるようになっ",
+  "w": [
+   "100 円、持っていない、貸せない",
+   "話せるようになってきました",
+   "くつをぬぐことになっている"
+  ],
+  "e": "Workbook p.24 answer key. This one is open-ended in the workbook, so other answers using the same pattern can also be right — learn the pattern and this model sentence."
+ },
+ {
+  "t": "Quartet I L2 – Workbook: Mixed practice (B/C pages)",
+  "s": "Quartet I workbook answer key, p.24",
+  "q": "世界の経済は、これから少しずつ【＿＿】ていくでしょう。",
+  "a": "よくなっ",
+  "w": [
+   "ようにし",
+   "のようだ",
+   "気をつけ"
+  ],
+  "e": "Workbook p.24 answer key."
+ },
+ {
+  "t": "Quartet I L2 – Workbook: Mixed practice (B/C pages)",
+  "s": "Quartet I workbook answer key, p.24",
+  "q": "レストランの料理は【＿＿】ば【＿＿】ほど、。",
+  "a": "種類 ／ が多けれ、多い、いい",
+  "w": [
+   "見られない、温 ／ 泉に入っている猿",
+   "このお菓子 ／ でしか買えない",
+   "胞の研究ができた ／ iPS 細"
+  ],
+  "e": "Workbook p.24 answer key. This one is open-ended in the workbook, so other answers using the same pattern can also be right — learn the pattern and this model sentence."
+ },
+ {
+  "t": "Quartet I L2 – Workbook: Mixed practice (B/C pages)",
+  "s": "Quartet I workbook answer key, p.24",
+  "q": "（7）A : お金貸してくれない？\nB :ごめん、今しか【＿＿】から、んだ。",
+  "a": "100 円、持っていない、貸せない",
+  "w": [
+   "日本の新聞が読めるようになっ",
+   "おみやげを買って帰ることにしています",
+   "毎日1 時間、運動することにしています"
+  ],
+  "e": "Workbook p.24 answer key. This one is open-ended in the workbook, so other answers using the same pattern can also be right — learn the pattern and this model sentence."
+ },
+ {
+  "t": "Quartet I L2 – Workbook: Mixed practice (B/C pages)",
+  "s": "Quartet I workbook answer key, p.24",
+  "q": "私の国でしか【＿＿】ものは、【＿＿】です。",
+  "a": "見られない、温 ／ 泉に入っている猿",
+  "w": [
+   "種類 ／ が多けれ、多い、いい",
+   "胞の研究ができた ／ iPS 細",
+   "このお菓子 ／ でしか買えない"
+  ],
+  "e": "Workbook p.24 answer key. This one is open-ended in the workbook, so other answers using the same pattern can also be right — learn the pattern and this model sentence."
+ },
+ {
+  "t": "Quartet I L3 – Workbook: 読み物1 ○×チェック",
+  "s": "Quartet I workbook answer key, p.27",
+  "q": "○ or ×? 富士山は日本の象徴で、人々に愛されている。",
+  "a": "○",
+  "w": [
+   "×"
+  ],
+  "e": "Workbook p.27 answer key.",
+  "tf": true
+ },
+ {
+  "t": "Quartet I L3 – Workbook: 読み物1 ○×チェック",
+  "s": "Quartet I workbook answer key, p.27",
+  "q": "○ or ×? 山小屋は冬には開いていない。",
+  "a": "○",
+  "w": [
+   "×"
+  ],
+  "e": "Workbook p.27 answer key.",
+  "tf": true
+ },
+ {
+  "t": "Quartet I L3 – Workbook: 読み物1 ○×チェック",
+  "s": "Quartet I workbook answer key, p.27",
+  "q": "○ or ×? 山頂で日の出を見たければ、ツアーに申し込まなければいけない。",
+  "a": "×",
+  "w": [
+   "○"
+  ],
+  "e": "Workbook p.27 answer key.",
+  "tf": true
+ },
+ {
+  "t": "Quartet I L3 – Workbook: 読み物1 ○×チェック",
+  "s": "Quartet I workbook answer key, p.27",
+  "q": "○ or ×? 夏に富士山に登る時も、暖かい服を持っていったほうがいい。",
+  "a": "○",
+  "w": [
+   "×"
+  ],
+  "e": "Workbook p.27 answer key.",
+  "tf": true
+ },
+ {
+  "t": "Quartet I L3 – Workbook: 読み物1 ○×チェック",
+  "s": "Quartet I workbook answer key, p.27",
+  "q": "○ or ×? 富士山にはトイレとゴミ箱がない。",
+  "a": "×",
+  "w": [
+   "○"
+  ],
+  "e": "Workbook p.27 answer key.",
+  "tf": true
+ },
+ {
+  "t": "Quartet I L3 – Workbook: 読み物 指示詞・問いかけ",
+  "s": "Quartet I workbook answer key, p.27",
+  "q": "【＿＿】ルート",
+  "a": "自分に合った",
+  "w": [
+   "トイレ、ゴミ箱",
+   "丈夫な登山靴",
+   "飲めるシステム"
+  ],
+  "e": "Workbook p.27 answer key."
+ },
+ {
+  "t": "Quartet I L3 – Workbook: 読み物 指示詞・問いかけ",
+  "s": "Quartet I workbook answer key, p.27",
+  "q": "➙ 答え 吉田ルートは 【＿＿】時間",
+  "a": "約6",
+  "w": [
+   "自分に合った",
+   "丈夫な登山靴",
+   "トイレ、ゴミ箱"
+  ],
+  "e": "Workbook p.27 answer key."
+ },
+ {
+  "t": "Quartet I L3 – Workbook: 読み物 指示詞・問いかけ",
+  "s": "Quartet I workbook answer key, p.27",
+  "q": "➙ 答え 【＿＿】が少ないことと がないこと",
+  "a": "トイレ、ゴミ箱",
+  "w": [
+   "自分に合った",
+   "飲めるシステム",
+   "トイレを見つけた"
+  ],
+  "e": "Workbook p.27 answer key."
+ },
+ {
+  "t": "Quartet I L3 – Workbook: 読み物1 内容質問",
+  "s": "Quartet I workbook answer key, p.28",
+  "q": "1.「外国からの登山客も多くなってきています」とありますが、それはどうしてですか。\n【＿＿】からです。",
+  "a": "2013 年に世界文化遺産に登録された",
+  "w": [
+   "7 月上旬から9 月上旬までです。",
+   "旅行会社の登山ツアーに参加すれ",
+   "山を汚さないようにすること"
+  ],
+  "e": "Workbook p.28 answer key. This one is open-ended in the workbook, so other answers using the same pattern can also be right — learn the pattern and this model sentence."
+ },
+ {
+  "t": "Quartet I L3 – Workbook: 読み物1 内容質問",
+  "s": "Quartet I workbook answer key, p.28",
+  "q": "2.登山バスに乗れるのはいつですか。\n【＿＿】",
+  "a": "7 月上旬から9 月上旬までです。",
+  "w": [
+   "旅行会社の登山ツアーに参加すれ",
+   "2013 年に世界文化遺産に登録された",
+   "山を汚さないようにすること"
+  ],
+  "e": "Workbook p.28 answer key. This one is open-ended in the workbook, so other answers using the same pattern can also be right — learn the pattern and this model sentence."
+ },
+ {
+  "t": "Quartet I L3 – Workbook: 読み物1 内容質問",
+  "s": "Quartet I workbook answer key, p.28",
+  "q": "3.吉田ルートで登って山頂で「ご来光」を見たい人は、一般的にどうしますか。\n【＿＿】",
+  "a": "1 日目は山頂に近い山小屋に泊まり、次の日の朝、山頂で日の出を見ます。",
+  "w": [
+   "決まった金額を払えば、決められた時間内に何種類ものお酒が好きなだけ",
+   "2013 年に世界文化遺産に登録された",
+   "何といっても最大の特徴は、居酒屋が交流の場になっていることだ"
+  ],
+  "e": "Workbook p.28 answer key. This one is open-ended in the workbook, so other answers using the same pattern can also be right — learn the pattern and this model sentence."
+ },
+ {
+  "t": "Quartet I L3 – Workbook: 読み物1 内容質問",
+  "s": "Quartet I workbook answer key, p.28",
+  "q": "4.「初めて登る人でも安心です」とありますが、どうすれば安心ですか。\n【＿＿】ば安心です。",
+  "a": "旅行会社の登山ツアーに参加すれ",
+  "w": [
+   "山を汚さないようにすること",
+   "7 月上旬から9 月上旬までです。",
+   "2013 年に世界文化遺産に登録された"
+  ],
+  "e": "Workbook p.28 answer key. This one is open-ended in the workbook, so other answers using the same pattern can also be right — learn the pattern and this model sentence."
+ },
+ {
+  "t": "Quartet I L3 – Workbook: 読み物1 内容質問",
+  "s": "Quartet I workbook answer key, p.28",
+  "q": "5.富士山に登る時には、①どんな靴が必要ですか。②それはどうしてですか。\n①【＿＿】が必要です。",
+  "a": "丈夫な登山靴",
+  "w": [
+   "トイレを見つけた",
+   "自分に合った",
+   "トイレ、ゴミ箱"
+  ],
+  "e": "Workbook p.28 answer key."
+ },
+ {
+  "t": "Quartet I L3 – Workbook: 読み物1 内容質問",
+  "s": "Quartet I workbook answer key, p.28",
+  "q": "②【＿＿】からです。",
+  "a": "山頂の近くは岩が多い",
+  "w": [
+   "トイレに行っておいた",
+   "トイレを見つけた",
+   "山を汚さないようにすること"
+  ],
+  "e": "Workbook p.28 answer key."
+ },
+ {
+  "t": "Quartet I L3 – Workbook: 読み物1 内容質問",
+  "s": "Quartet I workbook answer key, p.28",
+  "q": "②どこに行っておいたほうがいいのですか。\n①【＿＿】時を指します。",
+  "a": "トイレを見つけた",
+  "w": [
+   "トイレに行っておいた",
+   "山頂の近くは岩が多い",
+   "丈夫な登山靴"
+  ],
+  "e": "Workbook p.28 answer key."
+ },
+ {
+  "t": "Quartet I L3 – Workbook: 読み物1 内容質問",
+  "s": "Quartet I workbook answer key, p.28",
+  "q": "②【＿＿】ほうがいいです。",
+  "a": "トイレに行っておいた",
+  "w": [
+   "山頂の近くは岩が多い",
+   "トイレを見つけた",
+   "丈夫な登山靴"
+  ],
+  "e": "Workbook p.28 answer key."
+ },
+ {
+  "t": "Quartet I L3 – Workbook: 読み物1 内容質問",
+  "s": "Quartet I workbook answer key, p.28",
+  "q": "7.「登山客が守るべきルール」とは、どんなことですか。\n【＿＿】です。",
+  "a": "山を汚さないようにすること",
+  "w": [
+   "山頂の近くは岩が多い",
+   "旅行会社の登山ツアーに参加すれ",
+   "トイレに行っておいた"
+  ],
+  "e": "Workbook p.28 answer key. This one is open-ended in the workbook, so other answers using the same pattern can also be right — learn the pattern and this model sentence."
+ },
+ {
+  "t": "Quartet I L3 – Workbook: 読み物2 ○×チェック",
+  "s": "Quartet I workbook answer key, p.29",
+  "q": "○ or ×? 居酒屋では食事もお酒も楽しむことができる。",
+  "a": "○",
+  "w": [
+   "×"
+  ],
+  "e": "Workbook p.29 answer key.",
+  "tf": true
+ },
+ {
+  "t": "Quartet I L3 – Workbook: 読み物2 ○×チェック",
+  "s": "Quartet I workbook answer key, p.29",
+  "q": "○ or ×? 会社員はあまり居酒屋に行かないようだ。",
+  "a": "×",
+  "w": [
+   "○"
+  ],
+  "e": "Workbook p.29 answer key.",
+  "tf": true
+ },
+ {
+  "t": "Quartet I L3 – Workbook: 読み物2 ○×チェック",
+  "s": "Quartet I workbook answer key, p.29",
+  "q": "○ or ×? 居酒屋にはお酒に合う料理しかない。",
+  "a": "×",
+  "w": [
+   "○"
+  ],
+  "e": "Workbook p.29 answer key.",
+  "tf": true
+ },
+ {
+  "t": "Quartet I L3 – Workbook: 読み物2 ○×チェック",
+  "s": "Quartet I workbook answer key, p.29",
+  "q": "○ or ×? 飲み放題の料金を払えば、店が閉まるまでお酒が好きなだけ飲める。",
+  "a": "×",
+  "w": [
+   "○"
+  ],
+  "e": "Workbook p.29 answer key.",
+  "tf": true
+ },
+ {
+  "t": "Quartet I L3 – Workbook: 読み物2 ○×チェック",
+  "s": "Quartet I workbook answer key, p.29",
+  "q": "○ or ×? 多くの居酒屋にはグループで集まる時に便利な部屋がある。",
+  "a": "○",
+  "w": [
+   "×"
+  ],
+  "e": "Workbook p.29 answer key.",
+  "tf": true
+ },
+ {
+  "t": "Quartet I L3 – Workbook: 読み物2 ○×チェック",
+  "s": "Quartet I workbook answer key, p.29",
+  "q": "【＿＿】。",
+  "a": "料理もお酒も種類が多いことだ",
+  "w": [
+   "どの店にもたいてい個室がある",
+   "いろいろなお酒が注文できる",
+   "旅行会社の登山ツアーに参加すれ"
+  ],
+  "e": "Workbook p.29 answer key. This one is open-ended in the workbook, so other answers using the same pattern can also be right — learn the pattern and this model sentence."
+ },
+ {
+  "t": "Quartet I L3 – Workbook: 読み物2 ○×チェック",
+  "s": "Quartet I workbook answer key, p.29",
+  "q": "【＿＿】。",
+  "a": "二つめの特徴として考えられるのは、その安さだ",
+  "w": [
+   "料理もお酒も種類が多いことだ",
+   "何といっても最大の特徴は、居酒屋が交流の場になっていることだ",
+   "「飲み会」「打ち上げ」「忘年会」「新年会」など"
+  ],
+  "e": "Workbook p.29 answer key. This one is open-ended in the workbook, so other answers using the same pattern can also be right — learn the pattern and this model sentence."
+ },
+ {
+  "t": "Quartet I L3 – Workbook: 読み物2 ○×チェック",
+  "s": "Quartet I workbook answer key, p.29",
+  "q": "【＿＿】",
+  "a": "何といっても最大の特徴は、居酒屋が交流の場になっていることだ",
+  "w": [
+   "二つめの特徴として考えられるのは、その安さだ",
+   "料理も飲み物も安いため、注文する時に値段を気にしなくていい",
+   "「おつまみ」と呼ばれるお酒に合う料理がたくさんある"
+  ],
+  "e": "Workbook p.29 answer key. This one is open-ended in the workbook, so other answers using the same pattern can also be right — learn the pattern and this model sentence."
+ },
+ {
+  "t": "Quartet I L3 – Workbook: 読み物2 内容質問",
+  "s": "Quartet I workbook answer key, p.30",
+  "q": "①【＿＿】ことです。",
+  "a": "「おつまみ」と呼ばれるお酒に合う料理がたくさんある",
+  "w": [
+   "プロジェクトやイベントの後の飲み会 （パーティー）",
+   "「飲み会」「打ち上げ」「忘年会」「新年会」など",
+   "料理も飲み物も安いため、注文する時に値段を気にしなくていい"
+  ],
+  "e": "Workbook p.30 answer key. This one is open-ended in the workbook, so other answers using the same pattern can also be right — learn the pattern and this model sentence."
+ },
+ {
+  "t": "Quartet I L3 – Workbook: 読み物2 内容質問",
+  "s": "Quartet I workbook answer key, p.30",
+  "q": "②【＿＿】ことです。",
+  "a": "いろいろなお酒が注文できる",
+  "w": [
+   "どの店にもたいてい個室がある",
+   "山を汚さないようにすること",
+   "料理もお酒も種類が多いことだ"
+  ],
+  "e": "Workbook p.30 answer key. This one is open-ended in the workbook, so other answers using the same pattern can also be right — learn the pattern and this model sentence."
+ },
+ {
+  "t": "Quartet I L3 – Workbook: 読み物2 内容質問",
+  "s": "Quartet I workbook answer key, p.30",
+  "q": "ですか。\n【＿＿】からです。",
+  "a": "料理も飲み物も安いため、注文する時に値段を気にしなくていい",
+  "w": [
+   "プロジェクトやイベントの後の飲み会 （パーティー）",
+   "「おつまみ」と呼ばれるお酒に合う料理がたくさんある",
+   "「飲み会」「打ち上げ」「忘年会」「新年会」など"
+  ],
+  "e": "Workbook p.30 answer key. This one is open-ended in the workbook, so other answers using the same pattern can also be right — learn the pattern and this model sentence."
+ },
+ {
+  "t": "Quartet I L3 – Workbook: 読み物2 内容質問",
+  "s": "Quartet I workbook answer key, p.30",
+  "q": "4.「飲み放題」とは何ですか。\n【＿＿】",
+  "a": "決まった金額を払えば、決められた時間内に何種類ものお酒が好きなだけ",
+  "w": [
+   "料理も飲み物も安いため、注文する時に値段を気にしなくていい",
+   "「おつまみ」と呼ばれるお酒に合う料理がたくさんある",
+   "プロジェクトやイベントの後の飲み会 （パーティー）"
+  ],
+  "e": "Workbook p.30 answer key. This one is open-ended in the workbook, so other answers using the same pattern can also be right — learn the pattern and this model sentence."
+ },
+ {
+  "t": "Quartet I L3 – Workbook: 読み物2 内容質問",
+  "s": "Quartet I workbook answer key, p.30",
+  "q": "【＿＿】のことです。",
+  "a": "飲めるシステム",
+  "w": [
+   "トイレ、ゴミ箱",
+   "トイレを見つけた",
+   "丈夫な登山靴"
+  ],
+  "e": "Workbook p.30 answer key."
+ },
+ {
+  "t": "Quartet I L3 – Workbook: 読み物2 内容質問",
+  "s": "Quartet I workbook answer key, p.30",
+  "q": "5.どうして居酒屋はグループで集まるのに便利なのですか。\n【＿＿】からです。",
+  "a": "どの店にもたいてい個室がある",
+  "w": [
+   "いろいろなお酒が注文できる",
+   "料理もお酒も種類が多いことだ",
+   "山を汚さないようにすること"
+  ],
+  "e": "Workbook p.30 answer key. This one is open-ended in the workbook, so other answers using the same pattern can also be right — learn the pattern and this model sentence."
+ },
+ {
+  "t": "Quartet I L3 – Workbook: 読み物2 内容質問",
+  "s": "Quartet I workbook answer key, p.30",
+  "q": "6.「打ち上げ」とは何ですか。\n【＿＿】のことです。",
+  "a": "プロジェクトやイベントの後の飲み会 （パーティー）",
+  "w": [
+   "「おつまみ」と呼ばれるお酒に合う料理がたくさんある",
+   "「飲み会」「打ち上げ」「忘年会」「新年会」など",
+   "料理も飲み物も安いため、注文する時に値段を気にしなくていい"
+  ],
+  "e": "Workbook p.30 answer key. This one is open-ended in the workbook, so other answers using the same pattern can also be right — learn the pattern and this model sentence."
+ },
+ {
+  "t": "Quartet I L3 – Workbook: 読み物2 内容質問",
+  "s": "Quartet I workbook answer key, p.30",
+  "q": "7.「そういう集まり」とは何を指しますか。\n【＿＿】を指します。",
+  "a": "「飲み会」「打ち上げ」「忘年会」「新年会」など",
+  "w": [
+   "プロジェクトやイベントの後の飲み会 （パーティー）",
+   "「おつまみ」と呼ばれるお酒に合う料理がたくさんある",
+   "料理も飲み物も安いため、注文する時に値段を気にしなくていい"
+  ],
+  "e": "Workbook p.30 answer key. This one is open-ended in the workbook, so other answers using the same pattern can also be right — learn the pattern and this model sentence."
+ },
+ {
+  "t": "Quartet I L3 – Workbook: ～うちに",
+  "s": "Quartet I workbook answer key, p.31",
+  "q": "学生のうちに、【＿＿】ほうがいい。",
+  "a": "いろいろな経験をした",
+  "w": [
+   "がみんなゲームをする",
+   "雨が降らない",
+   "日本語の先生として働い"
+  ],
+  "e": "Workbook p.31 answer key."
+ },
+ {
+  "t": "Quartet I L3 – Workbook: ～うちに",
+  "s": "Quartet I workbook answer key, p.31",
+  "q": "かさを持っていないので、【＿＿】うちに帰りたいです。",
+  "a": "雨が降らない",
+  "w": [
+   "何と言っても",
+   "食べ物を切る",
+   "忘れない"
+  ],
+  "e": "Workbook p.31 answer key."
+ },
+ {
+  "t": "Quartet I L3 – Workbook: ～うちに",
+  "s": "Quartet I workbook answer key, p.31",
+  "q": "（4）大川: おいしそうですね。このスープ、上田さんが作ったんですか。\n上田: ええ。【＿＿】うちに、食べてください。",
+  "a": "温かい",
+  "w": [
+   "のため",
+   "忘れない",
+   "として"
+  ],
+  "e": "Workbook p.31 answer key."
+ },
+ {
+  "t": "Quartet I L3 – Workbook: ～うちに",
+  "s": "Quartet I workbook answer key, p.31",
+  "q": "（5）A : 留学説明会は来週の月曜日の3 時からだって。\nB :月曜日の3 時ね。【＿＿】うちにメモをしておこう。",
+  "a": "忘れない",
+  "w": [
+   "温かい",
+   "にとって",
+   "パソコン"
+  ],
+  "e": "Workbook p.31 answer key."
+ },
+ {
+  "t": "Quartet I L3 – Workbook: ～うちに",
+  "s": "Quartet I workbook answer key, p.31",
+  "q": "（6）A : もうすぐ休みが終わるね。新学期は忙しくなりそうだなあ……。\nB :そうだね。【＿＿】。",
+  "a": "今のうちにゆっくり休んでおこう",
+  "w": [
+   "いろいろな経験をした",
+   "お金持ちだからといって幸せだ",
+   "小さい子どもを家に残して出かける"
+  ],
+  "e": "Workbook p.31 answer key. This one is open-ended in the workbook, so other answers using the same pattern can also be right — learn the pattern and this model sentence."
+ },
+ {
+  "t": "Quartet I L3 – Workbook: Nにとって",
+  "s": "Quartet I workbook answer key, p.31",
+  "q": "大学生にとって一番便利なものは【＿＿】です。",
+  "a": "パソコン",
+  "w": [
+   "によって",
+   "にとって",
+   "忘れない"
+  ],
+  "e": "Workbook p.31 answer key."
+ },
+ {
+  "t": "Quartet I L3 – Workbook: Nにとって",
+  "s": "Quartet I workbook answer key, p.31",
+  "q": "（3）A : 留学生にとって難しいことはどんなことだと思いますか。どうしてですか。\nB :【＿＿】。",
+  "a": "留学生にとって難しいことは、日本人の友達を作ることです",
+  "w": [
+   "私にとって一番大切なことは、何でもチャレンジしてみることです",
+   "みんながその国の言葉ができるようになるとは、らない",
+   "親が社長だからといって （子どもも）社長になるとは限らない"
+  ],
+  "e": "Workbook p.31 answer key. This one is open-ended in the workbook, so other answers using the same pattern can also be right — learn the pattern and this model sentence."
+ },
+ {
+  "t": "Quartet I L3 – Workbook: Nにとって",
+  "s": "Quartet I workbook answer key, p.31",
+  "q": "【＿＿】からです。",
+  "a": "日本人と話すチャンスが少ない",
+  "w": [
+   "チャレンジすれば強くなれる",
+   "お金持ちだからといって幸せだ",
+   "がみんなアルバイトをしている"
+  ],
+  "e": "Workbook p.31 answer key. This one is open-ended in the workbook, so other answers using the same pattern can also be right — learn the pattern and this model sentence."
+ },
+ {
+  "t": "Quartet I L3 – Workbook: Nにとって",
+  "s": "Quartet I workbook answer key, p.31",
+  "q": "（4）A : あなたにとって一番大切なことは何ですか。どうしてですか。\nB :【＿＿】。",
+  "a": "私にとって一番大切なことは、何でもチャレンジしてみることです",
+  "w": [
+   "留学生にとって難しいことは、日本人の友達を作ることです",
+   "親が社長だからといって （子どもも）社長になるとは限らない",
+   "みんながその国の言葉ができるようになるとは、らない"
+  ],
+  "e": "Workbook p.31 answer key. This one is open-ended in the workbook, so other answers using the same pattern can also be right — learn the pattern and this model sentence."
+ },
+ {
+  "t": "Quartet I L3 – Workbook: Nにとって",
+  "s": "Quartet I workbook answer key, p.31",
+  "q": "【＿＿】からです。",
+  "a": "チャレンジすれば強くなれる",
+  "w": [
+   "日本人と話すチャンスが少ない",
+   "夜遅くに食べるべきではない",
+   "もっと税金を安くす （る）"
+  ],
+  "e": "Workbook p.31 answer key. This one is open-ended in the workbook, so other answers using the same pattern can also be right — learn the pattern and this model sentence."
+ },
+ {
+  "t": "Quartet I L3 – Workbook: Nとして",
+  "s": "Quartet I workbook answer key, p.32",
+  "q": "（1）子ども: この新聞紙、集めた後どうなるの？\n父 :リサイクルされて、【＿＿】として使われるんだよ。",
+  "a": "トイレットペーパー",
+  "w": [
+   "長い歴史がある",
+   "日本語の先生として働い",
+   "毎日勉強す （る）"
+  ],
+  "e": "Workbook p.32 answer key."
+ },
+ {
+  "t": "Quartet I L3 – Workbook: Nとして",
+  "s": "Quartet I workbook answer key, p.32",
+  "q": "（2）A : 山田さんは今、ベトナムにいるそうですね。何をしているんですか。\nB :【＿＿】ているそうですよ。（山田さん＝日本語の先生）",
+  "a": "日本語の先生として働い",
+  "w": [
+   "トイレットペーパー",
+   "日本一観光客が多い町として",
+   "長い歴史がある"
+  ],
+  "e": "Workbook p.32 answer key. This one is open-ended in the workbook, so other answers using the same pattern can also be right — learn the pattern and this model sentence."
+ },
+ {
+  "t": "Quartet I L3 – Workbook: Nとして",
+  "s": "Quartet I workbook answer key, p.32",
+  "q": "京都は【＿＿】町として有名です。",
+  "a": "長い歴史がある",
+  "w": [
+   "トイレットペーパー",
+   "あきらめないで",
+   "食べ物を切る"
+  ],
+  "e": "Workbook p.32 answer key."
+ },
+ {
+  "t": "Quartet I L3 – Workbook: Nとして",
+  "s": "Quartet I workbook answer key, p.32",
+  "q": "私の【 国 ・ 町 】は【＿＿】知られています。",
+  "a": "日本一観光客が多い町として",
+  "w": [
+   "日本語の先生として働い",
+   "もっと税金を安くす （る）",
+   "お金持ちだからといって幸せだ"
+  ],
+  "e": "Workbook p.32 answer key. This one is open-ended in the workbook, so other answers using the same pattern can also be right — learn the pattern and this model sentence."
+ },
+ {
+  "t": "Quartet I L3 – Workbook: ～べきだ／べきではない",
+  "s": "Quartet I workbook answer key, p.32",
+  "q": "政治家は【＿＿】べきだ。",
+  "a": "もっと税金を安くす （る）",
+  "w": [
+   "夜遅くに食べるべきではない",
+   "隣の人と授業に関係ないことを話す",
+   "小さい子どもを家に残して出かける"
+  ],
+  "e": "Workbook p.32 answer key. This one is open-ended in the workbook, so other answers using the same pattern can also be right — learn the pattern and this model sentence."
+ },
+ {
+  "t": "Quartet I L3 – Workbook: ～べきだ／べきではない",
+  "s": "Quartet I workbook answer key, p.32",
+  "q": "授業中は【＿＿】べきではない。",
+  "a": "隣の人と授業に関係ないことを話す",
+  "w": [
+   "小さい子どもを家に残して出かける",
+   "小さい子どもだけで家にいるのはあぶない",
+   "夜遅くに食べるべきではない"
+  ],
+  "e": "Workbook p.32 answer key. This one is open-ended in the workbook, so other answers using the same pattern can also be right — learn the pattern and this model sentence."
+ },
+ {
+  "t": "Quartet I L3 – Workbook: ～べきだ／べきではない",
+  "s": "Quartet I workbook answer key, p.32",
+  "q": "【 子ども ・ 親 】は【＿＿】べきではないと思う。",
+  "a": "小さい子どもを家に残して出かける",
+  "w": [
+   "隣の人と授業に関係ないことを話す",
+   "夜遅くに食べるべきではない",
+   "小さい子どもだけで家にいるのはあぶない"
+  ],
+  "e": "Workbook p.32 answer key. This one is open-ended in the workbook, so other answers using the same pattern can also be right — learn the pattern and this model sentence."
+ },
+ {
+  "t": "Quartet I L3 – Workbook: ～べきだ／べきではない",
+  "s": "Quartet I workbook answer key, p.32",
+  "q": "【＿＿】からだ。",
+  "a": "小さい子どもだけで家にいるのはあぶない",
+  "w": [
+   "いろいろな経験をしておくべきだと思います",
+   "小さい子どもを家に残して出かける",
+   "隣の人と授業に関係ないことを話す"
+  ],
+  "e": "Workbook p.32 answer key. This one is open-ended in the workbook, so other answers using the same pattern can also be right — learn the pattern and this model sentence."
+ },
+ {
+  "t": "Quartet I L3 – Workbook: ～べきだ／べきではない",
+  "s": "Quartet I workbook answer key, p.32",
+  "q": "健康のためには、【＿＿】。",
+  "a": "夜遅くに食べるべきではない",
+  "w": [
+   "もっと税金を安くす （る）",
+   "小さい子どもを家に残して出かける",
+   "隣の人と授業に関係ないことを話す"
+  ],
+  "e": "Workbook p.32 answer key. This one is open-ended in the workbook, so other answers using the same pattern can also be right — learn the pattern and this model sentence."
+ },
+ {
+  "t": "Quartet I L3 – Workbook: ～べきだ／べきではない",
+  "s": "Quartet I workbook answer key, p.32",
+  "q": "（5）A : 田中さんに借りた本を少し汚しちゃったんだけど、\n【＿＿】新しいのを買ってべきかな。",
+  "a": "返す",
+  "w": [
+   "のに",
+   "笑わ",
+   "のため"
+  ],
+  "e": "Workbook p.32 answer key."
+ },
+ {
+  "t": "Quartet I L3 – Workbook: ～べきだ／べきではない",
+  "s": "Quartet I workbook answer key, p.32",
+  "q": "（6）A : 若いうちに、何をしておいたほうがいいと思いますか。\nB :【＿＿】。",
+  "a": "いろいろな経験をしておくべきだと思います",
+  "w": [
+   "小さい子どもだけで家にいるのはあぶない",
+   "小さい子どもを家に残して出かける",
+   "隣の人と授業に関係ないことを話す"
+  ],
+  "e": "Workbook p.32 answer key. This one is open-ended in the workbook, so other answers using the same pattern can also be right — learn the pattern and this model sentence."
+ },
+ {
+  "t": "Quartet I L3 – Workbook: ～からといって",
+  "s": "Quartet I workbook answer key, p.33",
+  "q": "（1）A : 来週、国の友達が日本に来るんだ。授業をサボって一緒に遊びに行きたいなあ。\nB :【＿＿】からといって、授業をサボってはいけないよ！",
+  "a": "国の友達が来る",
+  "w": [
+   "あきらめないで",
+   "雨が降らない",
+   "長い歴史がある"
+  ],
+  "e": "Workbook p.33 answer key."
+ },
+ {
+  "t": "Quartet I L3 – Workbook: ～からといって",
+  "s": "Quartet I workbook answer key, p.33",
+  "q": "「かわいい」と間違えたらしいよ。あっははははは。あー、おもしろい。\nB :【＿＿】おもしろいからといって、人の間違いをないほうがいいよ。",
+  "a": "笑わ",
+  "w": [
+   "返す",
+   "のに",
+   "1"
+  ],
+  "e": "Workbook p.33 answer key."
+ },
+ {
+  "t": "Quartet I L3 – Workbook: ～からといって",
+  "s": "Quartet I workbook answer key, p.33",
+  "q": "（3）A : 天気予報で今日は晴れだって言ってたのに、雨が降ってきた……。\nB :【＿＿】からといって",
+  "a": "天気予報で晴れだと言っていた",
+  "w": [
+   "いい会社に入れるとは限らない",
+   "お金持ちだからといって幸せだ",
+   "がみんなアルバイトをしている"
+  ],
+  "e": "Workbook p.33 answer key. This one is open-ended in the workbook, so other answers using the same pattern can also be right — learn the pattern and this model sentence."
+ },
+ {
+  "t": "Quartet I L3 – Workbook: ～からといって",
+  "s": "Quartet I workbook answer key, p.33",
+  "q": "【＿＿】とは限らないんだね。",
+  "a": "雨が降らない",
+  "w": [
+   "国の友達が来る",
+   "あきらめないで",
+   "食べ物を切る"
+  ],
+  "e": "Workbook p.33 answer key."
+ },
+ {
+  "t": "Quartet I L3 – Workbook: ～からといって",
+  "s": "Quartet I workbook answer key, p.33",
+  "q": "失敗したからといって【＿＿】ください。",
+  "a": "あきらめないで",
+  "w": [
+   "国の友達が来る",
+   "雨が降らない",
+   "長い歴史がある"
+  ],
+  "e": "Workbook p.33 answer key."
+ },
+ {
+  "t": "Quartet I L3 – Workbook: ～からといって",
+  "s": "Quartet I workbook answer key, p.33",
+  "q": "いい大学を卒業したからといって、【＿＿】。",
+  "a": "いい会社に入れるとは限らない",
+  "w": [
+   "お金持ちだからといって幸せだ",
+   "天気予報で晴れだと言っていた",
+   "日本人と話すチャンスが少ない"
+  ],
+  "e": "Workbook p.33 answer key. This one is open-ended in the workbook, so other answers using the same pattern can also be right — learn the pattern and this model sentence."
+ },
+ {
+  "t": "Quartet I L3 – Workbook: ～からといって",
+  "s": "Quartet I workbook answer key, p.33",
+  "q": "【＿＿】とは限らない。",
+  "a": "お金持ちだからといって幸せだ",
+  "w": [
+   "天気予報で晴れだと言っていた",
+   "いい会社に入れるとは限らない",
+   "日本人と話すチャンスが少ない"
+  ],
+  "e": "Workbook p.33 answer key. This one is open-ended in the workbook, so other answers using the same pattern can also be right — learn the pattern and this model sentence."
+ },
+ {
+  "t": "Quartet I L3 – Workbook: ～とは限らない",
+  "s": "Quartet I workbook answer key, p.33",
+  "q": "B : アルバイトをしている人は多いですが、必ずしも\n日本の大学生【＿＿】とは限りませんよ。",
+  "a": "がみんなアルバイトをしている",
+  "w": [
+   "がみんな外国に行くのが好きだとは",
+   "天気予報で晴れだと言っていた",
+   "お金持ちだからといって幸せだ"
+  ],
+  "e": "Workbook p.33 answer key. This one is open-ended in the workbook, so other answers using the same pattern can also be right — learn the pattern and this model sentence."
+ },
+ {
+  "t": "Quartet I L3 – Workbook: ～とは限らない",
+  "s": "Quartet I workbook answer key, p.33",
+  "q": "すか。\nB :いいえ、日本人【＿＿】限りませんよ。",
+  "a": "がみんな外国に行くのが好きだとは",
+  "w": [
+   "がみんなアルバイトをしている",
+   "小さい子どもを家に残して出かける",
+   "子どもの時、母にもらった指輪です"
+  ],
+  "e": "Workbook p.33 answer key. This one is open-ended in the workbook, so other answers using the same pattern can also be right — learn the pattern and this model sentence."
+ },
+ {
+  "t": "Quartet I L3 – Workbook: ～とは限らない",
+  "s": "Quartet I workbook answer key, p.33",
+  "q": "（3）A : グエンさんの親は社長らしいよ。グエンさんも将来社長になるのかな？\nB :【＿＿】よ。",
+  "a": "親が社長だからといって （子どもも）社長になるとは限らない",
+  "w": [
+   "私にとって一番大切なことは、何でもチャレンジしてみることです",
+   "留学生にとって難しいことは、日本人の友達を作ることです",
+   "がみんな外国に行くのが好きだとは"
+  ],
+  "e": "Workbook p.33 answer key. This one is open-ended in the workbook, so other answers using the same pattern can also be right — learn the pattern and this model sentence."
+ },
+ {
+  "t": "Quartet I L3 – Workbook: Mixed practice (B/C pages)",
+  "s": "Quartet I workbook answer key, p.34",
+  "q": "若いからといって、【＿＿】とは限りません。",
+  "a": "健康だ",
+  "w": [
+   "のため",
+   "として",
+   "温かい"
+  ],
+  "e": "Workbook p.34 answer key."
+ },
+ {
+  "t": "Quartet I L3 – Workbook: Mixed practice (B/C pages)",
+  "s": "Quartet I workbook answer key, p.34",
+  "q": "頭がよくても【＿＿】限らない。",
+  "a": "仕事ができるとは",
+  "w": [
+   "あきらめないで",
+   "毎日勉強す （る）",
+   "国の友達が来る"
+  ],
+  "e": "Workbook p.34 answer key."
+ },
+ {
+  "t": "Quartet I L3 – Workbook: ～のに",
+  "s": "Quartet I workbook answer key, p.34",
+  "q": "インターネットは【＿＿】のに便利だ。",
+  "a": "わからない言葉を調べる",
+  "w": [
+   "このアプリ、単語を覚える",
+   "図書館、大きな声で話す",
+   "外国語を勉強す （る）"
+  ],
+  "e": "Workbook p.34 answer key. This one is open-ended in the workbook, so other answers using the same pattern can also be right — learn the pattern and this model sentence."
+ },
+ {
+  "t": "Quartet I L3 – Workbook: ～のに",
+  "s": "Quartet I workbook answer key, p.34",
+  "q": "【＿＿】はのに役に立つ。",
+  "a": "このアプリ、単語を覚える",
+  "w": [
+   "わからない言葉を調べる",
+   "元気な、旅行に連れていっ",
+   "図書館、大きな声で話す"
+  ],
+  "e": "Workbook p.34 answer key. This one is open-ended in the workbook, so other answers using the same pattern can also be right — learn the pattern and this model sentence."
+ },
+ {
+  "t": "Quartet I L3 – Workbook: ～のに",
+  "s": "Quartet I workbook answer key, p.34",
+  "q": "A :【＿＿】のに、たいていどのぐらいかかりますか。",
+  "a": "宿題をする",
+  "w": [
+   "食べ物を切る",
+   "授業を休む",
+   "何と言っても"
+  ],
+  "e": "Workbook p.34 answer key."
+ },
+ {
+  "t": "Quartet I L3 – Workbook: ～のに",
+  "s": "Quartet I workbook answer key, p.34",
+  "q": "B :【＿＿】【 分 ・ 時間 】ぐらいです。",
+  "a": "1",
+  "w": [
+   "笑わ",
+   "返す",
+   "のに"
+  ],
+  "e": "Workbook p.34 answer key."
+ },
+ {
+  "t": "Quartet I L3 – Workbook: ～のに",
+  "s": "Quartet I workbook answer key, p.34",
+  "q": "A :【＿＿】クイズです。これは道具 です。この道具はのに",
+  "a": "食べ物を切る",
+  "w": [
+   "宿題をする",
+   "漢字が得意だ",
+   "何と言っても"
+  ],
+  "e": "Workbook p.34 answer key."
+ },
+ {
+  "t": "Quartet I L3 – Workbook: Mixed practice (B/C pages)",
+  "s": "Quartet I workbook answer key, p.35",
+  "q": "1.の言葉を使って、文を完成させなさい。同じ言葉は一度しか使えません。\n相談できる友達は、若い人【＿＿】大切なものだ。",
+  "a": "にとって",
+  "w": [
+   "によって",
+   "のため",
+   "として"
+  ],
+  "e": "Workbook p.35 answer key."
+ },
+ {
+  "t": "Quartet I L3 – Workbook: Mixed practice (B/C pages)",
+  "s": "Quartet I workbook answer key, p.35",
+  "q": "私の町で有名な食べ物は【＿＿】うどんです。",
+  "a": "何と言っても",
+  "w": [
+   "にとって",
+   "によって",
+   "漢字が得意だ"
+  ],
+  "e": "Workbook p.35 answer key."
+ },
+ {
+  "t": "Quartet I L3 – Workbook: Mixed practice (B/C pages)",
+  "s": "Quartet I workbook answer key, p.35",
+  "q": "私は旅行者【＿＿】日本に来たので、働くことができません。",
+  "a": "として",
+  "w": [
+   "のため",
+   "のに",
+   "によって"
+  ],
+  "e": "Workbook p.35 answer key."
+ },
+ {
+  "t": "Quartet I L3 – Workbook: Mixed practice (B/C pages)",
+  "s": "Quartet I workbook answer key, p.35",
+  "q": "このIC カードは、日本全国の電車に乗る【＿＿】使えます。",
+  "a": "のに",
+  "w": [
+   "返す",
+   "笑わ",
+   "として"
+  ],
+  "e": "Workbook p.35 answer key."
+ },
+ {
+  "t": "Quartet I L3 – Workbook: Mixed practice (B/C pages)",
+  "s": "Quartet I workbook answer key, p.35",
+  "q": "先生【＿＿】、 教え方が違う。",
+  "a": "によって",
+  "w": [
+   "にとって",
+   "として",
+   "のため"
+  ],
+  "e": "Workbook p.35 answer key."
+ },
+ {
+  "t": "Quartet I L3 – Workbook: Mixed practice (B/C pages)",
+  "s": "Quartet I workbook answer key, p.35",
+  "q": "病気【＿＿】、1 カ月仕事を休むことになった。",
+  "a": "のため",
+  "w": [
+   "として",
+   "によって",
+   "のに"
+  ],
+  "e": "Workbook p.35 answer key."
+ },
+ {
+  "t": "Quartet I L3 – Workbook: Mixed practice (B/C pages)",
+  "s": "Quartet I workbook answer key, p.35",
+  "q": "○ or ×? 暑さのためにダム の水が少なくなっている。",
+  "a": "○",
+  "w": [
+   "×"
+  ],
+  "e": "Workbook p.35 answer key.",
+  "tf": true
+ },
+ {
+  "t": "Quartet I L3 – Workbook: Mixed practice (B/C pages)",
+  "s": "Quartet I workbook answer key, p.35",
+  "q": "○ or ×? 東京は地下鉄が多いために車がなくても不便ではない。",
+  "a": "○",
+  "w": [
+   "×"
+  ],
+  "e": "Workbook p.35 answer key.",
+  "tf": true
+ },
+ {
+  "t": "Quartet I L3 – Workbook: Mixed practice (B/C pages)",
+  "s": "Quartet I workbook answer key, p.35",
+  "q": "○ or ×? 朝、時計のアラームが鳴らなかったために遅刻してしまった。",
+  "a": "○",
+  "w": [
+   "×"
+  ],
+  "e": "Workbook p.35 answer key.",
+  "tf": true
+ },
+ {
+  "t": "Quartet I L3 – Workbook: Mixed practice (B/C pages)",
+  "s": "Quartet I workbook answer key, p.36",
+  "q": "（1）A : 日本の子どもはみんなゲームをしますか。\nB :いいえ、必ずしも日本の子ども【＿＿】とは限りません。",
+  "a": "がみんなゲームをする",
+  "w": [
+   "外国語を勉強す （る）",
+   "図書館、大きな声で話す",
+   "毎日勉強す （る）"
+  ],
+  "e": "Workbook p.36 answer key."
+ },
+ {
+  "t": "Quartet I L3 – Workbook: Mixed practice (B/C pages)",
+  "s": "Quartet I workbook answer key, p.36",
+  "q": "（2）A : 外国に住めば、みんなその国の言葉ができるようになると思いますか。\n【＿＿】",
+  "a": "（外国に住んでも／住んだからといって）",
+  "w": [
+   "子どもの時、母にもらった指輪です",
+   "みんながその国の言葉ができるようになるとは、らない",
+   "元気な、旅行に連れていっ"
+  ],
+  "e": "Workbook p.36 answer key. This one is open-ended in the workbook, so other answers using the same pattern can also be right — learn the pattern and this model sentence."
+ },
+ {
+  "t": "Quartet I L3 – Workbook: Mixed practice (B/C pages)",
+  "s": "Quartet I workbook answer key, p.36",
+  "q": "B :いいえ、【＿＿】限",
+  "a": "みんながその国の言葉ができるようになるとは、らない",
+  "w": [
+   "（外国に住んでも／住んだからといって）",
+   "子どもの時、母にもらった指輪です",
+   "私にとって一番大切なことは、何でもチャレンジしてみることです"
+  ],
+  "e": "Workbook p.36 answer key. This one is open-ended in the workbook, so other answers using the same pattern can also be right — learn the pattern and this model sentence."
+ },
+ {
+  "t": "Quartet I L3 – Workbook: Mixed practice (B/C pages)",
+  "s": "Quartet I workbook answer key, p.36",
+  "q": "子どものうちに、【＿＿】べきだ。",
+  "a": "外国語を勉強す （る）",
+  "w": [
+   "図書館、大きな声で話す",
+   "がみんなゲームをする",
+   "元気な、旅行に連れていっ"
+  ],
+  "e": "Workbook p.36 answer key. This one is open-ended in the workbook, so other answers using the same pattern can also be right — learn the pattern and this model sentence."
+ },
+ {
+  "t": "Quartet I L3 – Workbook: Mixed practice (B/C pages)",
+  "s": "Quartet I workbook answer key, p.36",
+  "q": "両親が【＿＿】うちに、てあげたいです。",
+  "a": "元気な、旅行に連れていっ",
+  "w": [
+   "図書館、大きな声で話す",
+   "がみんなゲームをする",
+   "外国語を勉強す （る）"
+  ],
+  "e": "Workbook p.36 answer key. This one is open-ended in the workbook, so other answers using the same pattern can also be right — learn the pattern and this model sentence."
+ },
+ {
+  "t": "Quartet I L3 – Workbook: Mixed practice (B/C pages)",
+  "s": "Quartet I workbook answer key, p.36",
+  "q": "日本語が上手になりたかったら、【＿＿】べきだ。",
+  "a": "毎日勉強す （る）",
+  "w": [
+   "がみんなゲームをする",
+   "外国語を勉強す （る）",
+   "図書館、大きな声で話す"
+  ],
+  "e": "Workbook p.36 answer key."
+ },
+ {
+  "t": "Quartet I L3 – Workbook: Mixed practice (B/C pages)",
+  "s": "Quartet I workbook answer key, p.36",
+  "q": "【＿＿】ではべきではない。",
+  "a": "図書館、大きな声で話す",
+  "w": [
+   "外国語を勉強す （る）",
+   "がみんなゲームをする",
+   "元気な、旅行に連れていっ"
+  ],
+  "e": "Workbook p.36 answer key. This one is open-ended in the workbook, so other answers using the same pattern can also be right — learn the pattern and this model sentence."
+ },
+ {
+  "t": "Quartet I L3 – Workbook: Mixed practice (B/C pages)",
+  "s": "Quartet I workbook answer key, p.36",
+  "q": "私にとって大切なものは、【＿＿】。",
+  "a": "子どもの時、母にもらった指輪です",
+  "w": [
+   "（外国に住んでも／住んだからといって）",
+   "元気な、旅行に連れていっ",
+   "がみんな外国に行くのが好きだとは"
+  ],
+  "e": "Workbook p.36 answer key. This one is open-ended in the workbook, so other answers using the same pattern can also be right — learn the pattern and this model sentence."
+ },
+ {
+  "t": "Quartet I L3 – Workbook: Mixed practice (B/C pages)",
+  "s": "Quartet I workbook answer key, p.36",
+  "q": "試験がないからといって、【＿＿】べきではない。",
+  "a": "授業を休む",
+  "w": [
+   "漢字が得意だ",
+   "宿題をする",
+   "によって"
+  ],
+  "e": "Workbook p.36 answer key."
+ },
+ {
+  "t": "Quartet I L3 – Workbook: Mixed practice (B/C pages)",
+  "s": "Quartet I workbook answer key, p.36",
+  "q": "日本人だからといって、【＿＿】とは限らない。",
+  "a": "漢字が得意だ",
+  "w": [
+   "授業を休む",
+   "雨が降らない",
+   "何と言っても"
+  ],
+  "e": "Workbook p.36 answer key."
+ }
+]

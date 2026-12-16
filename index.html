@@ -309,6 +309,8 @@ const TRACKS = [
    learn:["notes","reading","writing"],
    slots:[
      {key:"jf-l3",   name:"L3 grammar", mark:"3", f:qg("Quartet I L3")},
+     {key:"jf-wb",   name:"Workbook (L3)", mark:"ワ", f:q => q.L === "Quartet I L3" && /^Workbook/.test(q.T || "")},
+     {key:"jf-wb12", name:"Workbook (L1–2)", mark:"ワ", f:q => /^Quartet I L[12]$/.test(q.L) && /^Workbook/.test(q.T || "")},
      {key:"jf-past", name:"Past-test mistakes", mark:"✎", f:isL("Quartet I Exam Review")},
      {key:"jf-keigo",name:"Keigo & brush-up", mark:"敬", f:isL("Quartet I Grammar Check")},
      {key:"jf-l12",  name:"L1–2 grammar", mark:"12", f:q => qg("Quartet I L1")(q) || qg("Quartet I L2")(q)},
@@ -318,13 +320,13 @@ const TRACKS = [
      {name:"Quartet L1", n:4, f:qg("Quartet I L1")},
      {name:"Quartet L2", n:4, f:qg("Quartet I L2")},
      {name:"Keigo & brush-up grammar", n:4, f:q => q.L === "Quartet I Grammar Check" || /Special keigo/.test(q.t)},
-     {name:"Quartet L3", n:4, f:qg("Quartet I L3")},
+     {name:"Quartet L3 + workbook", n:4, f:qg("Quartet I L3")},
      {name:"Final boss: past-test mistakes", n:5, f:isL("Quartet I Exam Review")},
    ],
-   examDesc:"Mostly Quartet L3 grammar, plus your past chapter-test mistakes, keigo and L1–2. Do the reading and listening scripts in Learn too.",
+   examDesc:"Mostly Quartet L3 (textbook + workbook answer key), plus your past chapter-test mistakes, keigo and L1–2 workbook. Do the reading and listening scripts in Learn too.",
    examParts:[
-     {f:qg("Quartet I L3"), n:10}, {f:isL("Quartet I Exam Review"), n:8}, {f:isL("Quartet I Grammar Check"), n:5},
-     {f:q => qg("Quartet I L1")(q) || qg("Quartet I L2")(q), n:5},
+     {f:q => qg("Quartet I L3")(q) && !/^Workbook/.test(q.T || ""), n:5}, {f:q => q.L === "Quartet I L3" && /^Workbook/.test(q.T || ""), n:6}, {f:isL("Quartet I Exam Review"), n:7}, {f:isL("Quartet I Grammar Check"), n:5},
+     {f:q => qg("Quartet I L1")(q) || qg("Quartet I L2")(q), n:5}, {f:q => /^Quartet I L[12]$/.test(q.L) && /^Workbook/.test(q.T || ""), n:2},
      {f:q => /^Quartet I L[123]$/.test(q.L) && q.k !== "grammar", n:2},
    ]},
   {key:"japanese", bank:"japanese", name:"Japanese", tag:"General review", short:"日本語",
@@ -467,7 +469,7 @@ const hasJa = s => /[぀-ヿ一-龯]/.test(s);
 const ja = s => hasJa(s) ? 'lang="ja"' : '';
 function topicBefore(q){
   if (q.k === "kana") return "Katakana";
-  if (q.k) return `${q.L} · ${({grammar:"Grammar", kanji:"Kanji", vocab:"Vocabulary"})[q.k]}`;
+  if (q.k) return `${q.L} · ${/^Workbook/.test(q.T || "") ? "Workbook" : ({grammar:"Grammar", kanji:"Kanji", vocab:"Vocabulary"})[q.k]}`;
   return q.L || q.t;
 }
 function questionCard(q, {stepsHtml="", mode, onDone, answered=null, salt="", quiet=false, hard=false}){
@@ -834,6 +836,7 @@ const typeable = q => q.a.length <= 24 && !/[;:]/.test(q.a);
 
 // ---------- hard mode: 6 choices ----------
 function hardChoices(q, salt){
+  if (q.tf || q.w.length < 3) return choicesFor(q, salt);
   const c = C(), base = new Set([q.a, ...q.w].map(norm));
   let cands = all(c).filter(o => o.L === q.L && o.id !== q.id && (!q.k || o.k === q.k) && !base.has(norm(o.a)) && o.T !== q.T);
   if (cands.length < 2) cands = all(c).filter(o => o.L === q.L && o.id !== q.id && !base.has(norm(o.a)));
