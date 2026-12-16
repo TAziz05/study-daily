@@ -7,7 +7,7 @@
 <meta name="theme-color" content="#f6f1e7">
 <link rel="icon" type="image/png" href="favicon.png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
-<meta name="description" content="Study tool for Japanese and Data Visualization: daily sets, flashcards, notes, readings, 作文 practice, Finals Runs and practice exams.">
+<meta name="description" content="Study tool for Japanese and Data Visualization: daily sets, flashcards, notes, readings, 作文 practice, Finals Runs, practice exams and timed full-length mock finals.">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Study Daily">
 <meta property="og:description" content="Pick a class, answer a few questions a day, and run the Finals Run.">
@@ -175,6 +175,12 @@ code{background:var(--surface-2);padding:1px 5px;border-radius:5px;font-size:.92
 .flash{min-height:260px;display:flex;flex-direction:column}
 .flash .back{border-top:1px dashed var(--line);margin-top:10px;padding-top:12px}
 .flash .ans{font-family:Fraunces,"Noto Sans JP",Georgia,serif;font-size:22px;font-weight:600;color:var(--good)}
+.mknav{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
+.mknav button{min-width:34px;height:32px;padding:0 8px;border-radius:8px;border:1.5px solid var(--line);background:var(--surface);color:var(--ink);font:inherit;font-size:13px;cursor:pointer}
+.mknav button.some{border-color:var(--c)} .mknav button.full{background:var(--c);border-color:var(--c);color:#fff} .mknav button.cur{outline:2px solid var(--ink);outline-offset:1px}
+.mktime{font:600 18px ui-monospace,Menlo,monospace;padding:4px 10px;border-radius:8px;background:var(--surface-2)} .mktime.low{color:var(--bad)}
+.mkbox{border:1.5px solid var(--line);border-radius:8px;padding:8px 12px;margin:6px 0 10px;font-size:16px}
+.btn.sel,.choice.sel{border-color:var(--c)!important;background:color-mix(in srgb,var(--c) 14%,var(--surface))!important}
 .passage{white-space:pre-wrap;font-size:17px;line-height:1.9;background:var(--surface-2);border-radius:12px;padding:14px 16px;margin:10px 0}
 .rq{border-top:1px solid var(--line);padding:12px 0}
 .rq .row .btn{min-width:56px}
@@ -259,6 +265,7 @@ code{background:var(--surface-2);padding:1px 5px;border-radius:5px;font-size:.92
 <script src="notes.js"></script>
 <script src="drills.js"></script>
 <script src="tutorial.js"></script>
+<script src="mock.js"></script>
 <script>
 (() => {
 "use strict";
@@ -353,7 +360,7 @@ const STORE_KEY = "studyDaily.v1";
 const REVIEW_STEPS = [1, 3, 7, 16];
 
 // ---------- storage ----------
-function blank(){ return {days:{}, log:{}, review:{}, theme:null, cls:null, qs:{}, runs:{}, badges:{}, exams:{}, essays:{}, reads:{}, drills:{}}; }
+function blank(){ return {days:{}, log:{}, review:{}, theme:null, cls:null, qs:{}, runs:{}, badges:{}, exams:{}, mocks:{}, mock:null, essays:{}, reads:{}, drills:{}}; }
 function load(){ try { return Object.assign(blank(), JSON.parse(localStorage.getItem(STORE_KEY)) || {}); } catch(e){ return blank(); } }
 let state = load();
 function save(){ try { localStorage.setItem(STORE_KEY, JSON.stringify(state)); } catch(e){} }
@@ -1139,13 +1146,20 @@ function endExam(){
   $("#eBack").onclick = renderRun; $("#eAgain").onclick = () => startExam(c);
 }
 function renderRun(){
+  if (state.mock && state.mock.c === state.cls) return renderMock();
   if (run && run.c === state.cls) return renderRunQ();
   if (exam && exam.c === state.cls) return renderExamQ();
   run = null; exam = null;
   const c = C(), R = state.runs[c.key] || {n:0, wins:0, best:0}, E = state.exams[c.key] || [];
   const last = E[E.length-1], best = E.reduce((m,e)=>Math.max(m, Math.round(100*e.got/e.n)), 0);
-  view.innerHTML = `${c.examParts ? `<div class="card modecard" style="--c:var(--${c.bank})">
-      <div class="subj"><span class="dot"></span>Practice exam</div>
+  const MI = mockFor(c), MH = state.mocks[c.key] || [], ML = MH[MH.length - 1];
+  view.innerHTML = `${MI ? `<div class="card modecard" style="--c:var(--${c.bank})">
+      <div class="subj"><span class="dot"></span>Mock final · full length</div>
+      <h3>${MI.mins} minutes, timed, new questions every time</h3>
+      <p class="muted" style="margin:0">${esc(MI.desc)}</p>
+      <p class="small muted">${MH.length ? `${MH.length} taken · last ${ML.got}/${ML.n} (${Math.round(100 * ML.got / ML.n)}%)` : "Not taken yet."} Your answers save as you go, so you can leave and come back — the clock keeps running.</p>
+      <div class="actions"><button class="btn" id="goMock">Start mock final</button></div></div>` : ""}${c.examParts ? `<div class="card modecard" style="--c:var(--${c.bank})">
+      <div class="subj"><span class="dot"></span>Quick practice exam</div>
       <h3>30 questions shaped like the final</h3>
       <p class="muted" style="margin:0">${esc(c.examDesc)} No feedback until the end, then a score by lesson and every miss explained.</p>
       <p class="small muted">${E.length ? `${E.length} taken · last ${last.got}/${last.n} · best ${best}%` : "Not taken yet."}</p>
@@ -1158,6 +1172,240 @@ function renderRun(){
       <div class="actions"><button class="btn" id="goRunStart">Start run</button></div></div>`;
   $("#goRunStart").onclick = () => startRun(c);
   const ge = $("#goExam"); ge && (ge.onclick = () => startExam(c));
+  const gm = $("#goMock"); gm && (gm.onclick = () => startMock(c));
+}
+
+// ---------- mock final (full-length, timed, randomized) ----------
+const MOCK_INFO = {
+  dataviz: {mins:120, title:"Mock final · Data Visualization", desc:"Full length: about 1.5× the midterm (20 numbered questions, ~80 parts, ~100 points). About 1/3 from before the midterm (half of that from the midterm itself) and 2/3 from after it, including D3/Vega-Lite. Mostly multiple choice plus short write-in parts you grade yourself against the model answer at the end. Have your cheat sheet out."},
+  "jp-final": {mins:120, title:"Mock final · 日本語 期末試験", desc:"Full length: about 1.5× a chapter test (~100 points). 1. 聴解 — three conversations (予約の電話・店での注文・旅行の相談) read aloud by your browser, twice each. 2. 文法 (敬語). 3. 読解 — a travel guide and a 日本らしさ passage. 4. ミニ作文. You may use the red book, just like the real exam."},
+};
+const mockFor = c => MOCK_INFO[c.key];
+let mockTick = null;
+const normJa = s => String(s || "").normalize("NFKC").replace(/[\s。、，．,.「」！!？?]/g, "").trim();
+
+function mcPart(q, salt, pts){
+  const opts = shuffled([q.a, ...q.w], hash(q.id + salt));
+  return {type: q.tf ? "tf2" : "mc", q:q.q, a:q.a, opts, pts, qid:q.id, e:q.e || "", L:q.L};
+}
+function writePart(q, pts){ return {type:"write", q:q.q, a:q.a, model:q.a, e:q.e || "", pts, qid:q.id, L:q.L}; }
+
+function buildVizMock(c, seed){
+  const avoid = new Set(), qs = all(c);
+  const lessonsOf = f => [...new Set(qs.filter(f).map(q => q.L))];
+  const pre = shuffled(lessonsOf(q => isPre(q) && q.L !== "Midterm Review").sort(), seed).slice(0, 4);
+  const post = ["15 – Tasks, Design & Evaluation","16 – Critiquing a Vis","17 – Views","18 – Filtering","19 – Aggregation","19 – Aggregation","21 – Tabular Data","21 – Trees & Graphs"];
+  const postAct = shuffled(lessonsOf(q => isPost(q) && /^Activity/.test(q.L)).sort(), seed + 3).slice(0, 2);
+  const plan = [
+    ...["Midterm Review","Midterm Review","Midterm Review"].map(L => ({L, g:"Before the midterm"})),
+    ...pre.map(L => ({L, g:"Before the midterm"})),
+    ...["D3 & Vega-Lite","D3 & Vega-Lite","D3 Layouts & Maps"].map(L => ({L, g:"After the midterm"})),
+    ...post.map(L => ({L, g:"After the midterm"})), ...postAct.map(L => ({L, g:"After the midterm"})),
+  ];
+  // midterm-style: before-midterm questions first, then after — like a real exam, not shuffled by topic
+  const sections = [];
+  plan.forEach((p, k) => {
+    const s = seed + k * 101, n = 2 + (hash(p.L + s) % 3); // 2–4 multiple-choice parts + 1 write-in
+    const pool = shuffled(qs.filter(q => q.L === p.L && !avoid.has(q.id)).map(q => q.id).sort(), s).map(id => BY_ID[id]);
+    if (!pool.length) return;
+    const wr = pool.find(q => q.a.length <= 60 && !/^(True|False|Yes|No)$/i.test(q.a) && !q.tf);
+    const parts = [];
+    for (const q of pool) { if (parts.length >= n) break; if (q === wr) continue; parts.push(mcPart(q, "mock" + s, 1)); avoid.add(q.id); }
+    if (wr && parts.length >= 2) { parts.splice(1 + (s % parts.length), 0, writePart(wr, 2)); avoid.add(wr.id); }
+    sections.push({title:`Question ${sections.length + 1}`, L:p.L, g:p.g, parts});
+  });
+  return sections;
+}
+
+function readingParts(r, ptsTf, ptsMc, ptsQa){
+  return r.qs.map(q => q.type === "tf" ? {type:"tf", q:q.q, a:q.a, e:q.e || "", pts:ptsTf}
+    : q.type === "mc" ? {type:"mc", q:q.q, a:q.a, opts:shuffled([q.a, ...q.w], hash(q.q + r.t)), e:q.e || "", pts:ptsMc}
+    : {type:"qa", q:q.q, model:q.model, pts:ptsQa});
+}
+function buildJpMock(c, seed){
+  const M = window.MOCK_JP, R = window.READINGS || [], sections = [];
+  const rnd = rng(seed);
+  const pickOne = arr => arr[Math.floor(rnd() * arr.length)];
+  // 1. 聴解
+  const listen = ["予約の電話","店での注文","旅行の相談"].map(topic => pickOne([
+    ...M.listening.filter(x => x.topic === topic),
+    ...R.filter(x => x.t.includes(topic) && x.t.startsWith("聴解")).map(x => ({topic, t:x.t, text:x.text, qs:x.qs})),
+  ]));
+  listen.forEach((x, k) => sections.push({title:`聴解 ${"ABC"[k]}`, group:"聴解", L:"聴解", listen:true, script:x.text, desc:`会話を聞いて、質問に答えなさい。会話は二回聞きます。（${x.topic}）`, parts:readingParts(x, 1, 1.5, 2)}));
+  // 2. 文法（敬語）
+  const used = new Set(), take = (f, n, s) => pick(c, f, n, seed + s, used).map(id => BY_ID[id]);
+  const keigoMc = [
+    ...take(q => q.L === "Quartet I Exam Review" && /Special keigo|Who does/.test(q.t), 7, 11),
+    ...take(isL("Quartet I Grammar Check"), 4, 12),
+    ...take(q => qg("Quartet I L3")(q) && !/^Workbook/.test(q.T || ""), 3, 13),
+  ];
+  sections.push({title:"文法 A", group:"文法", L:"文法", desc:"正しいものをえらびなさい。", parts:keigoMc.map(q => mcPart(q, "mk" + seed, 1.5))});
+  const kg = shuffled(M.keigo.map((_, i) => i), seed + 5).slice(0, 6).map(i => M.keigo[i]);
+  sections.push({title:"文法 B", group:"文法", L:"文法", desc:"下線の動詞を（ ）の敬語に変えて、文を書き直しなさい。",
+    parts:kg.map(([q, form, a, alts]) => ({type:"keigo", q:`${q}（${form}）`, a, alts, model:a, pts:2}))});
+  const wb = take(q => /^Quartet I L[123]$/.test(q.L) && /^Workbook/.test(q.T || "") && !q.tf && q.a.length <= 14, 8, 14);
+  sections.push({title:"文法 C", group:"文法", L:"文法", desc:"【＿＿】に入る言葉を書きなさい。（ワークブックから）",
+    parts:wb.map(q => ({type:"write", q:q.q, a:q.a, model:q.a, e:q.e, pts:1.5, qid:q.id, L:q.L, ja:true}))});
+  // 3. 読解
+  const guides = [...M.reading.filter(x => x.topic === "トラベルガイド"), ...R.filter(x => x.t.startsWith("読解") && x.t.includes("トラベルガイド"))];
+  const rashisa = [...M.reading.filter(x => x.topic === "日本らしさ"), ...R.filter(x => x.t.startsWith("読解") && x.t.includes("日本らしさ"))];
+  [pickOne(guides), pickOne(rashisa)].forEach((x, k) => sections.push({title:`読解 ${"AB"[k]}`, group:"読解", L:"読解", text:x.text, desc:`読んで、質問に答えなさい。「${x.t.replace(/^読解:\s*/, "")}」`, parts:readingParts(x, 1, 1.5, 2.5)}));
+  // 4. ミニ作文
+  const E = pickOne(M.essays), box = shuffled(E.ex.slice(), seed + 9).slice(0, 6);
+  sections.push({title:"ミニ作文", group:"作文", L:"作文", desc:`${E.s}\n下の□の表現を四つ使いなさい（下線を引くこと）。7〜8文。`, box,
+    parts:[{type:"essay", q:"", pts:15, box}]});
+  return sections;
+}
+
+function startMock(c){
+  const seed = Date.now() % 1e9;
+  const sections = c.key === "dataviz" ? buildVizMock(c, seed) : buildJpMock(c, seed);
+  sections.forEach((s, i) => s.parts.forEach((p, j) => p.key = `${i}.${j}`));
+  state.mock = {c:c.key, start:Date.now(), mins:mockFor(c).mins, sections, i:0, ans:{}, plays:{}, self:{}, done:false};
+  save(); renderMock();
+}
+const mockTotal = m => m.sections.reduce((t, s) => t + s.parts.reduce((u, p) => u + p.pts, 0), 0);
+const mockLeft = m => Math.max(0, m.start + m.mins * 60000 - Date.now());
+const fmtLeft = ms => { const s = Math.ceil(ms / 1000); return `${Math.floor(s / 3600) ? Math.floor(s / 3600) + ":" : ""}${String(Math.floor(s / 60) % 60).padStart(2, "0")}:${String(s % 60).padStart(2, "0")}`; };
+const answered = (m, p) => { const v = m.ans[p.key]; return v != null && String(v).trim() !== ""; };
+
+function speak(text, onEnd){
+  const S = window.speechSynthesis; if (!S) return false;
+  S.cancel();
+  const voices = S.getVoices().filter(v => /^ja/i.test(v.lang));
+  const lines = text.split("\n").map(l => l.trim()).filter(Boolean), who = [];
+  lines.forEach(l => { const m = /^(.{1,6})：(.*)$/.exec(l); const sp = m ? m[1] : ""; if (sp && !who.includes(sp)) who.push(sp); });
+  lines.forEach((l, i) => {
+    const m = /^(.{1,6})：(.*)$/.exec(l), sp = m ? m[1] : "", k = Math.max(0, who.indexOf(sp));
+    const u = new SpeechSynthesisUtterance(m ? m[2] : l);
+    u.lang = "ja-JP"; u.rate = .92; if (voices.length) u.voice = voices[k % voices.length]; u.pitch = k % 2 ? 1.25 : .85;
+    if (i === lines.length - 1) u.onend = onEnd;
+    S.speak(u);
+  });
+  return true;
+}
+
+function partHtml(m, p, n, showJa){
+  const v = m.ans[p.key], L = showJa ? 'lang="ja"' : "";
+  const head = `<div ${showJa || hasJa(p.q) ? 'lang="ja"' : ""} style="margin-bottom:8px"><b>${n}.</b> ${p.type === "tf" ? "（○か✕か）" : ""}${esc(p.q)} <span class="small muted">(${p.pts} pt${p.pts === 1 ? "" : "s"})</span></div>`;
+  if (p.type === "tf") return head + `<div class="row"><button class="btn ghost small ${v === "1" ? "sel" : ""}" data-p="${p.key}" data-v="1">○</button><button class="btn ghost small ${v === "0" ? "sel" : ""}" data-p="${p.key}" data-v="0">✕</button></div>`;
+  if (p.type === "mc" || p.type === "tf2") return head + `<div class="choices">${p.opts.map((o, i) => `<button class="choice ${v === o ? "sel" : ""}" data-p="${p.key}" data-v="${esc(o)}" ${ja(o)}><span class="key">${"ABCDEF"[i]}</span><span>${esc(o)}</span></button>`).join("")}</div>`;
+  if (p.type === "essay") return `<textarea class="mkt essaybox" data-p="${p.key}" lang="ja" placeholder="ここに書いてください（7〜8文）" style="min-height:240px;font:17px/1.8 'Noto Sans JP',sans-serif">${esc(v || "")}</textarea><div class="small muted" data-cnt>${(v || "").length}字</div>`;
+  const jaBox = p.type !== "write" || p.ja || hasJa(p.q);
+  return head + `<textarea class="mkt" data-p="${p.key}" ${jaBox ? 'lang="ja"' : ""} placeholder="${jaBox ? "日本語で書いてください" : "Write your answer"}" style="min-height:${p.type === "write" && !jaBox ? 70 : 54}px;font:16px/1.6 inherit">${esc(v || "")}</textarea>`;
+}
+
+function renderMock(){
+  const m = state.mock; if (!m) return renderRun();
+  if (m.done) return renderMockResults();
+  const c = trk(m.c), sec = m.sections[m.i], info = MOCK_INFO[m.c];
+  let num = 0; for (let k = 0; k < m.i; k++) num += m.sections[k].parts.length;
+  const nAns = m.sections.flatMap(s => s.parts).filter(p => answered(m, p)).length, nAll = m.sections.flatMap(s => s.parts).length;
+  const isJa = m.c !== "dataviz";
+  view.innerHTML = `<div class="card mock" style="--c:var(--${c.bank})">
+    <div class="row" style="align-items:center"><div class="subj" style="flex:1;margin:0"><span class="dot"></span>${esc(info.title)}</div><span class="mktime" id="mkTimer">${fmtLeft(mockLeft(m))}</span></div>
+    <div class="mknav">${m.sections.map((s, k) => { const full = s.parts.every(p => answered(m, p)), some = s.parts.some(p => answered(m, p));
+      return `<button class="${k === m.i ? "cur" : ""} ${full ? "full" : some ? "some" : ""}" data-s="${k}" ${isJa ? 'lang="ja"' : ""}>${isJa ? esc(s.title) : k + 1}</button>`; }).join("")}</div>
+    <div class="small muted" style="margin:6px 0 2px">${nAns}/${nAll} answered · ${mockTotal(m)} points · no feedback until you submit</div>
+    </div>
+    <div class="card ${isJa ? "jp" : ""}" style="--c:var(--${c.bank})">
+      <h3 style="margin:0 0 6px" ${isJa ? 'lang="ja"' : ""}>${esc(sec.title)}</h3>
+      ${sec.desc ? `<p ${isJa ? 'lang="ja"' : ""} style="white-space:pre-wrap;margin:0 0 8px">${esc(sec.desc)}</p>` : ""}
+      ${sec.box ? `<div class="mkbox" lang="ja">${sec.box.map(esc).join("　/　")}</div>` : ""}
+      ${sec.listen ? `<div class="row" style="gap:8px;margin:8px 0"><button class="btn" id="mkPlay" ${(m.plays[m.i] || 0) >= 2 ? "disabled" : ""}>▶ Play conversation (${2 - (m.plays[m.i] || 0)} left)</button><button class="btn ghost small" id="mkStop">■ Stop</button></div>
+        <p class="small muted" id="mkVoice" style="margin:0 0 6px">Uses your browser's Japanese voice. Turn your sound on. If nothing plays, use “Can't play audio” to read the script once instead.</p>
+        <details class="note"><summary class="small">Can't play audio</summary><div class="passage" lang="ja">${esc(sec.script)}</div></details>` : ""}
+      ${sec.text ? `<div class="passage" lang="ja">${esc(sec.text)}</div>` : ""}
+      ${sec.parts.map((p, j) => `<div class="rq">${partHtml(m, p, sec.parts.length > 1 || !isJa ? `${isJa ? "" : (m.i + 1) + "."}${j + 1}` : "", isJa)}</div>`).join("")}
+      <div class="actions"><button class="btn ghost" id="mkPrev" ${m.i ? "" : "disabled"}>← Back</button>
+        ${m.i < m.sections.length - 1 ? `<button class="btn" id="mkNext">Next →</button>` : `<button class="btn" id="mkSubmit">Submit exam</button>`}</div>
+      <div class="row" style="margin-top:8px"><button class="btn ghost small" id="mkSubmit2" style="margin-left:auto">Submit now</button><button class="btn ghost small" id="mkQuit">Quit (discard)</button></div>
+    </div>`;
+  const go = k => { window.speechSynthesis && speechSynthesis.cancel(); m.i = k; save(); renderMock(); window.scrollTo({top:0}); };
+  view.querySelectorAll("[data-s]").forEach(b => b.onclick = () => go(+b.dataset.s));
+  view.querySelectorAll("button[data-p]").forEach(b => b.onclick = () => {
+    m.ans[b.dataset.p] = b.dataset.v; save();
+    b.parentElement.querySelectorAll("[data-p]").forEach(x => x.classList.toggle("sel", x === b));
+    updNav(); });
+  view.querySelectorAll("textarea[data-p]").forEach(t => t.oninput = () => { m.ans[t.dataset.p] = t.value; save(); const cn = t.parentElement.querySelector("[data-cnt]"); if (cn) cn.textContent = t.value.length + "字"; updNav(); });
+  function updNav(){ view.querySelectorAll(".mknav button").forEach((b, k) => { const s = m.sections[k]; b.classList.toggle("full", s.parts.every(p => answered(m, p))); b.classList.toggle("some", !s.parts.every(p => answered(m, p)) && s.parts.some(p => answered(m, p))); }); }
+  $("#mkPrev").onclick = () => m.i && go(m.i - 1);
+  const nx = $("#mkNext"); nx && (nx.onclick = () => go(m.i + 1));
+  const twice = (b, msg, fn) => b.onclick = () => { if (b.dataset.armed || !msg()) return fn(); b.dataset.armed = 1; b.textContent = msg(); };
+  const blanks = () => { const left = nAll - m.sections.flatMap(s => s.parts).filter(p => answered(m, p)).length; return left ? `${left} blank — tap again to submit` : ""; };
+  const sb = $("#mkSubmit"); sb && twice(sb, blanks, finishMock); twice($("#mkSubmit2"), blanks, finishMock);
+  twice($("#mkQuit"), () => "Tap again to discard", () => { window.speechSynthesis && speechSynthesis.cancel(); state.mock = null; save(); renderRun(); });
+  const pl = $("#mkPlay");
+  if (pl) {
+    if (!window.speechSynthesis) { pl.disabled = true; $("#mkVoice").textContent = "This browser can't read text aloud — use “Can't play audio” below."; }
+    pl.onclick = () => { m.plays[m.i] = (m.plays[m.i] || 0) + 1; save(); pl.disabled = true; pl.textContent = "Playing…";
+      speak(sec.script, () => { const left = 2 - (m.plays[m.i] || 0); pl.textContent = `▶ Play conversation (${left} left)`; pl.disabled = left <= 0; }); };
+    $("#mkStop").onclick = () => { speechSynthesis.cancel(); const left = 2 - (m.plays[m.i] || 0); pl.textContent = `▶ Play conversation (${left} left)`; pl.disabled = left <= 0; };
+  }
+  clearInterval(mockTick);
+  mockTick = setInterval(() => { const t = $("#mkTimer"); if (!t || !state.mock || state.mock.done) return clearInterval(mockTick);
+    const left = mockLeft(state.mock); t.textContent = fmtLeft(left); t.classList.toggle("low", left < 10 * 60000);
+    if (left <= 0) { clearInterval(mockTick); toast("Time's up — exam submitted."); finishMock(); } }, 1000);
+}
+
+function autoGrade(p, v){
+  if (v == null || String(v).trim() === "") return 0;
+  if (p.type === "tf") return ((v === "1") === p.a) ? p.pts : 0;
+  if (p.type === "mc" || p.type === "tf2") return v === p.a ? p.pts : 0;
+  if (p.type === "keigo") return [p.a, ...(p.alts || [])].some(x => normJa(x) === normJa(v)) ? p.pts : null;
+  if (p.type === "write") return (normJa(v).toLowerCase() === normJa(p.a).toLowerCase() || (p.ja ? false : typedOk(v, [p.a]))) ? p.pts : null;
+  return null; // qa, essay → self-graded
+}
+function finishMock(){
+  const m = state.mock; if (!m || m.done) return;
+  window.speechSynthesis && speechSynthesis.cancel(); clearInterval(mockTick);
+  m.done = true; m.used = Math.min(m.mins * 60000, Date.now() - m.start);
+  for (const s of m.sections) for (const p of s.parts) {
+    const g = autoGrade(p, m.ans[p.key]); if (g !== null) m.self[p.key] = g;
+    if (p.qid && BY_ID[p.qid] && (p.type === "mc" || p.type === "tf2")) record(BY_ID[p.qid], g === p.pts, "mock");
+  }
+  save(); renderMockResults();
+}
+function renderMockResults(){
+  const m = state.mock, c = trk(m.c), isJa = m.c !== "dataviz", tot = mockTotal(m);
+  const parts = m.sections.flatMap(s => s.parts.map(p => ({s, p})));
+  const pending = parts.filter(x => m.self[x.p.key] == null);
+  const got = parts.reduce((t, x) => t + (m.self[x.p.key] || 0), 0), pct = Math.round(100 * got / tot);
+  const groups = {}; for (const {s, p} of parts) { const g = isJa ? s.group : s.L; groups[g] = groups[g] || [0, 0]; groups[g][1] += p.pts; groups[g][0] += m.self[p.key] || 0; }
+  const fmt = x => Math.round(x * 100) / 100;
+  view.innerHTML = `<div class="card" style="--c:var(--${c.bank})"><div class="empty" style="padding:10px 0 0">
+    <h2>${fmt(got)} / ${tot} · ${pct}%${pending.length ? " so far" : ""}</h2>
+    <p>${pending.length ? `${pending.length} written answer${pending.length > 1 ? "s" : ""} below still need${pending.length > 1 ? "" : "s"} your grade — compare with the model answer and be honest.` : pct >= 90 ? "Exam-ready." : pct >= 75 ? "Solid. Go over the misses below." : "Go back over the weak sections below."} Time used: ${fmtLeft(m.used)} of ${m.mins}:00.</p></div>
+    <h2 class="section-title">${isJa ? "By section" : "By lesson"}</h2>
+    <div class="summary-grid breakdown">${Object.entries(groups).map(([g, [a, n]]) => `<div class="srow"><span class="name" ${ja(g)}>${esc(g)}</span><span class="res ${a === n ? "ok" : a / n >= .7 ? "na" : "no"}">${fmt(a)}/${fmt(n)}</span></div>`).join("")}</div>
+    <div class="actions"><button class="btn ghost" id="mkBack">Back</button><button class="btn" id="mkAgain">New mock exam</button></div></div>
+    <div id="mkReview"></div>`;
+  const box = $("#mkReview");
+  m.sections.forEach((s, i) => {
+    const card = document.createElement("div"); card.className = "card" + (isJa ? " jp" : ""); card.style.marginTop = "12px"; card.style.setProperty("--c", `var(--${c.bank})`);
+    card.innerHTML = `<h3 style="margin:0 0 4px" ${ja(s.title)}>${esc(s.title)} <span class="small muted">· ${esc(isJa ? s.group : s.L)}</span></h3>
+      ${s.listen ? `<details class="note"><summary class="small">Show the script</summary><div class="passage" lang="ja">${esc(s.script)}</div></details>` : ""}
+      ${s.parts.map((p, j) => { const v = m.ans[p.key], g = m.self[p.key], full = g === p.pts;
+        const yours = p.type === "tf" ? (v === "1" ? "○" : v === "0" ? "✕" : "—") : (v && String(v).trim() ? v : "—");
+        const right = p.type === "tf" ? (p.a ? "○" : "✕") : (p.model || p.a || "");
+        return `<div class="rq"><div ${ja(p.q || s.title)}><b>${isJa ? "" : (i + 1) + "."}${j + 1}.</b> ${esc(p.q || "作文")} <span class="res ${g == null ? "na" : full ? "ok" : g ? "na" : "no"}">${g == null ? "to grade" : `${fmt(g)}/${p.pts}`}</span></div>
+          <div class="small" style="margin-top:4px;white-space:pre-wrap" ${ja(yours)}><b>You:</b> ${esc(yours)}</div>
+          ${p.type === "essay" ? essayReview(p, v || "") : `<div class="small" style="margin-top:2px" ${ja(right)}><b>${p.type === "qa" || p.type === "write" || p.type === "keigo" ? "Model" : "Answer"}:</b> ${esc(right)}</div>`}
+          ${p.e ? `<div class="small muted" style="margin-top:2px" ${ja(p.e)}>${esc(p.e)}</div>` : ""}
+          ${g == null || (p.type !== "mc" && p.type !== "tf" && p.type !== "tf2") ? `<div class="row" style="gap:6px;margin-top:6px">${(p.type === "essay" ? [15, 12, 9, 6, 3, 0] : [p.pts, p.pts / 2, 0]).map(x => `<button class="btn ghost small ${g === x ? "sel" : ""}" data-g="${p.key}" data-x="${x}">${x === p.pts ? "Full" : x === 0 ? "0" : fmt(x)}</button>`).join("")}</div>` : ""}
+        </div>`; }).join("")}`;
+    box.appendChild(card);
+  });
+  box.querySelectorAll("[data-g]").forEach(b => b.onclick = () => { m.self[b.dataset.g] = +b.dataset.x; save(); const y = window.scrollY; renderMockResults(); window.scrollTo({top:y}); });
+  if (!pending.length && !m.logged) { m.logged = true; const H = state.mocks[c.key] = state.mocks[c.key] || []; H.push({d:TODAY, got:fmt(got), n:tot}); award(c, "exam"); if (pct >= 90) award(c, "exam90"); save(); }
+  $("#mkBack").onclick = () => { state.mock = null; save(); renderRun(); };
+  $("#mkAgain").onclick = () => startMock(c);
+}
+function essayReview(p, text){
+  const used = (p.box || []).filter(x => text.includes(x)), checks = essayChecks(text);
+  return `<ul class="chk small">${checks.map(x => `<li class="${x.ok ? "ok" : "no"}">${x.ok ? "✓" : "○"} ${x.t}</li>`).join("")}
+    <li class="${used.length >= 4 ? "ok" : "no"}">${used.length >= 4 ? "✓" : "○"} Box expressions used: ${used.length}/4 (${esc(used.join("、") || "none")})</li></ul>
+    <div class="small muted">Grade like sensei: content & flow (6), grammar incl. 敬語/です・ます (6), kanji & spelling (3). Model essay is in Learn → 作文.</div>`;
 }
 
 // ---------- progress ----------
