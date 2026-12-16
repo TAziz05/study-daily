@@ -264,7 +264,7 @@ code{background:var(--surface-2);padding:1px 5px;border-radius:5px;font-size:.92
 "use strict";
 const BANK = window.QUESTION_BANK || {};
 const LESSONS = window.LESSONS || {};
-const isPost = q => q.g === "After the midterm";
+const isPost = q => q.g === "After the midterm" && !/^D3/.test(q.L);
 const isPre = q => q.g === "Before the midterm";
 const isL = name => q => q.L === name;
 const kind = k => q => q.k === k;
@@ -287,14 +287,14 @@ const TRACKS = [
      {key:"dv-d3",   name:"D3, Vega-Lite & maps", mark:"D3", f:q => /^D3/.test(q.L)},
      {key:"dv-post1",name:"After the midterm", mark:"A", f:isPost},
      {key:"dv-post2",name:"After the midterm", mark:"A", f:isPost},
-     {key:"dv-pre",  name:"Before the midterm", mark:"B", f:isPre},
+     {key:"dv-post3",name:"After the midterm", mark:"A", f:isPost},
+     {key:"dv-pre",  name:"Before the midterm", mark:"B", f:q => isPre(q) && q.L !== "Midterm Review"},
    ],
    run:[
-     {name:"Before the midterm", n:4, f:isPre},
-     {name:"Midterm review", n:4, f:isL("Midterm Review")},
+     {name:"Before the midterm + midterm review", n:4, f:isPre},
      {name:"D3, Vega-Lite & maps", n:4, f:q => /^D3/.test(q.L)},
-     {name:"Tasks, critique, views, filtering", n:4, f:q => isPost(q) && /^(1[5-8]|Activity)/.test(q.L)},
-     {name:"Final boss: aggregation, tables, graphs", n:5, f:q => isPost(q) && /^(19|21)/.test(q.L)},
+     {name:"Tasks, critique, views, filtering", n:5, f:q => isPost(q) && /^(1[5-8]|Activity)/.test(q.L)},
+     {name:"Final boss: aggregation, tables, graphs", n:6, f:q => isPost(q) && /^(19|21)/.test(q.L)},
    ],
    examDesc:"About a third from before the midterm (half of those straight from the midterm), the rest from D3/Vega-Lite and the lectures after the midterm.",
    examParts:[
@@ -620,11 +620,12 @@ function practicePool(c){
   if (practice.weak) qs = qs.filter(q => state.review[q.id] || (state.qs[q.id] && state.qs[q.id][0] < state.qs[q.id][1]) || !state.qs[q.id]);
   return qs;
 }
+const GROUP_LABEL = {"After the midterm":"After the midterm · about 2/3 of the final", "Before the midterm":"Before the midterm · about 1/3 (half from the midterm)"};
 function lessonOptions(c){
   const qs = all(c), cnt = L => qs.filter(q => q.L === L).length;
   let html = `<option value="all">All lessons (${qs.length})</option>`, group = null;
   for (const l of trackLessons(c)) {
-    if (l.g !== group) { if (group !== null) html += `</optgroup>`; if (l.g) html += `<optgroup label="${esc(l.g)}">`; group = l.g; }
+    if (l.g !== group) { if (group !== null) html += `</optgroup>`; if (l.g) html += `<optgroup label="${esc(GROUP_LABEL[l.g] || l.g)}">`; group = l.g; }
     html += `<option value="${esc(l.L)}" ${l.L === practice.lesson ? "selected" : ""}>${esc(l.L)} (${cnt(l.L)})</option>`;
   }
   if (group) html += `</optgroup>`;
@@ -636,7 +637,8 @@ function topicOptions(c){
   if (practice.lesson === "all") {
     const gs = [...new Set(qsAll.map(q => q.g).filter(Boolean))];
     if (gs.length < 2) return "";
-    return opt("all", "Everything", qsAll.length) + gs.map(g => opt("g:" + g, g, qsAll.filter(q => q.g === g).length)).join("");
+    if (/^g:/.test(practice.topic) && !gs.includes(practice.topic.slice(2))) practice.topic = "all";
+    return opt("all", "Everything", qsAll.length) + gs.map(g => opt("g:" + g, GROUP_LABEL[g] || g, qsAll.filter(q => q.g === g).length)).join("");
   }
   const l = (LESSONS[c.bank] || []).find(x => x.L === practice.lesson);
   const qs = qsAll.filter(q => q.L === practice.lesson);
