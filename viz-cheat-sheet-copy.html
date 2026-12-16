@@ -6,26 +6,6 @@ button{font:600 15px Arial;padding:10px 16px;border-radius:8px;border:0;backgrou
 ul,ol{margin:4px 0;padding-left:22px}</style></head><body>
 <div class="bar"><button id="copy">Copy all</button><span id="msg">Then paste into your Google Doc (Ctrl/⌘ + V).</span></div>
 <div id="sheet"><h1>DS 4630 Visualization — Final cheat sheet</h1>
-<h2>D3 essentials</h2><ul>
-<li><code>d3.select(sel)</code> → <b>first</b> match; <code>d3.selectAll(sel)</code> → <b>all</b>. <code>#id</code>, <code>.class</code>, <code>tag</code>.</li>
-<li>Data join (no key): n elements, m data → <b>update = min(n,m)</b>, <b>enter = m−n</b> (if more data), <b>exit = n−m</b> (if more elements). With a key function, match by key.</li>
-<li><code>.enter().append("rect")</code> creates; <code>.exit().remove()</code> deletes; <code>.join()</code> does both.</li>
-<li><b>scaleLinear</b>: y = r0 + (x−d0)/(d1−d0)·(r1−r0). Extrapolates outside the domain unless <code>.clamp(true)</code>. Example: domain [0,100] range [300,0]: x(25)=225, x(125)=−75.</li>
-<li>Piecewise: domain [0,10,20,30] → range [0,100,120,220]: find the segment, interpolate. y(15)=110, y(25)=170.</li>
-<li><b>scaleOrdinal</b>: i-th domain value → i-th range value; <code>.unknown(v)</code> for missing values (otherwise it adds them and cycles the range). <b>scaleBand</b> gives <code>.bandwidth()</code> for bars. <code>.invert()</code> maps range → domain.</li>
-<li>SVG y grows downward → use <code>range([height, 0])</code>.</li>
-<li>Bars: <code>.domain([0, d3.max(data)])</code> (start at 0). Diverging color: <code>scaleLinear().domain([min,0,max]).range(["darkred","lightgray","steelblue"])</code>. <code>.nice()</code> rounds the domain.</li>
-<li>Axes: <code>svg.append("g").attr("transform","translate(…)").call(d3.axisBottom(x))</code>. Transitions: <code>.transition().duration(ms)</code>. Lines: <code>d3.line().x(…).y(…)</code> → path "d". Key function <code>.data(data, d => d.id)</code> = object constancy. Groups: re-select children with select() to pass data down.</li></ul>
-<h2>Vega-Lite essentials</h2><ul>
-<li>Spec = <b>data + mark + encoding</b>. Declarative (describe the chart) vs D3 imperative (write the steps).</li>
-<li>Types: <b>nominal</b> (categories), <b>ordinal</b> (ordered), <b>quantitative</b> (numbers), <b>temporal</b> (dates).</li>
-<li>Histogram: x with <code>"bin": true</code>, y <code>"aggregate": "count"</code>. Means: <code>"aggregate": "mean"</code>. Facets: <code>row</code>/<code>column</code>.</li>
-<li>D3 (imperative primitives) → Vega (declarative, explicit scales/axes) → Vega-Lite (infers scales, axes, legends). <code>data.values</code> inline vs <code>data.url</code> file. <code>timeUnit: "month"</code> collapses years; <code>"yearmonth"</code> keeps them. <code>{"calculate": "datum.a - datum.b", "as": "c"}</code>. Color on bars → auto-stacked. Custom colors: <code>scale: {domain, range}</code>. <code>vegaEmbed("#vis", spec)</code>.</li></ul>
-<h2>D3 layouts & maps</h2><ul>
-<li>Layouts transform data; generators draw. <b>d3.pie</b> → startAngle/endAngle/padAngle → <b>d3.arc</b>. <b>d3.chord</b>(n×n, m[i][j] = flow i→j) → groups with d3.arc, chords with <b>d3.ribbon</b>.</li>
-<li>Hierarchy: <b>d3.hierarchy</b> (nested JSON) or <b>d3.stratify</b> (CSV with parent ids). <b>d3.tree</b> → x, y. <b>d3.treemap</b> → x0, y0, x1, y1 (call <b>root.sum</b> first, then sort).</li>
-<li>Force: <b>forceLink</b> (springs, link distance), <b>forceManyBody</b> (−30 default = repel), <b>forceCenter</b>, <b>forceCollide</b> (no overlap), forceX/Y; fx/fy pin a node; updates on "tick"; alpha cools to stop. d3.json is async.</li>
-<li>Maps: use only when position must be geographic. <b>GeoJSON</b> (lon/lat features) vs <b>TopoJSON</b> (shared arcs, ~80% smaller; topojson.feature → GeoJSON). <b>Projection</b> (geoAlbersUsa, geoMercator…) → <b>d3.geoPath</b>(projection). Points: projection([lon, lat]). Choropleth = join values to features by id/name.</li></ul>
 <h2>01 · Why visualize</h2><ul>
 <li><b>Goals:</b> record information · analyze/explore · <b>confirm</b> a hypothesis · <b>communicate</b> to others · enjoy.</li>
 <li>Vis works because it moves work from memory to the eyes (external memory) and uses fast pre-attentive perception.</li>
@@ -66,6 +46,26 @@ ul,ol{margin:4px 0;padding-left:22px}</style></head><body>
 <li>Search: target known? location known? <b>lookup</b> (both known) · <b>locate</b> (target known) · <b>browse</b> (location known) · <b>explore</b> (neither).</li>
 <li>Query: <b>identify</b> (one) · <b>compare</b> (some) · <b>summarize</b> (all).</li>
 <li>Interaction: change over time, rearrange, select & highlight, link, filter, navigate (pan/zoom/rotate; geometric vs <b>semantic zoom</b>).</li></ul>
+<h2>D3 essentials</h2><ul>
+<li><code>d3.select(sel)</code> → <b>first</b> match; <code>d3.selectAll(sel)</code> → <b>all</b>. <code>#id</code>, <code>.class</code>, <code>tag</code>.</li>
+<li>Data join (no key): n elements, m data → <b>update = min(n,m)</b>, <b>enter = m−n</b> (if more data), <b>exit = n−m</b> (if more elements). With a key function, match by key.</li>
+<li><code>.enter().append("rect")</code> creates; <code>.exit().remove()</code> deletes; <code>.join()</code> does both.</li>
+<li><b>scaleLinear</b>: y = r0 + (x−d0)/(d1−d0)·(r1−r0). Extrapolates outside the domain unless <code>.clamp(true)</code>. Example: domain [0,100] range [300,0]: x(25)=225, x(125)=−75.</li>
+<li>Piecewise: domain [0,10,20,30] → range [0,100,120,220]: find the segment, interpolate. y(15)=110, y(25)=170.</li>
+<li><b>scaleOrdinal</b>: i-th domain value → i-th range value; <code>.unknown(v)</code> for missing values (otherwise it adds them and cycles the range). <b>scaleBand</b> gives <code>.bandwidth()</code> for bars. <code>.invert()</code> maps range → domain.</li>
+<li>SVG y grows downward → use <code>range([height, 0])</code>.</li>
+<li>Bars: <code>.domain([0, d3.max(data)])</code> (start at 0). Diverging color: <code>scaleLinear().domain([min,0,max]).range(["darkred","lightgray","steelblue"])</code>. <code>.nice()</code> rounds the domain.</li>
+<li>Axes: <code>svg.append("g").attr("transform","translate(…)").call(d3.axisBottom(x))</code>. Transitions: <code>.transition().duration(ms)</code>. Lines: <code>d3.line().x(…).y(…)</code> → path "d". Key function <code>.data(data, d => d.id)</code> = object constancy. Groups: re-select children with select() to pass data down.</li></ul>
+<h2>Vega-Lite essentials</h2><ul>
+<li>Spec = <b>data + mark + encoding</b>. Declarative (describe the chart) vs D3 imperative (write the steps).</li>
+<li>Types: <b>nominal</b> (categories), <b>ordinal</b> (ordered), <b>quantitative</b> (numbers), <b>temporal</b> (dates).</li>
+<li>Histogram: x with <code>"bin": true</code>, y <code>"aggregate": "count"</code>. Means: <code>"aggregate": "mean"</code>. Facets: <code>row</code>/<code>column</code>.</li>
+<li>D3 (imperative primitives) → Vega (declarative, explicit scales/axes) → Vega-Lite (infers scales, axes, legends). <code>data.values</code> inline vs <code>data.url</code> file. <code>timeUnit: "month"</code> collapses years; <code>"yearmonth"</code> keeps them. <code>{"calculate": "datum.a - datum.b", "as": "c"}</code>. Color on bars → auto-stacked. Custom colors: <code>scale: {domain, range}</code>. <code>vegaEmbed("#vis", spec)</code>.</li></ul>
+<h2>D3 layouts & maps</h2><ul>
+<li>Layouts transform data; generators draw. <b>d3.pie</b> → startAngle/endAngle/padAngle → <b>d3.arc</b>. <b>d3.chord</b>(n×n, m[i][j] = flow i→j) → groups with d3.arc, chords with <b>d3.ribbon</b>.</li>
+<li>Hierarchy: <b>d3.hierarchy</b> (nested JSON) or <b>d3.stratify</b> (CSV with parent ids). <b>d3.tree</b> → x, y. <b>d3.treemap</b> → x0, y0, x1, y1 (call <b>root.sum</b> first, then sort).</li>
+<li>Force: <b>forceLink</b> (springs, link distance), <b>forceManyBody</b> (−30 default = repel), <b>forceCenter</b>, <b>forceCollide</b> (no overlap), forceX/Y; fx/fy pin a node; updates on "tick"; alpha cools to stop. d3.json is async.</li>
+<li>Maps: use only when position must be geographic. <b>GeoJSON</b> (lon/lat features) vs <b>TopoJSON</b> (shared arcs, ~80% smaller; topojson.feature → GeoJSON). <b>Projection</b> (geoAlbersUsa, geoMercator…) → <b>d3.geoPath</b>(projection). Points: projection([lon, lat]). Choropleth = join values to features by id/name.</li></ul>
 <h2>Class activities (what to remember)</h2><ul>
 <li><b>Minard (pre):</b> 6 variables — troop count = band <b>width</b>, lat/long = <b>position</b>, direction = <b>color</b> (tan advance, black retreat), temperature + dates on the line chart below. Shows where/how many died, not why.</li>
 <li><b>Coffee menu (pre):</b> drink = categorical, size label = ordinal, ounces/price = quantitative; derived: price per oz (Q), cheapest-in-section (C). Tidy table: one row per drink × size.</li>
@@ -121,7 +121,24 @@ ul,ol{margin:4px 0;padding-left:22px}</style></head><body>
 <li><b>Sugiyama</b>: layered, for DAGs with top-down order.</li>
 <li><b>Force-directed</b>: repulsion C·m₁m₂/d² on all pairs (2× distance → ¼ force); springs C·(d−L) on edges only. O(n²) per step → <b>Barnes–Hut</b> O(n log n). Local minima → simulated annealing. Dense graphs → hairball.</li>
 <li><b>Matrix</b> for large/dense graphs and adjacency (needs good ordering — clustering); <b>node-link</b> for paths in small sparse graphs. NodeTrix hybrid.</li>
-<li>Edge bundling (hard to trace one edge), arc, chord, <b>Sankey</b> (flow width), PivotGraph, motif glyphs.</li></ul></div>
+<li>Edge bundling (hard to trace one edge), arc, chord, <b>Sankey</b> (flow width), PivotGraph, motif glyphs.</li></ul>
+<h2>23 · Set visualization</h2><ul>
+<li>Sets are <b>categorical</b> data. <b>Partition</b> = one value per item (one color per brick); <b>overlapping</b> = item in many sets (47% of movies have 2+ genres).</li>
+<li>Ops: union A∪B (either), intersection A∩B (both), difference AB (in A, not B). Tasks: about <b>items</b> (which sets?), about <b>sets/overlaps</b> (sizes, largest combo, A inside B?), about <b>attributes</b> (are Drama∩Romance rated higher?).</li>
+<li><b>Venn</b>: all possible regions, <b>2ⁿ−1</b> (3→7, 4→15, 7→127); OK for 2–3 sets. <b>Euler</b>: only existing overlaps. Area-proportional: exact is impossible with circles for 3+ sets → <b>ellipses</b> fit better.</li>
+<li><b>Parallel sets</b>: PC for categorical data (few values, no order); boxes = frequency, ribbons colored by active dimension; relationships, not outliers; like Sankey.</li>
+<li><b>Pairwise matrix</b>: scalable, no 3+-way overlaps, no attributes. <b>OnSet</b>/linear diagrams: membership per item; many sets, few items. <b>Radial Sets</b>: segments = sets, ribbons = overlaps; hard to read one combination.</li>
+<li><b>UpSet</b>: matrix column = one combination, bar = its size; sorted, empty ones dropped; many sets + attributes. Breaks at dozens of sets with many nonempty combos.</li>
+<li>Fixed positions (maps, graphs): <b>LineSets</b> (curve through members), <b>Bubble Sets</b> (outline), <b>Kelp</b>/KelpFusion — tangle with many sets.</li></ul>
+<h2>24 · Maps</h2><ul>
+<li>Only use a map when position matters — it costs you the position channel. Route maps (Agrawala &amp; Stolte): straighten lines, snap turns to 90°, expand turn regions, shrink long roads. <b>Tube map</b> (Beck 1933): connections, not distances.</li>
+<li>Points: quantitative → <b>size</b>, categorical → <b>hue</b>. Overplotting → <b>hexbin</b>/kernel density (bin size changes the story). No rainbow: invents borders; one hue light→dark.</li>
+<li>Uncertainty: hurricane <b>cone</b> = where the center stays 60–70% of the time (not size/damage). <b>Value-suppressing palette</b>: less certain → fewer, grayer colors.</li>
+<li><b>Isopleth</b>/isolines (Halley 1701) for values measured everywhere. <b>Choropleth</b> (Dupin 1826) = areas shaded by value.</li>
+<li>Choropleth pitfalls: (1) <b>counts</b> just map population → shade <b>rates</b>, show counts with symbols; (2) <b>class breaks</b>: equal interval = equal widths, quantiles = equal counts, natural breaks = gaps — say which; (3) <b>big empty areas</b> get the ink (86% land vs 51% vote); (4) <b>MAUP</b>: units/boundaries change the picture.</li>
+<li>Alternatives: <b>proportional symbols</b> (totals; overlap), <b>dot density</b> (random dots look real), <b>value-by-alpha</b> (fade sparse areas), <b>bivariate</b> 3×3 colors.</li>
+<li><b>Cartogram</b> = areas resized by data (Levasseur 1868; diffusion, Gastner–Newman): memorable, hard to read values. <b>Tile grid</b>: every state equal; loses shape/adjacency.</li>
+<li>Projections: sphere tears when flattened. <b>Azimuthal</b> = direction, <b>equal-area</b> = area, <b>conformal</b> = local shape (Mercator: inflates poles).</li></ul></div>
 <script>
 document.getElementById("copy").onclick=async()=>{const el=document.getElementById("sheet"),m=document.getElementById("msg");
 try{await navigator.clipboard.write([new ClipboardItem({"text/html":new Blob([el.innerHTML],{type:"text/html"}),"text/plain":new Blob([el.innerText],{type:"text/plain"})})]);m.textContent="Copied! Paste into Google Docs."}

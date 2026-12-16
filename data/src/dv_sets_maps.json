@@ -1,0 +1,769 @@
+[
+ {
+  "t": "23 – Set Visualization",
+  "T": "Set basics",
+  "s": "Data Viz 23 – Set Visualization",
+  "q": "In Munzner's data types, what kind of data are sets?",
+  "a": "Categorical",
+  "w": [
+   "Quantitative",
+   "Ordinal",
+   "Spatial fields"
+  ],
+  "e": "Set membership is a category (in A or not), so sets are categorical data."
+ },
+ {
+  "t": "23 – Set Visualization",
+  "T": "Set basics",
+  "s": "Data Viz 23 – Set Visualization",
+  "q": "LEGO bricks sorted so each brick has exactly one color. What kind of set data is this?",
+  "a": "A partition",
+  "w": [
+   "Overlapping sets",
+   "A network",
+   "A spatial field"
+  ],
+  "e": "Partition: every item has exactly one value. Overlapping: an item can be in many sets."
+ },
+ {
+  "t": "23 – Set Visualization",
+  "T": "Set basics",
+  "s": "Data Viz 23 – Set Visualization",
+  "q": "47% of movies have 2+ genres. What kind of set data are genres?",
+  "a": "Overlapping sets",
+  "w": [
+   "A partition",
+   "A tree hierarchy",
+   "Ordinal data"
+  ],
+  "e": "An item (movie) can belong to many sets (genres) → overlapping sets."
+ },
+ {
+  "t": "23 – Set Visualization",
+  "T": "Set basics",
+  "s": "Data Viz 23 – Set Visualization",
+  "q": "Which set operation gives the items in A but NOT in B?",
+  "a": "A \\ B (set difference)",
+  "w": [
+   "A ∪ B (union)",
+   "A ∩ B (intersection)",
+   "B \\ A (set difference)"
+  ],
+  "e": "A \\ B = in A, not in B. Union = in either; intersection = in both."
+ },
+ {
+  "t": "23 – Set Visualization",
+  "T": "Set basics",
+  "s": "Data Viz 23 – Set Visualization",
+  "q": "Which set operation gives the items that are in both A and B?",
+  "a": "A ∩ B (intersection)",
+  "w": [
+   "A ∪ B (union)",
+   "A \\ B (difference)",
+   "A ⊂ B (subset)"
+  ],
+  "e": "Intersection = items in both sets."
+ },
+ {
+  "t": "23 – Set Visualization",
+  "T": "Set tasks",
+  "s": "Data Viz 23 – Set Visualization",
+  "q": "'Are Drama-Romance movies rated higher than the rest?' is which kind of set task?",
+  "a": "About attributes of the items",
+  "w": [
+   "About individual items only",
+   "About set sizes and overlaps",
+   "About which sets an item is in"
+  ],
+  "e": "Alsallakh et al. group tasks: about items, about sets and their overlaps, and about attributes of the items."
+ },
+ {
+  "t": "23 – Set Visualization",
+  "T": "Set tasks",
+  "s": "Data Viz 23 – Set Visualization",
+  "q": "'How big is A ∩ B, and which combination is largest?' is which kind of set task?",
+  "a": "About sets and how they overlap",
+  "w": [
+   "About attributes of the items",
+   "About a single item's sets",
+   "About the items' map positions"
+  ],
+  "e": "Questions about set sizes and overlaps are 'sets and how they overlap'."
+ },
+ {
+  "t": "23 – Set Visualization",
+  "T": "Venn & Euler",
+  "s": "Data Viz 23 – Set Visualization",
+  "q": "How many regions does a Venn diagram with n sets need?",
+  "a": "2ⁿ − 1",
+  "w": [
+   "n²",
+   "2n − 1",
+   "n!"
+  ],
+  "e": "Every combination gets a region: 3 sets → 7, 7 sets → 127, 11 sets → 2,047."
+ },
+ {
+  "t": "23 – Set Visualization",
+  "T": "Venn & Euler",
+  "s": "Data Viz 23 – Set Visualization",
+  "q": "How many regions does a 4-set Venn diagram have?",
+  "a": "15",
+  "w": [
+   "16",
+   "8",
+   "12"
+  ],
+  "e": "2⁴ − 1 = 15 (the slide's Venn vs. UpSet example has 15 regions)."
+ },
+ {
+  "t": "23 – Set Visualization",
+  "T": "Venn & Euler",
+  "s": "Data Viz 23 – Set Visualization",
+  "q": "What is the key difference between a Venn and an Euler diagram?",
+  "a": "Euler shows only overlaps that exist",
+  "w": [
+   "Euler shows every possible overlap",
+   "Venn sizes regions by count",
+   "Venn can only show two sets"
+  ],
+  "e": "Venn shows all possible relationships (even empty ones); Euler only the existing ones."
+ },
+ {
+  "t": "23 – Set Visualization",
+  "T": "Venn & Euler",
+  "s": "Data Viz 23 – Set Visualization",
+  "q": "Why can't area-proportional circle Euler diagrams be exact for 3+ sets?",
+  "a": "Circles lack the freedom to fit all areas",
+  "w": [
+   "Circles can never overlap three ways",
+   "Areas are always drawn as counts",
+   "Euler diagrams cannot use color"
+  ],
+  "e": "With circles, exact areas are usually impossible for 3+ sets (Drama+Comedy+Romance: 1% drawn as 4%). Ellipses fit better."
+ },
+ {
+  "t": "23 – Set Visualization",
+  "T": "Venn & Euler",
+  "s": "Data Viz 23 – Set Visualization",
+  "q": "What shape gives area-proportional Euler diagrams a better fit than circles?",
+  "a": "Ellipses",
+  "w": [
+   "Squares",
+   "Triangles",
+   "Hexagons"
+  ],
+  "e": "Ellipses have more freedom (venneuler, eulerAPE) and fit the data better."
+ },
+ {
+  "t": "23 – Set Visualization",
+  "T": "Venn & Euler",
+  "s": "Data Viz 23 – Set Visualization",
+  "q": "When are Venn diagrams a good choice?",
+  "a": "2–3 sets, or to teach the logic",
+  "w": [
+   "Dozens of sets with attributes",
+   "Items with fixed map positions",
+   "Any number of sets and items"
+  ],
+  "e": "Recap: Venn works for 2–3 sets; with 4+ sets the 2ⁿ − 1 regions get messy."
+ },
+ {
+  "t": "23 – Set Visualization",
+  "T": "Parallel sets",
+  "s": "Data Viz 23 – Set Visualization",
+  "q": "Parallel sets build on parallel coordinates to better handle what?",
+  "a": "Categorical data",
+  "w": [
+   "Quantitative data",
+   "Network data",
+   "Time series"
+  ],
+  "e": "Discrete, few values, no implied order between attributes. A close relative of Sankey diagrams."
+ },
+ {
+  "t": "23 – Set Visualization",
+  "T": "Parallel sets",
+  "s": "Data Viz 23 – Set Visualization",
+  "q": "In parallel sets, what are boxes scaled by?",
+  "a": "Frequency",
+  "w": [
+   "Attribute order",
+   "Alphabetical order",
+   "Set name length"
+  ],
+  "e": "Boxes scaled by frequency, ribbons colored by the active dimension's values."
+ },
+ {
+  "t": "23 – Set Visualization",
+  "T": "Parallel sets",
+  "s": "Data Viz 23 – Set Visualization",
+  "q": "Parallel sets is a close relative of which chart?",
+  "a": "Sankey diagrams",
+  "w": [
+   "Treemaps",
+   "Chord diagrams",
+   "Box plots"
+  ],
+  "e": "Ribbons whose widths are counts flowing between categorical axes — like a Sankey."
+ },
+ {
+  "t": "23 – Set Visualization",
+  "T": "Parallel sets",
+  "s": "Data Viz 23 – Set Visualization",
+  "q": "What task are parallel sets made for?",
+  "a": "Relationships between attributes",
+  "w": [
+   "Finding individual outliers",
+   "Reading exact item values",
+   "Showing positions on a map"
+  ],
+  "e": "Task: relationships between categorical attributes, not outliers."
+ },
+ {
+  "t": "23 – Set Visualization",
+  "T": "Set techniques",
+  "s": "Data Viz 23 – Set Visualization",
+  "q": "A pairwise overlap matrix (e.g. co-mutations of genes) cannot show what?",
+  "a": "Overlaps of 3 or more sets",
+  "w": [
+   "Overlap of two sets",
+   "Many sets at once",
+   "The size of a pair's overlap"
+  ],
+  "e": "Very scalable, but only pairs: no higher-order overlaps and no attributes."
+ },
+ {
+  "t": "23 – Set Visualization",
+  "T": "Set techniques",
+  "s": "Data Viz 23 – Set Visualization",
+  "q": "OnSet shows each item's set membership in a matrix. It is good for…",
+  "a": "Many sets and few items",
+  "w": [
+   "Few sets and many items",
+   "Items on a map",
+   "Showing set attributes"
+  ],
+  "e": "Membership per item, combined with AND/OR. Breaks down with many items."
+ },
+ {
+  "t": "23 – Set Visualization",
+  "T": "Set techniques",
+  "s": "Data Viz 23 – Set Visualization",
+  "q": "In Radial Sets, what do the ribbons encode?",
+  "a": "Relationships between sets",
+  "w": [
+   "The size of each item",
+   "Geographic positions",
+   "The order of the sets"
+  ],
+  "e": "Sets are segments on a circle (size = set size); ribbons = overlaps; histograms in segments show degree."
+ },
+ {
+  "t": "23 – Set Visualization",
+  "T": "UpSet",
+  "s": "Data Viz 23 – Set Visualization",
+  "q": "In an UpSet plot, what does each column represent?",
+  "a": "One combination of sets",
+  "w": [
+   "One individual item",
+   "One set",
+   "One attribute of the items"
+  ],
+  "e": "Matrix columns = combinations (dots = sets in it); bars above = combination size."
+ },
+ {
+  "t": "23 – Set Visualization",
+  "T": "UpSet",
+  "s": "Data Viz 23 – Set Visualization",
+  "q": "Same 4-set data as a Venn and an UpSet plot. Why is the UpSet easier to read?",
+  "a": "Largest combinations first, no empty ones",
+  "w": [
+   "Uses more colors and 3D shapes for sets",
+   "Draws each set as an area-true ellipse",
+   "Shows every item's position on a map"
+  ],
+  "e": "Venn: 15 regions to find in no order. UpSet: largest combinations first, empty ones left out."
+ },
+ {
+  "t": "23 – Set Visualization",
+  "T": "UpSet",
+  "s": "Data Viz 23 – Set Visualization",
+  "q": "Which set technique handles many sets, any combination, and item attributes?",
+  "a": "UpSet",
+  "w": [
+   "Venn diagram",
+   "Pairwise matrix",
+   "Bubble Sets"
+  ],
+  "e": "Recap: UpSet for many sets and any combination; breaks down at dozens of sets with many nonempty combinations."
+ },
+ {
+  "t": "23 – Set Visualization",
+  "T": "Sets with constraints",
+  "s": "Data Viz 23 – Set Visualization",
+  "q": "Restaurants on a city map, grouped by cuisine. Items have fixed positions. Which technique fits?",
+  "a": "LineSets, Bubble Sets or Kelp",
+  "w": [
+   "A 4-set Venn diagram",
+   "An UpSet plot of cuisines",
+   "Parallel sets by cuisine"
+  ],
+  "e": "Sets with constraints: items keep their positions (maps, graphs); sets drawn as lines, bubbles or kelp."
+ },
+ {
+  "t": "23 – Set Visualization",
+  "T": "Sets with constraints",
+  "s": "Data Viz 23 – Set Visualization",
+  "q": "When do Bubble Sets, LineSets and Kelp diagrams break down?",
+  "a": "Many sets: the outlines tangle",
+  "w": [
+   "Few items placed on the map",
+   "Items that have no positions",
+   "Sets that never overlap at all"
+  ],
+  "e": "Recap table: good for items with fixed positions; breaks down with many sets."
+ },
+ {
+  "t": "23 – Set Visualization",
+  "T": "Sets with constraints",
+  "s": "Data Viz 23 – Set Visualization",
+  "q": "How does LineSets show a set of items on a map?",
+  "a": "A smooth line through its items",
+  "w": [
+   "A bubble around each item",
+   "A bar above each item",
+   "A circle sized by set size"
+  ],
+  "e": "LineSets connect the set's members with a curve; Bubble Sets draw an outline around them."
+ },
+ {
+  "t": "23 – Set Visualization",
+  "T": "Set techniques",
+  "s": "Data Viz 23 – Set Visualization",
+  "q": "Which technique is weak at reading one specific combination of sets?",
+  "a": "Radial Sets",
+  "w": [
+   "UpSet",
+   "OnSet",
+   "Venn with 2 sets"
+  ],
+  "e": "Recap: Radial Sets show many sets and how many sets items share, but reading one exact combination is hard."
+ },
+ {
+  "t": "24 – Maps",
+  "T": "Route & schematic maps",
+  "s": "Data Viz 24 – Maps",
+  "q": "Agrawala & Stolte's route maps do all of these EXCEPT…",
+  "a": "Keep true distances to scale",
+  "w": [
+   "Straighten wiggly lines",
+   "Snap turns to right angles",
+   "Contract long straight roads"
+  ],
+  "e": "Route maps distort on purpose: straighten, snap turns, expand turn areas, contract long roads, keep orientation."
+ },
+ {
+  "t": "24 – Maps",
+  "T": "Route & schematic maps",
+  "s": "Data Viz 24 – Maps",
+  "q": "What is Harry Beck's 1933 London Tube map good for?",
+  "a": "Routes and connections",
+  "w": [
+   "True distances between stops",
+   "Real shapes of the city",
+   "Density of passengers"
+  ],
+  "e": "A schematic map: great for connections, but distances and shapes aren't real."
+ },
+ {
+  "t": "24 – Maps",
+  "T": "Points & density",
+  "s": "Data Viz 24 – Maps",
+  "q": "On the NYT Japan earthquake map, magnitude (quantitative) is shown with which channel?",
+  "a": "Size",
+  "w": [
+   "Hue",
+   "Shape",
+   "Texture"
+  ],
+  "e": "Data as points: ordered/quantitative → size. Categorical (race dot map) → hue."
+ },
+ {
+  "t": "24 – Maps",
+  "T": "Points & density",
+  "s": "Data Viz 24 – Maps",
+  "q": "A dot map colors each person's dot by race/ethnicity. Which channel, and why?",
+  "a": "Hue, since the data are categorical",
+  "w": [
+   "Size, since the data are ordered",
+   "Luminance, since it is quantitative",
+   "Position, since it is spatial"
+  ],
+  "e": "Categorical data → hue (Eric Fischer's race and ethnicity maps)."
+ },
+ {
+  "t": "24 – Maps",
+  "T": "Points & density",
+  "s": "Data Viz 24 – Maps",
+  "q": "18,410 earthquake points overplot. What shows their density better?",
+  "a": "A hexbin or kernel density heatmap",
+  "w": [
+   "A rainbow choropleth by state",
+   "Bigger point markers",
+   "A Venn diagram of regions"
+  ],
+  "e": "Hexagonal bins count points per cell; a kernel density smooths them into a surface. Bandwidth/bin size change the story."
+ },
+ {
+  "t": "24 – Maps",
+  "T": "Points & density",
+  "s": "Data Viz 24 – Maps",
+  "q": "For a county poverty map, why avoid a rainbow colormap?",
+  "a": "It invents sharp borders not in the data",
+  "w": [
+   "It has too few colors for 5 classes",
+   "It only works for categorical data",
+   "It looks too dark when it is printed"
+  ],
+  "e": "Rainbow invents borders (yellow, cyan). One hue light → dark reads as less → more."
+ },
+ {
+  "t": "24 – Maps",
+  "T": "Uncertainty",
+  "s": "Data Viz 24 – Maps",
+  "q": "What does the hurricane forecast cone actually show?",
+  "a": "Where the center likely stays 60–70% of the time",
+  "w": [
+   "How big the storm will grow over the days",
+   "Where all of the damage is going to happen",
+   "Where it is completely safe to stay home"
+  ],
+  "e": "Many read it as the storm growing and feel safe just outside it. Wind-speed probabilities show risk more directly."
+ },
+ {
+  "t": "24 – Maps",
+  "T": "Uncertainty",
+  "s": "Data Viz 24 – Maps",
+  "q": "A value-suppressing uncertainty palette does what for uncertain counties?",
+  "a": "Fewer colors, grayer as certainty drops",
+  "w": [
+   "Brighter and more saturated colors",
+   "Removes those counties from the map",
+   "Adds error bars on top of the map"
+  ],
+  "e": "Correll, Moritz & Heer (CHI 2018): the less certain, the fewer classes and the grayer."
+ },
+ {
+  "t": "24 – Maps",
+  "T": "Continuous data",
+  "s": "Data Viz 24 – Maps",
+  "q": "Halley's 1701 lines of equal magnetic declination are the first what?",
+  "a": "Isopleth (contour) map",
+  "w": [
+   "Choropleth (shaded) map",
+   "Cartogram (resized) map",
+   "Dot density (dots) map"
+  ],
+  "e": "Isolines overlay continuous data measured everywhere. Halley also made the first weather (wind) map, 1686."
+ },
+ {
+  "t": "24 – Maps",
+  "T": "Continuous data",
+  "s": "Data Viz 24 – Maps",
+  "q": "Isolines and raster fields are best for…",
+  "a": "Values measured everywhere",
+  "w": [
+   "Totals per county",
+   "Routes and connections",
+   "Individual events"
+  ],
+  "e": "E.g. temperature, elevation. Watch out for interpolation between sparse samples."
+ },
+ {
+  "t": "24 – Maps",
+  "T": "Choropleths",
+  "s": "Data Viz 24 – Maps",
+  "q": "What is a choropleth map?",
+  "a": "Areas shaded by a data value",
+  "w": [
+   "Areas resized by a data value",
+   "Dots placed at random in areas",
+   "Lines of equal value"
+  ],
+  "e": "Dupin, 1826 (illiteracy in France) was the first choropleth."
+ },
+ {
+  "t": "24 – Maps",
+  "T": "Choropleths",
+  "s": "Data Viz 24 – Maps",
+  "q": "What was the first choropleth map?",
+  "a": "Dupin's illiteracy in France, 1826",
+  "w": [
+   "Halley's compass chart, 1701",
+   "Levasseur's land-area map, 1868",
+   "Beck's London Tube map, 1933"
+  ],
+  "e": "Charles Dupin, 1826."
+ },
+ {
+  "t": "24 – Maps",
+  "T": "Choropleth pitfalls",
+  "s": "Data Viz 24 – Maps",
+  "q": "A choropleth of the COUNT of people in poverty mostly shows what?",
+  "a": "Where people live",
+  "w": [
+   "Where poverty rates are high",
+   "Which counties are largest",
+   "Where data are missing"
+  ],
+  "e": "Correlation with population is 0.97. Shade rates; show counts with symbols."
+ },
+ {
+  "t": "24 – Maps",
+  "T": "Choropleth pitfalls",
+  "s": "Data Viz 24 – Maps",
+  "q": "LA County has the most people in poverty, but its rate is near the national rate. The fix?",
+  "a": "Shade rates, show counts with symbols",
+  "w": [
+   "Use a rainbow colormap for counts",
+   "Shade the counts with more classes",
+   "Use a 3D extruded county map"
+  ],
+  "e": "Pitfall: mapping counts. Choropleths should show rates (normalized values)."
+ },
+ {
+  "t": "24 – Maps",
+  "T": "Choropleth pitfalls",
+  "s": "Data Viz 24 – Maps",
+  "q": "Five classes each, same data. Which method puts equal NUMBERS of counties in each class?",
+  "a": "Quantiles",
+  "w": [
+   "Equal interval",
+   "Natural breaks",
+   "Standard deviation"
+  ],
+  "e": "Equal interval = equal widths; quantiles = equal counts; natural breaks = gaps in the data."
+ },
+ {
+  "t": "24 – Maps",
+  "T": "Choropleth pitfalls",
+  "s": "Data Viz 24 – Maps",
+  "q": "Which classification method uses classes of equal width?",
+  "a": "Equal interval",
+  "w": [
+   "Quantiles",
+   "Natural breaks",
+   "Value-by-alpha"
+  ],
+  "e": "Class breaks change the picture (the darkest class held 0.1%, 20% or 2.5% of counties). Say which you used."
+ },
+ {
+  "t": "24 – Maps",
+  "T": "Choropleth pitfalls",
+  "s": "Data Viz 24 – Maps",
+  "q": "Trump won 86% of the land but 51% of the two-party vote. Which pitfall?",
+  "a": "Big, empty areas get the most ink",
+  "w": [
+   "Mapping counts instead of rates",
+   "A rainbow colormap for margins",
+   "Using the Mercator projection"
+  ],
+  "e": "Land doesn't vote, people do. Same story as Kerry vs. Bush 2004."
+ },
+ {
+  "t": "24 – Maps",
+  "T": "Choropleth pitfalls",
+  "s": "Data Viz 24 – Maps",
+  "q": "Harris won 19 of 49 states but only 448 of 3,109 counties. This is the…",
+  "a": "Modifiable areal unit problem",
+  "w": [
+   "The ecological fallacy problem",
+   "Simpson's paradox in voting",
+   "Overplotting of county points"
+  ],
+  "e": "MAUP: changing boundaries or aggregation level changes the picture. Say which units and why."
+ },
+ {
+  "t": "24 – Maps",
+  "T": "Alternatives",
+  "s": "Data Viz 24 – Maps",
+  "q": "'Land doesn't vote, people do' uses circles sized by votes cast. What map type?",
+  "a": "Proportional symbols",
+  "w": [
+   "Choropleth of totals",
+   "Isoline (contour) map",
+   "Tile grid map of totals"
+  ],
+  "e": "Proportional symbols: circle area = total. Watch out for overlap in dense areas."
+ },
+ {
+  "t": "24 – Maps",
+  "T": "Alternatives",
+  "s": "Data Viz 24 – Maps",
+  "q": "What is the main risk of a dot density map (one dot = 5,000 votes)?",
+  "a": "Random dots look like real locations",
+  "w": [
+   "Dots hide all of the small states",
+   "It can only show rates, not totals",
+   "It needs a rainbow colormap to work"
+  ],
+  "e": "Recap: random placement looks like real locations."
+ },
+ {
+  "t": "24 – Maps",
+  "T": "Alternatives",
+  "s": "Data Viz 24 – Maps",
+  "q": "Value-by-alpha maps do what to sparsely populated counties?",
+  "a": "Fade them out",
+  "w": [
+   "Make them brighter",
+   "Enlarge them",
+   "Remove their borders"
+  ],
+  "e": "Roth, Woodruff & Johnson (2010): opacity encodes population, so empty land doesn't dominate."
+ },
+ {
+  "t": "24 – Maps",
+  "T": "Alternatives",
+  "s": "Data Viz 24 – Maps",
+  "q": "A 3 × 3 color map of poverty rate × population growth is a…",
+  "a": "Bivariate choropleth",
+  "w": [
+   "Cartogram",
+   "Dot density map",
+   "Isopleth map"
+  ],
+  "e": "Two variables, 3 × 3 colors."
+ },
+ {
+  "t": "24 – Maps",
+  "T": "Cartograms",
+  "s": "Data Viz 24 – Maps",
+  "q": "What is a cartogram?",
+  "a": "Areas resized by a data value",
+  "w": [
+   "Areas shaded by a data value",
+   "Lines of equal value",
+   "Points sized by magnitude"
+  ],
+  "e": "Areas scaled and distorted by data. First: Levasseur, 1868."
+ },
+ {
+  "t": "24 – Maps",
+  "T": "Cartograms",
+  "s": "Data Viz 24 – Maps",
+  "q": "Why use a tile grid map instead of a geographic map?",
+  "a": "Every state is equally visible",
+  "w": [
+   "It keeps the true shapes",
+   "It shows exact distances",
+   "It preserves adjacency exactly"
+  ],
+  "e": "Every state gets the same square. Loses true shape and adjacency."
+ },
+ {
+  "t": "24 – Maps",
+  "T": "Cartograms",
+  "s": "Data Viz 24 – Maps",
+  "q": "Main weakness of diffusion cartograms (Gastner & Newman)?",
+  "a": "Hard to read values or find places",
+  "w": [
+   "Can only show land area",
+   "Always need a rainbow colormap",
+   "Only work for two variables"
+  ],
+  "e": "Recap: memorable overview, but hard to read exact values or find places."
+ },
+ {
+  "t": "24 – Maps",
+  "T": "Projections",
+  "s": "Data Viz 24 – Maps",
+  "q": "Which projection class preserves area?",
+  "a": "Equal-area",
+  "w": [
+   "Conformal",
+   "Azimuthal",
+   "Mercator"
+  ],
+  "e": "Azimuthal = direction, equal-area = area, conformal = local shapes."
+ },
+ {
+  "t": "24 – Maps",
+  "T": "Projections",
+  "s": "Data Viz 24 – Maps",
+  "q": "Which projection class preserves local shapes (angles)?",
+  "a": "Conformal",
+  "w": [
+   "Equal-area",
+   "Azimuthal",
+   "Myriahedral"
+  ],
+  "e": "Mercator is conformal: local shapes kept, areas near the poles blown up."
+ },
+ {
+  "t": "24 – Maps",
+  "T": "Projections",
+  "s": "Data Viz 24 – Maps",
+  "q": "Which projection class preserves direction from a center point?",
+  "a": "Azimuthal",
+  "w": [
+   "Conformal",
+   "Equal-area",
+   "Cylindrical"
+  ],
+  "e": "Azimuthal projections preserve direction."
+ },
+ {
+  "t": "24 – Maps",
+  "T": "Projections",
+  "s": "Data Viz 24 – Maps",
+  "q": "On Mercator, what happens to a 5000 km circle around Paris as it goes north?",
+  "a": "It gets stretched larger",
+  "w": [
+   "It shrinks to a point",
+   "It stays the same size",
+   "It turns into a square"
+  ],
+  "e": "Mercator inflates area toward the poles (it's conformal, not equal-area)."
+ },
+ {
+  "t": "24 – Maps",
+  "T": "Projections",
+  "s": "Data Viz 24 – Maps",
+  "q": "Why do all flat maps distort something?",
+  "a": "A sphere tears when flattened",
+  "w": [
+   "Latitude lines are not parallel",
+   "GeoJSON stores only polygons",
+   "Screens use RGB color"
+  ],
+  "e": "You can't flatten a sphere without tearing or stretching. Pick a projection by what it preserves."
+ },
+ {
+  "t": "24 – Maps",
+  "T": "Which map when",
+  "s": "Data Viz 24 – Maps",
+  "q": "Showing rates per region (e.g. % in poverty) — which map type?",
+  "a": "Choropleth",
+  "w": [
+   "Proportional symbols",
+   "Dot density",
+   "Schematic map"
+  ],
+  "e": "Recap: choropleth for rates per region; watch counts, class breaks, empty areas, units."
+ },
+ {
+  "t": "24 – Maps",
+  "T": "Which map when",
+  "s": "Data Viz 24 – Maps",
+  "q": "Showing totals per region (e.g. votes cast) — which map type?",
+  "a": "Proportional symbols",
+  "w": [
+   "Choropleth of totals",
+   "Isoline (contour) map",
+   "Tile grid map of totals"
+  ],
+  "e": "Totals → symbols. Rates → choropleth."
+ }
+]

@@ -1,6 +1,6 @@
 global.window={}; require('/home/claude/study-daily/notes.js');
 const N=window.NOTES.dataviz, fs=require('fs');
-const order=["D3 essentials","Vega-Lite essentials","D3 layouts & maps","01","03","04","07","09","11","12","Class activities","15","16","17","18","19","21 · Tabular","21 · Trees"];
+const order=["01","03","04","07","09","11","12","D3 essentials","Vega-Lite essentials","D3 layouts & maps","Class activities","15","16","17","18","19","21 · Tabular","21 · Trees","23","24"];
 const sorted=order.map(o=>N.find(n=>n.t.startsWith(o))).filter(Boolean);
 const size=process.argv[2]||"6.4";
 const html=`<!doctype html><html><head><meta charset="utf-8"><style>

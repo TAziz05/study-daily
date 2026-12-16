@@ -118,6 +118,23 @@ dataviz: [
 <li><b>Force-directed</b>: repulsion C·m₁m₂/d² on all pairs (2× distance → ¼ force); springs C·(d−L) on edges only. O(n²) per step → <b>Barnes–Hut</b> O(n log n). Local minima → simulated annealing. Dense graphs → hairball.</li>
 <li><b>Matrix</b> for large/dense graphs and adjacency (needs good ordering — clustering); <b>node-link</b> for paths in small sparse graphs. NodeTrix hybrid.</li>
 <li>Edge bundling (hard to trace one edge), arc, chord, <b>Sankey</b> (flow width), PivotGraph, motif glyphs.</li></ul>`},
+{t:"23 · Set visualization", h:`<ul>
+<li>Sets are <b>categorical</b> data. <b>Partition</b> = one value per item (one color per brick); <b>overlapping</b> = item in many sets (47% of movies have 2+ genres).</li>
+<li>Ops: union A∪B (either), intersection A∩B (both), difference A\B (in A, not B). Tasks: about <b>items</b> (which sets?), about <b>sets/overlaps</b> (sizes, largest combo, A inside B?), about <b>attributes</b> (are Drama∩Romance rated higher?).</li>
+<li><b>Venn</b>: all possible regions, <b>2ⁿ−1</b> (3→7, 4→15, 7→127); OK for 2–3 sets. <b>Euler</b>: only existing overlaps. Area-proportional: exact is impossible with circles for 3+ sets → <b>ellipses</b> fit better.</li>
+<li><b>Parallel sets</b>: PC for categorical data (few values, no order); boxes = frequency, ribbons colored by active dimension; relationships, not outliers; like Sankey.</li>
+<li><b>Pairwise matrix</b>: scalable, no 3+-way overlaps, no attributes. <b>OnSet</b>/linear diagrams: membership per item; many sets, few items. <b>Radial Sets</b>: segments = sets, ribbons = overlaps; hard to read one combination.</li>
+<li><b>UpSet</b>: matrix column = one combination, bar = its size; sorted, empty ones dropped; many sets + attributes. Breaks at dozens of sets with many nonempty combos.</li>
+<li>Fixed positions (maps, graphs): <b>LineSets</b> (curve through members), <b>Bubble Sets</b> (outline), <b>Kelp</b>/KelpFusion — tangle with many sets.</li></ul>`},
+{t:"24 · Maps", h:`<ul>
+<li>Only use a map when position matters — it costs you the position channel. Route maps (Agrawala &amp; Stolte): straighten lines, snap turns to 90°, expand turn regions, shrink long roads. <b>Tube map</b> (Beck 1933): connections, not distances.</li>
+<li>Points: quantitative → <b>size</b>, categorical → <b>hue</b>. Overplotting → <b>hexbin</b>/kernel density (bin size changes the story). No rainbow: invents borders; one hue light→dark.</li>
+<li>Uncertainty: hurricane <b>cone</b> = where the center stays 60–70% of the time (not size/damage). <b>Value-suppressing palette</b>: less certain → fewer, grayer colors.</li>
+<li><b>Isopleth</b>/isolines (Halley 1701) for values measured everywhere. <b>Choropleth</b> (Dupin 1826) = areas shaded by value.</li>
+<li>Choropleth pitfalls: (1) <b>counts</b> just map population → shade <b>rates</b>, show counts with symbols; (2) <b>class breaks</b>: equal interval = equal widths, quantiles = equal counts, natural breaks = gaps — say which; (3) <b>big empty areas</b> get the ink (86% land vs 51% vote); (4) <b>MAUP</b>: units/boundaries change the picture.</li>
+<li>Alternatives: <b>proportional symbols</b> (totals; overlap), <b>dot density</b> (random dots look real), <b>value-by-alpha</b> (fade sparse areas), <b>bivariate</b> 3×3 colors.</li>
+<li><b>Cartogram</b> = areas resized by data (Levasseur 1868; diffusion, Gastner–Newman): memorable, hard to read values. <b>Tile grid</b>: every state equal; loses shape/adjacency.</li>
+<li>Projections: sphere tears when flattened. <b>Azimuthal</b> = direction, <b>equal-area</b> = area, <b>conformal</b> = local shape (Mercator: inflates poles).</li></ul>`},
 ],
 "jp-final": [
 {t:"Exam format (from sensei)", h:`<ul>

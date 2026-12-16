@@ -179,6 +179,7 @@ code{background:var(--surface-2);padding:1px 5px;border-radius:5px;font-size:.92
 .mknav button{min-width:34px;height:32px;padding:0 8px;border-radius:8px;border:1.5px solid var(--line);background:var(--surface);color:var(--ink);font:inherit;font-size:13px;cursor:pointer}
 .mknav button.some{border-color:var(--c)} .mknav button.full{background:var(--c);border-color:var(--c);color:#fff} .mknav button.cur{outline:2px solid var(--ink);outline-offset:1px}
 .mktime{font:600 18px ui-monospace,Menlo,monospace;padding:4px 10px;border-radius:8px;background:var(--surface-2)} .mktime.low{color:var(--bad)}
+.mkpick{display:grid;gap:8px;margin-top:10px}.mkpick .btn{display:flex;flex-direction:column;align-items:flex-start;text-align:left;padding:10px 14px}.mkpick .btn span{font-weight:400;font-size:13px;opacity:.8}
 .mkbox{border:1.5px solid var(--line);border-radius:8px;padding:8px 12px;margin:6px 0 10px;font-size:16px}
 .btn.sel,.choice.sel{border-color:var(--c)!important;background:color-mix(in srgb,var(--c) 14%,var(--surface))!important}
 .passage{white-space:pre-wrap;font-size:17px;line-height:1.9;background:var(--surface-2);border-radius:12px;padding:14px 16px;margin:10px 0}
@@ -301,7 +302,7 @@ const TRACKS = [
      {name:"Midterm review", n:4, f:isL("Midterm Review")},
      {name:"Before the midterm (incl. D3)", n:4, f:q => isPre(q) && q.L !== "Midterm Review"},
      {name:"Tasks, critique, views, filtering", n:5, f:q => isPost(q) && /^(1[5-8]|Activity)/.test(q.L)},
-     {name:"Final boss: aggregation, tables, graphs", n:6, f:q => isPost(q) && /^(19|21)/.test(q.L)},
+     {name:"Final boss: aggregation, tables, graphs, sets, maps", n:6, f:q => isPost(q) && /^(19|21|23|24)/.test(q.L)},
    ],
    examDesc:"About a third from before the midterm (half of those straight from the midterm, a little D3/Vega-Lite), two thirds from the lectures and activities after the midterm.",
    examParts:[
@@ -309,7 +310,7 @@ const TRACKS = [
      {f:isL("15 – Tasks, Design & Evaluation"), n:1}, {f:isL("17 – Views"), n:1}, {f:isL("19 – Aggregation"), n:1},
      {f:isL("15 – Tasks, Design & Evaluation"), n:3}, {f:isL("16 – Critiquing a Vis"), n:2},
      {f:isL("17 – Views"), n:2}, {f:isL("18 – Filtering"), n:2}, {f:isL("19 – Aggregation"), n:3},
-     {f:isL("21 – Tabular Data"), n:2}, {f:isL("21 – Trees & Graphs"), n:2},
+     {f:isL("21 – Tabular Data"), n:2}, {f:isL("21 – Trees & Graphs"), n:2}, {f:isL("23 – Set Visualization"), n:2}, {f:isL("24 – Maps"), n:2},
      {f:q => isPost(q) && /^Activity/.test(q.L), n:2},
    ]},
   {key:"jp-final", bank:"japanese", name:"Japanese", tag:"Final", short:"期末", exam:"2026-12-17T13:00",
@@ -1153,13 +1154,18 @@ function renderRun(){
   run = null; exam = null;
   const c = C(), R = state.runs[c.key] || {n:0, wins:0, best:0}, E = state.exams[c.key] || [];
   const last = E[E.length-1], best = E.reduce((m,e)=>Math.max(m, Math.round(100*e.got/e.n)), 0);
-  const MI = mockFor(c), MH = state.mocks[c.key] || [], ML = MH[MH.length - 1];
+  const MI = mockFor(c), MH = state.mocks[c.key] || [];
+  const lastOf = sz => { const e = MH.filter(x => (x.size || "full") === sz).pop(); return e ? ` · last ${e.got}/${e.n} (${Math.round(100 * e.got / e.n)}%)` : ""; };
   view.innerHTML = `${MI ? `<div class="card modecard" style="--c:var(--${c.bank})">
       <div class="subj"><span class="dot"></span>Mock final · full length</div>
-      <h3>${MI.mins} minutes, timed, new questions every time</h3>
+      <h3>Timed, new questions every time</h3>
       <p class="muted" style="margin:0">${esc(MI.desc)}</p>
-      <p class="small muted">${MH.length ? `${MH.length} taken · last ${ML.got}/${ML.n} (${Math.round(100 * ML.got / ML.n)}%)` : "Not taken yet."} Your answers save as you go, so you can leave and come back — the clock keeps running.</p>
-      <div class="actions"><button class="btn" id="goMock">Start mock final</button></div></div>` : ""}${c.examParts ? `<div class="card modecard" style="--c:var(--${c.bank})">
+      <p class="small muted">Answers save as you go, so you can leave and come back — the clock keeps running.</p>
+      <div class="mkpick">
+        <button class="btn" data-mk="full">Full · ${MI.mins} min<span>${esc(MI.full)}${lastOf("full")}</span></button>
+        <button class="btn ghost" data-mk="30">30 min<span>${esc(MI.m30)}${lastOf("30")}</span></button>
+        <button class="btn ghost" data-mk="10">10 min<span>${esc(MI.m10)}${lastOf("10")}</span></button>
+      </div></div>` : ""}${c.examParts ? `<div class="card modecard" style="--c:var(--${c.bank})">
       <div class="subj"><span class="dot"></span>Quick practice exam</div>
       <h3>30 questions shaped like the final</h3>
       <p class="muted" style="margin:0">${esc(c.examDesc)} No feedback until the end, then a score by lesson and every miss explained.</p>
@@ -1167,21 +1173,22 @@ function renderRun(){
       <div class="actions"><button class="btn" id="goExam">Start exam</button></div></div>` : ""}
     <div class="card modecard" style="--c:var(--${c.bank})">
       <div class="subj"><span class="dot"></span>Finals Run</div>
-      <h3>Five stages. Three hearts. One 50/50 and one Skip.</h3>
+      <h3>${["","One","Two","Three","Four","Five","Six"][c.run.length]} stages. Three hearts. One 50/50 and one Skip.</h3>
       <p class="muted" style="margin:0">${c.run.map((s,k)=>`${k+1}. ${esc(s.name)}`).join(" → ")}. Each stage needs ${c.run[0].n} right answers (the boss needs ${c.run[c.run.length-1].n}); every miss costs a heart.</p>
       <p class="small muted">${R.n ? `${R.n} run${R.n>1?"s":""} · ${R.wins} win${R.wins===1?"":"s"} · best score ${R.best}` : "No runs yet."}</p>
       <div class="actions"><button class="btn" id="goRunStart">Start run</button></div></div>`;
   $("#goRunStart").onclick = () => startRun(c);
   const ge = $("#goExam"); ge && (ge.onclick = () => startExam(c));
-  const gm = $("#goMock"); gm && (gm.onclick = () => startMock(c));
+  view.querySelectorAll("[data-mk]").forEach(b => b.onclick = () => startMock(c, b.dataset.mk));
 }
 
 // ---------- mock final (full-length, timed, randomized) ----------
 const MOCK_INFO = {
-  dataviz: {mins:120, title:"Mock final · Data Visualization", desc:"Full length: about 1.5× the midterm (20 numbered questions, ~80 parts, ~100 points). About 1/3 from before the midterm (half of that from the midterm itself, plus one D3/Vega-Lite question) and 2/3 from after it. Mostly multiple choice plus short write-in parts you grade yourself against the model answer at the end. Have your cheat sheet out."},
-  "jp-final": {mins:120, title:"Mock final · 日本語 期末試験", desc:"Full length like the real final: 85 points. 1. 聴解 — three conversations (予約の電話・店での注文・旅行の相談) read aloud by your browser, twice each. 2. 文法 (敬語). 3. 読解 — a travel guide and a 日本らしさ passage. 4. ミニ作文. You may use the red book, just like the real exam."},
+  dataviz: {mins:120, title:"Mock final · Data Visualization", full:"20 questions, ~80 parts, ~100 pts", m30:"9 questions, ~30 parts", m10:"4 questions, 12 multiple choice", desc:"Full length: about 1.5× the midterm (20 numbered questions, ~80 parts, ~100 points). About 1/3 from before the midterm (half of that from the midterm itself, plus one D3/Vega-Lite question) and 2/3 from after it. Mostly multiple choice plus short write-in parts you grade yourself against the model answer at the end. Have your cheat sheet out. Your professor says the real one shouldn't take the full time — aim to finish in about 75–90 minutes and use the rest to check."},
+  "jp-final": {mins:120, title:"Mock final · 日本語 期末試験", full:"聴解 ×3, 文法, 読解 ×2, ミニ作文 · 85 pts", m30:"聴解 ×1, 文法, 読解 ×1 · no 作文", m10:"聴解 ×1 + 敬語 · good before bed", desc:"Full length like the real final: 85 points. 1. 聴解 — three conversations (予約の電話・店での注文・旅行の相談) read aloud by your browser, twice each. 2. 文法 (敬語). 3. 読解 — a travel guide and a 日本らしさ passage. 4. ミニ作文. You may use the red book, just like the real exam."},
 };
 const mockFor = c => MOCK_INFO[c.key];
+const MOCK_SIZES = {full:{label:"Full mock final"}, "30":{label:"30-minute mock", mins:30}, "10":{label:"10-minute mock", mins:10}};
 let mockTick = null;
 const normJa = s => String(s || "").normalize("NFKC").replace(/[\s。、，．,.「」！!？?]/g, "").trim();
 
@@ -1191,29 +1198,35 @@ function mcPart(q, salt, pts){
 }
 function writePart(q, pts){ return {type:"write", q:q.q, a:q.a, model:q.a, e:q.e || "", pts, qid:q.id, L:q.L}; }
 
-function buildVizMock(c, seed){
+function buildVizMock(c, seed, size = "full"){
   const avoid = new Set(), qs = all(c);
   const lessonsOf = f => [...new Set(qs.filter(f).map(q => q.L))];
   // ~1/3 before the midterm (half of it from the midterm itself, one D3/Vega-Lite question), ~2/3 after
   const pre = shuffled(lessonsOf(q => isPre(q) && q.L !== "Midterm Review" && !/^D3/.test(q.L)).sort(), seed).slice(0, 2);
   const d3 = shuffled(["D3 & Vega-Lite","D3 Layouts & Maps"], seed + 1).slice(0, 1);
-  const post = ["15 – Tasks, Design & Evaluation","15 – Tasks, Design & Evaluation","16 – Critiquing a Vis","17 – Views","17 – Views","18 – Filtering","18 – Filtering","19 – Aggregation","19 – Aggregation","21 – Tabular Data","21 – Trees & Graphs","21 – Trees & Graphs"];
+  const post = ["15 – Tasks, Design & Evaluation","15 – Tasks, Design & Evaluation","16 – Critiquing a Vis","17 – Views","17 – Views","18 – Filtering","19 – Aggregation","19 – Aggregation","21 – Tabular Data","21 – Trees & Graphs","23 – Set Visualization","24 – Maps"];
   const postAct = shuffled(lessonsOf(q => isPost(q) && /^Activity/.test(q.L)).sort(), seed + 3).slice(0, 2);
-  const plan = [
+  let plan = [
     ...["Midterm Review","Midterm Review","Midterm Review"].map(L => ({L, g:"Before the midterm"})),
     ...pre.map(L => ({L, g:"Before the midterm"})), ...d3.map(L => ({L, g:"Before the midterm"})),
     ...post.map(L => ({L, g:"After the midterm"})), ...postAct.map(L => ({L, g:"After the midterm"})),
   ];
+  if (size !== "full") { // mini: same 1/3 – 2/3 split, fewer questions
+    const nPre = size === "30" ? 3 : 1, nPost = size === "30" ? 6 : 3;
+    const preP = plan.filter(p => p.g === "Before the midterm"), postP = [...new Map(plan.filter(p => p.g === "After the midterm").map(p => [p.L, p])).values()];
+    plan = [...shuffled(preP.map((_, i) => i), seed + 7).slice(0, nPre).sort((a, b) => a - b).map(i => preP[i]),
+            ...shuffled(postP.map((_, i) => i), seed + 8).slice(0, nPost).sort((a, b) => a - b).map(i => postP[i])];
+  }
   // midterm-style: before-midterm questions first, then after — like a real exam, not shuffled by topic
   const sections = [];
   plan.forEach((p, k) => {
-    const s = seed + k * 101, n = 2 + (hash(p.L + s) % 3); // 2–4 multiple-choice parts + 1 write-in
+    const s = seed + k * 101, n = size === "10" ? 3 : size === "30" ? 2 + (hash(p.L + s) % 2) : 2 + (hash(p.L + s) % 3); // multiple-choice parts (+1 write-in)
     const pool = shuffled(qs.filter(q => q.L === p.L && !avoid.has(q.id)).map(q => q.id).sort(), s).map(id => BY_ID[id]);
     if (!pool.length) return;
     const wr = pool.find(q => q.a.length <= 60 && !/^(True|False|Yes|No)$/i.test(q.a) && !q.tf);
     const parts = [];
     for (const q of pool) { if (parts.length >= n) break; if (q === wr) continue; parts.push(mcPart(q, "mock" + s, 1)); avoid.add(q.id); }
-    if (wr && parts.length >= 2) { parts.splice(1 + (s % parts.length), 0, writePart(wr, 2)); avoid.add(wr.id); }
+    if (wr && parts.length >= 2 && (size === "full" || (size === "30" && k % 2 === 0))) { parts.splice(1 + (s % parts.length), 0, writePart(wr, 2)); avoid.add(wr.id); }
     sections.push({title:`Question ${sections.length + 1}`, L:p.L, g:p.g, parts});
   });
   return sections;
@@ -1224,12 +1237,14 @@ function readingParts(r, ptsTf, ptsMc, ptsQa){
     : q.type === "mc" ? {type:"mc", q:q.q, a:q.a, opts:shuffled([q.a, ...q.w], hash(q.q + r.t)), e:q.e || "", pts:ptsMc}
     : {type:"qa", q:q.q, model:q.model, pts:ptsQa});
 }
-function buildJpMock(c, seed){
+function buildJpMock(c, seed, size = "full"){
+  const full = size === "full", mini = size === "10";
   const M = window.MOCK_JP, R = window.READINGS || [], sections = [];
   const rnd = rng(seed);
   const pickOne = arr => arr[Math.floor(rnd() * arr.length)];
   // 1. 聴解
-  const listen = ["予約の電話","店での注文","旅行の相談"].map(topic => pickOne([
+  const topics = full ? ["予約の電話","店での注文","旅行の相談"] : [pickOne(["予約の電話","店での注文","旅行の相談"])];
+  const listen = topics.map(topic => pickOne([
     ...M.listening.filter(x => x.topic === topic),
     ...R.filter(x => x.t.includes(topic) && x.t.startsWith("聴解")).map(x => ({topic, t:x.t, text:x.text, qs:x.qs})),
   ]));
@@ -1237,22 +1252,24 @@ function buildJpMock(c, seed){
   // 2. 文法（敬語）
   const used = new Set(), take = (f, n, s) => pick(c, f, n, seed + s, used).map(id => BY_ID[id]);
   const keigoMc = [
-    ...take(q => q.L === "Quartet I Exam Review" && /Special keigo|Who does/.test(q.t), 7, 11),
-    ...take(isL("Quartet I Grammar Check"), 4, 12),
-    ...take(q => qg("Quartet I L3")(q) && !/^Workbook/.test(q.T || ""), 3, 13),
+    ...take(q => q.L === "Quartet I Exam Review" && /Special keigo|Who does/.test(q.t), full ? 7 : mini ? 2 : 3, 11),
+    ...take(isL("Quartet I Grammar Check"), full ? 4 : mini ? 1 : 2, 12),
+    ...take(q => qg("Quartet I L3")(q) && !/^Workbook/.test(q.T || ""), full ? 3 : mini ? 1 : 2, 13),
   ];
   sections.push({title:"文法 A", group:"文法", L:"文法", desc:"正しいものをえらびなさい。", parts:keigoMc.map(q => mcPart(q, "mk" + seed, 1.5))});
-  const kg = shuffled(M.keigo.map((_, i) => i), seed + 5).slice(0, 6).map(i => M.keigo[i]);
+  const kg = shuffled(M.keigo.map((_, i) => i), seed + 5).slice(0, full ? 6 : mini ? 2 : 3).map(i => M.keigo[i]);
   sections[sections.length - 1].parts.forEach(p => p.pts = 1);
   sections.push({title:"文法 B", group:"文法", L:"文法", desc:"下線の動詞を（ ）の敬語に変えて、文を書き直しなさい。",
     parts:kg.map(([q, form, a, alts]) => ({type:"keigo", q:`${q}（${form}）`, a, alts, model:a, pts:1.5}))});
-  const wb = take(q => /^Quartet I L[123]$/.test(q.L) && /^Workbook/.test(q.T || "") && !q.tf && q.a.length <= 14, 6, 14);
+  if (mini) return sections;
+  const wb = take(q => /^Quartet I L[123]$/.test(q.L) && /^Workbook/.test(q.T || "") && !q.tf && q.a.length <= 14, full ? 6 : 3, 14);
   sections.push({title:"文法 C", group:"文法", L:"文法", desc:"【＿＿】に入る言葉を書きなさい。（ワークブックから）",
     parts:wb.map(q => ({type:"write", q:q.q, a:q.a, model:q.a, e:q.e, pts:1, qid:q.id, L:q.L, ja:true}))});
   // 3. 読解
   const guides = [...M.reading.filter(x => x.topic === "トラベルガイド"), ...R.filter(x => x.t.startsWith("読解") && x.t.includes("トラベルガイド"))];
   const rashisa = [...M.reading.filter(x => x.topic === "日本らしさ"), ...R.filter(x => x.t.startsWith("読解") && x.t.includes("日本らしさ"))];
-  [pickOne(guides), pickOne(rashisa)].forEach((x, k) => sections.push({title:`読解 ${"AB"[k]}`, group:"読解", L:"読解", text:x.text, desc:`読んで、質問に答えなさい。「${x.t.replace(/^読解:\s*/, "")}」`, parts:readingParts(x, 1, 1.5, 2.5)}));
+  (full ? [pickOne(guides), pickOne(rashisa)] : [pickOne(rnd() < .5 ? guides : rashisa)]).forEach((x, k) => sections.push({title:`読解 ${"AB"[k]}`, group:"読解", L:"読解", text:x.text, desc:`読んで、質問に答えなさい。「${x.t.replace(/^読解:\s*/, "")}」`, parts:readingParts(x, 1, 1.5, 2.5)}));
+  if (!full) return sections;
   // 4. ミニ作文
   const E = pickOne(M.essays), box = shuffled(E.ex.slice(), seed + 9).slice(0, 6);
   const rest = sections.reduce((t, s) => t + s.parts.reduce((u, p) => u + p.pts, 0), 0);
@@ -1261,11 +1278,11 @@ function buildJpMock(c, seed){
   return sections;
 }
 
-function startMock(c){
+function startMock(c, size = "full"){
   const seed = Date.now() % 1e9;
-  const sections = c.key === "dataviz" ? buildVizMock(c, seed) : buildJpMock(c, seed);
+  const sections = c.key === "dataviz" ? buildVizMock(c, seed, size) : buildJpMock(c, seed, size);
   sections.forEach((s, i) => s.parts.forEach((p, j) => p.key = `${i}.${j}`));
-  state.mock = {c:c.key, start:Date.now(), mins:mockFor(c).mins, sections, i:0, ans:{}, plays:{}, self:{}, done:false};
+  state.mock = {c:c.key, size, start:Date.now(), mins:MOCK_SIZES[size].mins || mockFor(c).mins, sections, i:0, ans:{}, plays:{}, self:{}, done:false};
   save(); renderMock();
 }
 const mockTotal = m => m.sections.reduce((t, s) => t + s.parts.reduce((u, p) => u + p.pts, 0), 0);
@@ -1307,7 +1324,7 @@ function renderMock(){
   const nAns = m.sections.flatMap(s => s.parts).filter(p => answered(m, p)).length, nAll = m.sections.flatMap(s => s.parts).length;
   const isJa = m.c !== "dataviz";
   view.innerHTML = `<div class="card mock" style="--c:var(--${c.bank})">
-    <div class="row" style="align-items:center"><div class="subj" style="flex:1;margin:0"><span class="dot"></span>${esc(info.title)}</div><span class="mktime" id="mkTimer">${fmtLeft(mockLeft(m))}</span></div>
+    <div class="row" style="align-items:center"><div class="subj" style="flex:1;margin:0"><span class="dot"></span>${esc((m.size || "full") === "full" ? info.title : `${MOCK_SIZES[m.size].label} · ${c.short}`)}</div><span class="mktime" id="mkTimer">${fmtLeft(mockLeft(m))}</span></div>
     <div class="mknav">${m.sections.map((s, k) => { const full = s.parts.every(p => answered(m, p)), some = s.parts.some(p => answered(m, p));
       return `<button class="${k === m.i ? "cur" : ""} ${full ? "full" : some ? "some" : ""}" data-s="${k}" ${isJa ? 'lang="ja"' : ""}>${isJa ? esc(s.title) : k + 1}</button>`; }).join("")}</div>
     <div class="small muted" style="margin:6px 0 2px">${nAns}/${nAll} answered · ${mockTotal(m)} points · no feedback until you submit</div>
@@ -1382,7 +1399,7 @@ function renderMockResults(){
     <p>${pending.length ? `${pending.length} written answer${pending.length > 1 ? "s" : ""} below still need${pending.length > 1 ? "" : "s"} your grade — compare with the model answer and be honest.` : pct >= 90 ? "Exam-ready." : pct >= 75 ? "Solid. Go over the misses below." : "Go back over the weak sections below."} Time used: ${fmtLeft(m.used)} of ${m.mins}:00.</p></div>
     <h2 class="section-title">${isJa ? "By section" : "By lesson"}</h2>
     <div class="summary-grid breakdown">${Object.entries(groups).map(([g, [a, n]]) => `<div class="srow"><span class="name" ${ja(g)}>${esc(g)}</span><span class="res ${a === n ? "ok" : a / n >= .7 ? "na" : "no"}">${fmt(a)}/${fmt(n)}</span></div>`).join("")}</div>
-    <div class="actions"><button class="btn ghost" id="mkBack">Back</button><button class="btn" id="mkAgain">New mock exam</button></div></div>
+    <div class="actions"><button class="btn ghost" id="mkBack">Back</button><button class="btn" id="mkAgain">Another one</button></div></div>
     <div id="mkReview"></div>`;
   const box = $("#mkReview");
   m.sections.forEach((s, i) => {
@@ -1401,9 +1418,9 @@ function renderMockResults(){
     box.appendChild(card);
   });
   box.querySelectorAll("[data-g]").forEach(b => b.onclick = () => { m.self[b.dataset.g] = +b.dataset.x; save(); const y = window.scrollY; renderMockResults(); window.scrollTo({top:y}); });
-  if (!pending.length && !m.logged) { m.logged = true; const H = state.mocks[c.key] = state.mocks[c.key] || []; H.push({d:TODAY, got:fmt(got), n:tot}); award(c, "exam"); if (pct >= 90) award(c, "exam90"); save(); }
+  if (!pending.length && !m.logged) { m.logged = true; const H = state.mocks[c.key] = state.mocks[c.key] || []; H.push({d:TODAY, got:fmt(got), n:tot, size:m.size || "full"}); award(c, "exam"); if (pct >= 90) award(c, "exam90"); save(); }
   $("#mkBack").onclick = () => { state.mock = null; save(); renderRun(); };
-  $("#mkAgain").onclick = () => startMock(c);
+  $("#mkAgain").onclick = () => startMock(c, m.size || "full");
 }
 function essayReview(p, text){
   const used = (p.box || []).filter(x => text.includes(x)), checks = essayChecks(text);
