@@ -4,8 +4,8 @@ A personal study tool with three tracks: **Data Visualization (final)**, **Japan
 
 - **Today**: a short daily set per track, the same all day on a given device.
 - **Review**: missed questions come back 1, 3, 7 and 16 days later.
-- **Practice**: unlimited multiple choice or **flashcards**, by lesson or topic, with an option to drill only new/missed/shaky questions.
-- **Learn**: study notes per lecture/lesson, a printable Viz **cheat sheet**, Japanese **reading passages and listening scripts** (T/F, multiple choice, Q&A), **作文 practice** with live checks and a model answer, and browsable **vocab/kanji lists** with meanings hidden.
+- **Practice**: unlimited questions by lesson or topic — 4-choice, **6-choice (hard)**, **type the answer**, **flashcards**, and **Drills**: sort items into groups, put things in order, match pairs, fill in code, and endless generated calculations (D3 scales, data joins, bins, filters, graphs) with worked solutions.
+- **Learn**: a beginner **D3 & Vega-Lite tutorial** with live, editable code and visual scale/data-join helpers, study notes per lecture/lesson, a printable Viz **cheat sheet**, Japanese **reading passages and listening scripts** (T/F, multiple choice, Q&A), **作文 practice** with live checks and a model answer, and browsable **vocab/kanji lists** with meanings hidden.
 - **Run**: the Finals Run (five stages, three hearts, 50/50 and Skip) and a 30-question **practice exam** shaped like each final.
 - **Progress**: streak, accuracy, badges and bronze/silver/gold lesson stamps.
 - **Sync devices**: progress lives in each browser. Copy the sync code to move it to another device.

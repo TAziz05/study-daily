@@ -185,6 +185,35 @@ code{background:var(--surface-2);padding:1px 5px;border-radius:5px;font-size:.92
 .chk li{margin:3px 0}.chk .ok{color:var(--good)}.chk .no{color:var(--bad)}
 .countdown{font-size:13px;color:var(--muted)}
 @media print{body *{visibility:hidden}#printable,#printable *{visibility:visible}#printable{position:absolute;left:0;top:0;columns:2;column-gap:14px;font-size:8.5px;line-height:1.3}#printable h3{font-size:10px;margin:4px 0 2px}#printable ul,#printable ol{margin:0;padding-left:12px}.kt{font-size:8px}}
+.drillgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:8px}
+.drillbtn{display:flex;flex-direction:column;gap:3px;text-align:left;border:1.5px solid var(--line);border-radius:12px;background:var(--surface);padding:10px 12px;cursor:pointer;font:inherit;color:var(--ink)}
+.drillbtn:hover{border-color:var(--c)}.drillbtn .dk{font-size:11px;text-transform:uppercase;letter-spacing:.06em;color:var(--muted)}.drillbtn .dt{font-weight:600;font-size:14px}.drillbtn .ds{font-size:12px;color:var(--muted)}
+.dtitle{font-family:Fraunces,"Noto Sans JP",Georgia,serif;margin:6px 0 4px;font-size:20px}
+.clist{display:flex;flex-direction:column;gap:8px}
+.crow{border:1.5px solid var(--line);border-radius:12px;padding:10px 12px;display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.crow .ctext{flex:1 1 220px;font-size:15px}.crow .cfb{flex-basis:100%}.crow .cfb:empty{display:none}
+.crow.good{border-color:var(--good)}.crow.bad{border-color:var(--bad)}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chip{border:1.5px solid var(--line);background:var(--surface-2);border-radius:999px;padding:6px 12px;font:500 13px "IBM Plex Sans","Noto Sans JP",sans-serif;cursor:pointer;color:var(--ink)}
+.chip.on{background:var(--c);border-color:var(--c);color:#fff}
+.msel{flex:1 1 220px;margin:0}
+.typein{width:100%;font:16px "IBM Plex Sans","Noto Sans JP",sans-serif;padding:10px 12px;border:1.5px solid var(--line);border-radius:10px;background:var(--surface);color:var(--ink);margin-top:10px}
+.typein.small{flex:1 1 140px;margin:0;padding:8px 10px;font-size:15px}
+.frow code.ctext{flex:0 0 auto}
+.oans,.otiles{display:flex;flex-wrap:wrap;gap:6px;min-height:44px;padding:8px;border:1.5px dashed var(--line);border-radius:12px;margin-top:4px}
+.tile{border:1.5px solid var(--line);background:var(--surface);border-radius:10px;padding:8px 12px;font:15px "IBM Plex Sans","Noto Sans JP",sans-serif;cursor:pointer;color:var(--ink)}
+.tile.in{border-color:var(--c)}.tile.good{border-color:var(--good);background:color-mix(in srgb,var(--good) 12%,transparent)}.tile.bad{border-color:var(--bad);background:color-mix(in srgb,var(--bad) 12%,transparent)}
+.tile .num{display:inline-block;min-width:18px;font-weight:700;color:var(--c);margin-right:4px}
+.gen pre,.demo textarea.code{font:13px/1.45 Menlo,Consolas,monospace;background:var(--surface-2);border-radius:10px;padding:10px 12px;overflow-x:auto;margin:6px 0}
+.explain{margin-top:12px;padding:10px 12px;border-radius:10px;background:var(--surface-2);line-height:1.6;font-size:14px}
+.demo{margin:12px 0;border-top:1px solid var(--line);padding-top:10px}
+.demo textarea.code{width:100%;border:1.5px solid var(--line);color:var(--ink);resize:vertical}
+.sandbox{width:100%;height:270px;border:1.5px solid var(--line);border-radius:10px;background:#fff}
+.sn{width:64px;padding:4px 6px;font:14px Menlo,monospace;border:1.5px solid var(--line);border-radius:6px;background:var(--surface);color:var(--ink)}
+.jviz{margin-top:10px;font-size:13px}.jsum{display:flex;gap:8px;margin-bottom:6px}.jsum span{padding:3px 10px;border-radius:999px;font-weight:600}
+.jrow{display:grid;grid-template-columns:70px 70px 1fr 120px;gap:6px;padding:5px 8px;border-radius:8px;margin-bottom:4px}
+.up{background:color-mix(in srgb,#2f7d4f 18%,transparent)}.en{background:color-mix(in srgb,#2c6fbb 18%,transparent)}.ex{background:color-mix(in srgb,#c0392b 18%,transparent)}
+.seg{flex-wrap:wrap}
 @media (max-width:480px){
   nav.tabs button{font-size:13px;padding:8px 2px}
   .question{font-size:19px}
@@ -228,6 +257,8 @@ code{background:var(--surface-2);padding:1px 5px;border-radius:5px;font-size:.92
 
 <script src="questions.js"></script>
 <script src="notes.js"></script>
+<script src="drills.js"></script>
+<script src="tutorial.js"></script>
 <script>
 (() => {
 "use strict";
@@ -250,7 +281,7 @@ function inDaily(q){
 const TRACKS = [
   {key:"dataviz", bank:"dataviz", name:"Data Visualization", tag:"Final", short:"Viz", exam:"2026-12-17T15:30",
    blurb:"Whole semester, weighted after the midterm · cheat sheet allowed", filter:()=>true,
-   learn:["notes","cheatsheet"],
+   learn:["tutorial","notes","cheatsheet"],
    slots:[
      {key:"dv-mid",  name:"Midterm review", mark:"M", f:isL("Midterm Review")},
      {key:"dv-d3",   name:"D3, Vega-Lite & maps", mark:"D3", f:q => /^D3/.test(q.L)},
@@ -320,7 +351,7 @@ const STORE_KEY = "studyDaily.v1";
 const REVIEW_STEPS = [1, 3, 7, 16];
 
 // ---------- storage ----------
-function blank(){ return {days:{}, log:{}, review:{}, theme:null, cls:null, qs:{}, runs:{}, badges:{}, exams:{}, essays:{}, reads:{}}; }
+function blank(){ return {days:{}, log:{}, review:{}, theme:null, cls:null, qs:{}, runs:{}, badges:{}, exams:{}, essays:{}, reads:{}, drills:{}}; }
 function load(){ try { return Object.assign(blank(), JSON.parse(localStorage.getItem(STORE_KEY)) || {}); } catch(e){ return blank(); } }
 let state = load();
 function save(){ try { localStorage.setItem(STORE_KEY, JSON.stringify(state)); } catch(e){} }
@@ -439,8 +470,8 @@ function topicBefore(q){
   if (q.k) return `${q.L} · ${({grammar:"Grammar", kanji:"Kanji", vocab:"Vocabulary"})[q.k]}`;
   return q.L || q.t;
 }
-function questionCard(q, {stepsHtml="", mode, onDone, answered=null, salt="", quiet=false}){
-  const opts = choicesFor(q, salt);
+function questionCard(q, {stepsHtml="", mode, onDone, answered=null, salt="", quiet=false, hard=false}){
+  const opts = hard ? hardChoices(q, salt) : choicesFor(q, salt);
   const el = document.createElement("div");
   el.className = "card" + (q.subject==="japanese" ? " jp" : "");
   el.style.setProperty("--c", `var(--${q.subject})`);
@@ -448,7 +479,7 @@ function questionCard(q, {stepsHtml="", mode, onDone, answered=null, salt="", qu
     <div class="subj"><span class="dot"></span>${esc(C() ? C().name : q.subject)}</div>
     <div class="topic">${esc(answered !== null ? q.t : topicBefore(q))}</div>
     <div class="question" ${ja(q.q)}>${esc(q.q)}</div>
-    <div class="choices">${opts.map((o,i)=>`<button class="choice" data-v="${esc(o)}" ${ja(o)}><span class="key">${"ABCD"[i]}</span><span>${esc(o)}</span></button>`).join("")}</div>
+    <div class="choices">${opts.map((o,i)=>`<button class="choice" data-v="${esc(o)}" ${ja(o)}><span class="key">${"ABCDEF"[i]}</span><span>${esc(o)}</span></button>`).join("")}</div>
     <div class="fb"></div>`;
   const btns = [...el.querySelectorAll(".choice")];
   function reveal(chosen){
@@ -477,7 +508,7 @@ function questionCard(q, {stepsHtml="", mode, onDone, answered=null, salt="", qu
 document.addEventListener("keydown", e => {
   if (e.target.matches("input,textarea,select")) return;
   if (e.key === " " && $("#flip")) { e.preventDefault(); $("#flip").click(); return; }
-  const map = {"1":0,"2":1,"3":2,"4":3,"a":0,"b":1,"c":2,"d":3};
+  const map = {"1":0,"2":1,"3":2,"4":3,"5":4,"6":5,"a":0,"b":1,"c":2,"d":3,"e":4,"f":5};
   const opts = [...document.querySelectorAll(".choice")];
   if (e.key in map && opts[map[e.key]] && !opts[map[e.key]].disabled) { opts[map[e.key]].click(); return; }
   if (e.key === "Enter") { const n = document.querySelector(".actions .btn:not(.ghost)"); n && n.click(); }
@@ -624,12 +655,13 @@ function practiceHead(c){
   const head = document.createElement("div");
   head.className = "card"; head.style.marginBottom = "12px"; head.style.setProperty("--c", `var(--${c.bank})`);
   head.innerHTML = `<div class="row"><div class="subj" style="flex:1"><span class="dot"></span>Practice · unlimited</div>
-    <span class="small muted">${practice.mode === "cards" ? `${practice.cards} cards` : `${practice.stats.c}/${practice.stats.n}`} this session</span></div>
-    <div class="seg" role="group"><button data-m="quiz" aria-pressed="${practice.mode==="quiz"}">Multiple choice</button><button data-m="cards" aria-pressed="${practice.mode==="cards"}">Flashcards</button></div>
+    <span class="small muted">${practice.mode === "drills" ? "" : practice.mode === "cards" ? `${practice.cards} cards this session` : `${practice.stats.c}/${practice.stats.n} this session`}</span></div>
+    <div class="seg" role="group">${[["quiz","4 choices"],["hard","6 choices"],["type","Type it"],["cards","Flashcards"]].concat(trackDrills(c).length ? [["drills","Drills"]] : []).map(([m, l]) => `<button data-m="${m}" aria-pressed="${practice.mode===m}">${l}</button>`).join("")}</div>
     <label class="field" for="pLesson">Lesson</label><select id="pLesson">${lessonOptions(c)}</select>
     ${topicHtml ? `<label class="field" for="pTopic">${practice.lesson === "all" ? "Part of the course" : "Topic"}</label><select id="pTopic">${topicHtml}</select>` : ""}
     <label class="row small" style="margin-top:10px;gap:6px"><input type="checkbox" id="pWeak" ${practice.weak?"checked":""}> Only new, missed or shaky questions</label>`;
-  head.querySelectorAll("[data-m]").forEach(b => b.onclick = () => { practice.mode = b.dataset.m; practice.flipped = false; renderPractice(); });
+  head.querySelectorAll("[data-m]").forEach(b => b.onclick = () => { practice.mode = b.dataset.m; practice.flipped = false; practice.queue = []; drill = null; renderPractice(); });
+  if (practice.mode === "drills") head.querySelectorAll(".field, select, #pWeak, label.row").forEach(e => e.remove());
   return head;
 }
 function wirePractice(){
@@ -639,13 +671,18 @@ function wirePractice(){
 }
 function renderPractice(){
   const c = C();
+  if (practice.mode === "drills" && !trackDrills(c).length) practice.mode = "quiz";
+  if (practice.mode === "drills") { const head = practiceHead(c), body = document.createElement("div"); view.replaceChildren(head, body); return drill ? runDrill(c, body) : drillList(c, body); }
   let p = practicePool(c);
+  if (practice.mode === "type") p = p.filter(typeable);
   if (!p.length && practice.topic !== "all") { practice.topic = "all"; practice.queue = []; p = practicePool(c); }
   const head = practiceHead(c);
   if (!p.length) { const e = document.createElement("div"); e.className = "card empty"; e.innerHTML = `<h2>All caught up</h2><p>Nothing new, missed or shaky here. Untick the filter to keep going.</p>`; view.replaceChildren(head, e); wirePractice(); return; }
   if (!practice.queue.length || !practice.queue.every(id => p.some(q => q.id === id))) practice.queue = shuffled(p.map(q=>q.id), Date.now());
+  if (practice.mode === "type") { const q0 = BY_ID[practice.queue[0]]; const card = typeCard(q0, () => { practice.stats.n++; const s0 = state.qs[q0.id]; if (s0 && s0[0] && !state.review[q0.id]) practice.stats.c++; practice.queue.shift(); checkStamps(c); updateChrome(); renderPractice(); });
+    view.replaceChildren(practiceHead(c), card); wirePractice(); return; }
   const q = BY_ID[practice.queue[0]];
-  const card = practice.mode === "cards" ? flashCard(c, q) : questionCard(q, {mode:"practice", salt:String(practice.stats.n), onDone:(ok, chosen, actions)=>{
+  const card = practice.mode === "cards" ? flashCard(c, q) : questionCard(q, {mode:"practice", hard: practice.mode === "hard", salt:String(practice.stats.n), onDone:(ok, chosen, actions)=>{
     practice.stats.n++; if (ok) practice.stats.c++;
     practice.queue.shift(); updateChrome(); checkStamps(c);
     actions.innerHTML = `<button class="btn">Next →</button>`;
@@ -677,7 +714,7 @@ function flashCard(c, q){
 
 // ---------- learn: notes, cheat sheet, reading/listening, writing, word lists ----------
 let learn = {sec:null};
-const LEARN_LABEL = {notes:"Study notes", cheatsheet:"Cheat sheet", reading:"Reading & listening", writing:"作文 practice", words:"Words", kanji:"Kanji"};
+const LEARN_LABEL = {tutorial:"D3 & Vega-Lite basics", notes:"Study notes", cheatsheet:"Cheat sheet", reading:"Reading & listening", writing:"作文 practice", words:"Words", kanji:"Kanji"};
 function renderLearn(){
   const c = C();
   if (!learn.sec || !c.learn.includes(learn.sec)) learn.sec = c.learn[0];
@@ -688,7 +725,7 @@ function renderLearn(){
   head.querySelectorAll("[data-s]").forEach(b => b.onclick = () => { learn = {sec:b.dataset.s}; renderLearn(); });
   const body = document.createElement("div");
   view.replaceChildren(head, body);
-  ({notes:learnNotes, cheatsheet:learnCheat, reading:learnReading, writing:learnWriting, words:learnWords, kanji:learnWords})[learn.sec](c, body);
+  ({tutorial:learnTutorial, notes:learnNotes, cheatsheet:learnCheat, reading:learnReading, writing:learnWriting, words:learnWords, kanji:learnWords})[learn.sec](c, body);
 }
 function learnNotes(c, body){
   const N = (window.NOTES || {})[c.key] || [];
@@ -776,6 +813,203 @@ function learnWords(c, body){
   body.querySelectorAll(".hid").forEach(e => e.onclick = () => e.classList.remove("hid"));
   $("#wL").onchange = e => { learn.L = e.target.value; renderLearn(); };
   $("#wHide").onchange = e => { learn.hide = e.target.checked; renderLearn(); };
+}
+
+// ---------- answer checking helpers ----------
+const kataToHira = s => s.replace(/[ァ-ヶ]/g, ch => String.fromCharCode(ch.charCodeAt(0) - 0x60));
+const norm = s => kataToHira(String(s).normalize("NFKC").toLowerCase()).replace(/^(the|a|an)\s+/, "").replace(/[\s"'`“”‘’.,;:!?()（）「」『』。、・\-–—_\[\]{}<>\/\\|~*]/g, "");
+function lev(a, b){ const m = a.length, n = b.length, d = Array.from({length:m+1}, (_, i) => [i]); for (let j=1;j<=n;j++) d[0][j]=j;
+  for (let i=1;i<=m;i++) for (let j=1;j<=n;j++) d[i][j] = Math.min(d[i-1][j]+1, d[i][j-1]+1, d[i-1][j-1]+(a[i-1]===b[j-1]?0:1)); return d[m][n]; }
+function typedOk(input, answers){
+  const x = norm(input); if (!x) return false;
+  return answers.some(a => { const y = norm(a); if (x === y) return true; if (/[぀-ヿ一-龯]/.test(y)) return false;
+    return y.length >= 5 && lev(x, y) <= Math.floor(y.length / 6); });
+}
+function numOk(input, ans){
+  const s = String(input).trim().replace(/\s/g, ""); let v;
+  const f = /^(-?\d+(?:\.\d+)?)\/(\d+(?:\.\d+)?)$/.exec(s); v = f ? (+f[1]) / (+f[2]) : Number(s);
+  return s !== "" && isFinite(v) && Math.abs(v - ans) < 0.011;
+}
+const typeable = q => q.a.length <= 24 && !/[;:]/.test(q.a);
+
+// ---------- hard mode: 6 choices ----------
+function hardChoices(q, salt){
+  const c = C(), base = new Set([q.a, ...q.w].map(norm));
+  let cands = all(c).filter(o => o.L === q.L && o.id !== q.id && (!q.k || o.k === q.k) && !base.has(norm(o.a)) && o.T !== q.T);
+  if (cands.length < 2) cands = all(c).filter(o => o.L === q.L && o.id !== q.id && !base.has(norm(o.a)));
+  const extra = [...new Set(shuffled(cands, hash(q.id + "hard")).map(o => o.a))].filter(a => !base.has(norm(a))).slice(0, 2);
+  return shuffled([q.a, ...q.w, ...extra], hash(q.id + salt));
+}
+
+// ---------- type-the-answer card ----------
+function typeCard(q, onNext){
+  const el = document.createElement("div");
+  el.className = "card" + (q.subject==="japanese" ? " jp" : "");
+  el.style.setProperty("--c", `var(--${q.subject})`);
+  el.innerHTML = `<div class="topic">${esc(topicBefore(q))}</div>
+    <div class="question" ${ja(q.q)}>${esc(q.q)}</div>
+    <input class="typein" id="typeIn" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="Type your answer${q.subject==="japanese"?"（ひらがな OK）":""}">
+    <div class="fb"></div><div class="actions"><span class="small muted" style="margin-right:auto">Enter to check · close spelling counts</span><button class="btn ghost" id="giveUp">Show answer</button><button class="btn" id="checkT">Check</button></div>`;
+  setTimeout(() => {
+    const inp = el.querySelector("#typeIn"); inp.focus();
+    const finish = (ok, given) => {
+      record(q, ok, "practice"); inp.disabled = true;
+      el.querySelector(".topic").textContent = q.t;
+      el.querySelector(".fb").innerHTML = `<div class="feedback"><div class="verdict ${ok?"ok":"no"}">${ok?"Correct.":"Not quite."} The answer is <span ${ja(q.a)}>“${esc(q.a)}”</span>.</div><div ${ja(q.e)}>${esc(q.e)}</div><div class="src">Source: ${esc(q.s)}</div></div>`;
+      const act = el.querySelector(".actions");
+      act.innerHTML = `${!ok && given ? `<button class="btn ghost" id="override">I was right</button>` : ""}<span style="margin-right:auto"></span><button class="btn" id="nextT">Next →</button>`;
+      const ov = act.querySelector("#override"); if (ov) ov.onclick = () => { const s = state.qs[q.id]; if (s) s[0]++; const L = state.log[C().key]; if (L) L.c++; delete state.review[q.id]; save(); updateChrome(); toast("Counted as correct"); ov.remove(); };
+      act.querySelector("#nextT").onclick = onNext; act.querySelector("#nextT").focus();
+    };
+    const check = () => { const v = inp.value; if (!v.trim()) return; finish(typedOk(v, [q.a]), true); };
+    el.querySelector("#checkT").onclick = check;
+    el.querySelector("#giveUp").onclick = () => finish(false, false);
+    inp.addEventListener("keydown", e => { if (e.key === "Enter" && !e.isComposing) { e.preventDefault(); check(); } });
+  });
+  return el;
+}
+
+// ---------- drills ----------
+const DRILL_KIND = {classify:"Sort", order:"Order", match:"Match", fill:"Type", compute:"Calculate"};
+const trackDrills = c => (window.DRILLS || []).filter(d => d.track === c.key);
+let drill = null;
+function drillList(c, body){
+  const ds = trackDrills(c), order = (LESSONS[c.bank]||[]).map(l => l.L);
+  const groups = [...new Set(ds.map(d => d.L))].sort((a, b) => (order.indexOf(a) + 999 * (order.indexOf(a) < 0)) - (order.indexOf(b) + 999 * (order.indexOf(b) < 0)));
+  body.innerHTML = `<p class="small muted" style="margin:0 0 8px">Interactive practice: sort items into groups, put things in order, match pairs, type answers, and endless calculations with fresh numbers and worked steps.</p>` +
+    groups.map(g => `<div class="small muted" style="margin:14px 0 6px;font-weight:600">${esc(g)}</div><div class="drillgrid">${ds.filter(d => d.L === g).map(d => { const s = (state.drills||{})[d.id];
+      return `<button class="drillbtn" data-d="${d.id}"><span class="dk">${DRILL_KIND[d.type]}${d.endless?" · ∞":""}</span><span class="dt" ${ja(d.title)}>${esc(d.title)}</span><span class="ds">${s ? `best ${s.best}% · ${s.n}×` : "new"}</span></button>`; }).join("")}</div>`).join("");
+  body.querySelectorAll("[data-d]").forEach(b => b.onclick = () => { drill = {id:b.dataset.d}; renderPractice(); });
+}
+function recordDrill(d, got, tot){
+  state.drills = state.drills || {};
+  const s = state.drills[d.id] = state.drills[d.id] || {n:0, best:0};
+  const pct = tot ? Math.round(100 * got / tot) : 0;
+  s.n++; s.best = Math.max(s.best, pct); s.last = TODAY;
+  const L = state.log[C().key] = state.log[C().key] || {n:0, c:0}; L.n += tot; L.c += got;
+  save(); updateChrome(); return pct;
+}
+function runDrill(c, body){
+  const d = (window.DRILLS || []).find(x => x.id === drill.id);
+  if (!d) { drill = null; return drillList(c, body); }
+  const wrap = document.createElement("div"); wrap.className = "card drill" + (c.bank==="japanese" ? " jp" : "");
+  wrap.style.setProperty("--c", `var(--${c.bank})`);
+  let check, inner = "";
+  if (d.type === "classify") {
+    const items = d.pick ? shuffled(d.items, Date.now()).slice(0, d.pick) : shuffled(d.items, Date.now());
+    inner = `<div class="clist">${items.map((it, i) => `<div class="crow" data-i="${i}"><div class="ctext" ${ja(it[0])}>${esc(it[0])}</div><div class="chips">${d.cats.map((cat, k) => `<button class="chip" data-k="${k}" ${ja(cat)}>${esc(cat)}</button>`).join("")}</div><div class="cfb small"></div></div>`).join("")}</div>`;
+    check = () => { let got = 0; wrap.querySelectorAll(".crow").forEach(row => { const it = items[+row.dataset.i], sel = row.querySelector(".chip.on"), k = sel ? +sel.dataset.k : -1, ok = k === it[1];
+      if (ok) got++; row.classList.add(ok ? "good" : "bad"); row.querySelectorAll(".chip").forEach(ch => ch.disabled = true);
+      row.querySelector(".cfb").innerHTML = ok ? "✓" : `✗ → <b ${ja(d.cats[it[1]])}>${esc(d.cats[it[1]])}</b>`; }); return [got, items.length]; };
+    setTimeout(() => wrap.querySelectorAll(".crow").forEach(row => row.querySelectorAll(".chip").forEach(ch => ch.onclick = () => { row.querySelectorAll(".chip").forEach(x => x.classList.remove("on")); ch.classList.add("on"); })));
+  } else if (d.type === "order") {
+    let correct;
+    if (d.sentence) correct = d.sets[Math.floor(Math.random() * d.sets.length)];
+    else { const idx = shuffled(d.items.map((_, i) => i), Date.now()).slice(0, d.pick || d.items.length).sort((a, b) => a - b); correct = idx.map(i => d.items[i]); }
+    const tiles = shuffled(correct.map((t, i) => ({t, i})), Date.now() + 7);
+    let chosen = [];
+    inner = `<div class="small muted">Your order (tap a piece to take it back):</div><div class="oans" id="oAns"></div><div class="small muted" style="margin-top:10px">Pieces:</div><div class="otiles" id="oTiles"></div><div class="cfb" id="oFb" style="margin-top:8px"></div>`;
+    const paint = () => {
+      wrap.querySelector("#oAns").innerHTML = chosen.length ? chosen.map((x, k) => `<button class="tile in" data-k="${k}" ${ja(x.t)}>${d.sentence?"":`<span class="num">${k+1}</span>`}${esc(x.t)}</button>`).join("") : `<span class="small muted">…</span>`;
+      wrap.querySelector("#oTiles").innerHTML = tiles.filter(x => !chosen.includes(x)).map(x => `<button class="tile" data-i="${x.i}" ${ja(x.t)}>${esc(x.t)}</button>`).join("");
+      wrap.querySelectorAll("#oAns .tile").forEach(b => b.onclick = () => { chosen.splice(+b.dataset.k, 1); paint(); });
+      wrap.querySelectorAll("#oTiles .tile").forEach(b => b.onclick = () => { chosen.push(tiles.find(x => x.i === +b.dataset.i)); paint(); });
+    };
+    setTimeout(paint);
+    check = () => { if (chosen.length < correct.length) { toast("Place every piece first"); return null; }
+      const got = chosen.filter((x, k) => x.i === k).length;
+      wrap.querySelectorAll("#oAns .tile").forEach((b, k) => { b.disabled = true; b.classList.add(chosen[k].i === k ? "good" : "bad"); });
+      wrap.querySelector("#oFb").innerHTML = got === correct.length ? "✓ Perfect order." : `Correct order: <b ${ja(correct.join(""))}>${correct.map(esc).join(d.sentence ? " " : " → ")}</b>`;
+      return [got, correct.length]; };
+  } else if (d.type === "match") {
+    const pairs = d.pick ? shuffled(d.pairs, Date.now()).slice(0, d.pick) : shuffled(d.pairs, Date.now());
+    const rights = shuffled(pairs.map(p => p[1]), Date.now() + 3);
+    inner = `<div class="clist">${pairs.map((p, i) => `<div class="crow" data-i="${i}"><div class="ctext" ${ja(p[0])}><b>${esc(p[0])}</b></div><select class="msel" ${ja(rights.join(""))}><option value="">— choose —</option>${rights.map(r => `<option>${esc(r)}</option>`).join("")}</select><div class="cfb small"></div></div>`).join("")}</div>`;
+    check = () => { let got = 0; wrap.querySelectorAll(".crow").forEach(row => { const p = pairs[+row.dataset.i], s = row.querySelector("select"), ok = s.value === p[1];
+      if (ok) got++; row.classList.add(ok ? "good" : "bad"); s.disabled = true; row.querySelector(".cfb").innerHTML = ok ? "✓" : `✗ → <b ${ja(p[1])}>${esc(p[1])}</b>`; }); return [got, pairs.length]; };
+  } else if (d.type === "fill") {
+    const items = d.pick ? shuffled(d.items, Date.now()).slice(0, d.pick) : d.items;
+    inner = `<div class="clist">${items.map((it, i) => `<div class="crow" data-i="${i}"><div class="ctext" ${ja(it.q)}>${esc(it.q)}</div><input class="typein small" autocomplete="off" autocapitalize="off" spellcheck="false"><div class="cfb small"></div></div>`).join("")}</div>`;
+    check = () => { let got = 0; wrap.querySelectorAll(".crow").forEach(row => { const it = items[+row.dataset.i], inp = row.querySelector("input"), ok = typedOk(inp.value, it.a);
+      if (ok) got++; row.classList.add(ok ? "good" : "bad"); inp.disabled = true; row.querySelector(".cfb").innerHTML = ok ? "✓" : `✗ → <b ${ja(it.a[0])}>${esc(it.a[0])}</b>`; }); return [got, items.length]; };
+  } else if (d.type === "compute") {
+    const p = d.gen();
+    inner = `<div class="gen">${p.html}</div><div class="clist">${p.fields.map((f, i) => `<div class="crow frow" data-i="${i}"><code class="ctext">${esc(f.label)} =</code><input class="typein small" inputmode="${f.text?"text":"decimal"}" autocomplete="off" autocapitalize="off" spellcheck="false"><div class="cfb small"></div></div>`).join("")}</div><div class="explain" hidden></div>`;
+    check = () => { let got = 0; wrap.querySelectorAll(".crow").forEach(row => { const f = p.fields[+row.dataset.i], inp = row.querySelector("input"),
+      ok = f.text ? typedOk(inp.value, [f.ans]) : numOk(inp.value, f.ans);
+      if (ok) got++; row.classList.add(ok ? "good" : "bad"); inp.disabled = true; row.querySelector(".cfb").innerHTML = ok ? "✓" : `✗ → <b>${esc(f.text ? f.ans : (Number.isInteger(f.ans) ? f.ans : Math.round(f.ans*100)/100))}</b>`; });
+      const ex = wrap.querySelector(".explain"); ex.hidden = false; ex.innerHTML = `<b>Worked solution</b><br>${p.explain}`; return [got, p.fields.length]; };
+  }
+  wrap.innerHTML = `<div class="row"><div class="subj" style="flex:1"><span class="dot"></span>${DRILL_KIND[d.type]}${d.endless?" · endless":""}</div><button class="btn ghost small" id="dBack">← Drills</button></div>
+    <h3 class="dtitle" ${ja(d.title)}>${esc(d.title)}</h3><p class="small muted" style="margin:0 0 10px">${esc(d.how)}</p>${inner}
+    <div class="actions"><span class="small muted" id="dScore" style="margin-right:auto"></span><button class="btn" id="dCheck">Check</button></div>`;
+  body.replaceChildren(wrap);
+  wrap.querySelector("#dBack").onclick = () => { drill = null; renderPractice(); };
+  const doCheck = () => { const r = check(); if (!r) return; const pct = recordDrill(d, r[0], r[1]);
+    wrap.querySelector("#dScore").textContent = `${r[0]}/${r[1]} · ${pct}%`;
+    const act = wrap.querySelector("#dCheck"); act.textContent = d.endless ? "New problem →" : "Try a new set →"; act.onclick = () => runDrill(c, body); act.focus(); };
+  wrap.querySelector("#dCheck").onclick = doCheck;
+  wrap.querySelectorAll("input").forEach((inp, k, list) => inp.addEventListener("keydown", e => { if (e.key !== "Enter" || e.isComposing) return; e.preventDefault(); if (list[k+1] && !list[k+1].value) list[k+1].focus(); else doCheck(); }));
+  const first = wrap.querySelector("input"); if (first) first.focus();
+}
+
+// ---------- tutorial (Learn → D3 & Vega-Lite basics) ----------
+const D3_SRC = "https://cdn.jsdelivr.net/npm/d3@7";
+const VL_SRC = ["https://cdn.jsdelivr.net/npm/vega@5","https://cdn.jsdelivr.net/npm/vega-lite@5","https://cdn.jsdelivr.net/npm/vega-embed@6"];
+function sandboxDoc(kind, code){
+  const logHook = `<pre id="log" style="font:12px monospace;color:#555;margin:4px 0;white-space:pre-wrap"></pre><script>const _l=console.log;console.log=(...a)=>{document.getElementById("log").textContent+=a.map(x=>typeof x==="object"?JSON.stringify(x):String(x)).join(" ")+"\\n";_l(...a)};window.onerror=(m)=>{document.getElementById("log").innerHTML+='<span style="color:#c0392b">'+m+'</span>\\n'};<\/script>`;
+  const css = `<style>body{margin:6px;font-family:sans-serif;background:#fff}svg{border:1px dashed #ccc}</style>`;
+  if (kind === "d3") return `<!doctype html>${css}<script src="${D3_SRC}"><\/script><svg id="chart" width="460" height="200"></svg>${logHook}<script>try{${code}\n}catch(e){document.getElementById("log").innerHTML+='<span style="color:#c0392b">'+e+'</span>'}<\/script>`;
+  return `<!doctype html>${css}${VL_SRC.map(s => `<script src="${s}"><\/script>`).join("")}<div id="vis"></div>${logHook}<script>try{vegaEmbed("#vis", JSON.parse(${JSON.stringify(code)}), {actions:false}).catch(e=>{document.getElementById("log").innerHTML+='<span style="color:#c0392b">'+e+'</span>'})}catch(e){document.getElementById("log").innerHTML+='<span style="color:#c0392b">Spec error: '+e.message+'</span>'}<\/script>`;
+}
+function demoEl(demo){
+  const box = document.createElement("div"); box.className = "demo";
+  if (demo.kind === "d3" || demo.kind === "vl") {
+    box.innerHTML = `<div class="row small muted" style="margin-bottom:4px"><span style="flex:1">${demo.kind==="d3"?"Live D3 — edit and run":"Live Vega-Lite — edit the JSON and run"}</span><button class="btn ghost small" data-reset>Reset</button><button class="btn small" data-run>Run ▶</button></div>
+      <textarea class="code" spellcheck="false"></textarea><iframe sandbox="allow-scripts" class="sandbox" title="Live demo"></iframe>`;
+    const ta = box.querySelector("textarea"), fr = box.querySelector("iframe");
+    ta.value = demo.code; ta.rows = Math.min(18, demo.code.split("\n").length + 1);
+    const run = () => { fr.srcdoc = sandboxDoc(demo.kind, ta.value); };
+    box.querySelector("[data-run]").onclick = run; box.querySelector("[data-reset]").onclick = () => { ta.value = demo.code; run(); };
+    ta.addEventListener("keydown", e => { if (e.key === "Tab") { e.preventDefault(); const s = ta.selectionStart; ta.setRangeText("  ", s, ta.selectionEnd, "end"); } if (e.key === "Enter" && (e.metaKey || e.ctrlKey)) run(); });
+    setTimeout(run);
+  } else if (demo.kind === "join") {
+    box.innerHTML = `<div class="row" style="gap:8px;flex-wrap:wrap"><label class="small">Rects already on the page <input type="number" min="0" max="10" value="3" id="jn" style="width:60px"></label>
+      <label class="small">Data <input id="jd" value="4, 5, 6, 7, 8" style="width:160px"></label><label class="small"><input type="checkbox" id="jk"> use a key (d =&gt; d)</label>
+      <label class="small" id="jol" hidden>Old data <input id="jo" value="1, 2, 3" style="width:120px"></label></div><div id="jviz" class="jviz"></div>`;
+    const draw = () => {
+      const key = box.querySelector("#jk").checked; box.querySelector("#jol").hidden = !key; box.querySelector("#jn").disabled = key;
+      const data = box.querySelector("#jd").value.split(",").map(s => s.trim()).filter(Boolean);
+      let rows = "", up, en, ex;
+      if (!key) { const n = Math.max(0, Math.min(10, +box.querySelector("#jn").value || 0)), m = data.length; up = Math.min(n, m); en = Math.max(0, m - n); ex = Math.max(0, n - m);
+        const L = Math.max(n, m); for (let i = 0; i < L; i++) { const kind = i < up ? "up" : i < m ? "en" : "ex";
+          rows += `<div class="jrow ${kind}"><span>index ${i}</span><span>${i < n ? "▭ rect" : "—"}</span><span>${i < m ? "datum " + esc(data[i]) : "—"}</span><b>${{up:"update",en:"enter → append",ex:"exit → remove"}[kind]}</b></div>`; } }
+      else { const old = box.querySelector("#jo").value.split(",").map(s => s.trim()).filter(Boolean);
+        const keys = [...new Set([...old, ...data])]; up = keys.filter(k => old.includes(k) && data.includes(k)).length; en = keys.filter(k => !old.includes(k)).length; ex = keys.filter(k => !data.includes(k)).length;
+        rows = keys.map(k => { const kind = old.includes(k) && data.includes(k) ? "up" : old.includes(k) ? "ex" : "en";
+          return `<div class="jrow ${kind}"><span>key ${esc(k)}</span><span>${old.includes(k) ? "▭ rect" : "—"}</span><span>${data.includes(k) ? "new datum" : "—"}</span><b>${{up:"update",en:"enter → append",ex:"exit → remove"}[kind]}</b></div>`; }).join(""); }
+      box.querySelector("#jviz").innerHTML = `<div class="jsum"><span class="up">update ${up}</span><span class="en">enter ${en}</span><span class="ex">exit ${ex}</span></div>${rows}`;
+    };
+    setTimeout(() => { box.querySelectorAll("input").forEach(i => i.oninput = draw); draw(); });
+  } else if (demo.kind === "scale") {
+    box.innerHTML = `<div class="row" style="gap:6px;flex-wrap:wrap" ><code>d3.scaleLinear().domain([</code><input id="s0" value="0" class="sn"><code>,</code><input id="s1" value="100" class="sn"><code>]).range([</code><input id="s2" value="300" class="sn"><code>,</code><input id="s3" value="0" class="sn"><code>])</code>
+      <label class="small"><input type="checkbox" id="sc"> .clamp(true)</label></div><div class="row" style="gap:6px;margin-top:8px"><code>x(</code><input id="sx" value="25" class="sn"><code>) = ?</code></div><div id="sout" class="explain"></div>`;
+    const draw = () => { const g = id => parseFloat(box.querySelector(id).value); const d0 = g("#s0"), d1 = g("#s1"), r0 = g("#s2"), r1 = g("#s3"), x = g("#sx"), cl = box.querySelector("#sc").checked;
+      if ([d0,d1,r0,r1,x].some(v => !isFinite(v)) || d0 === d1) { box.querySelector("#sout").textContent = "Enter numbers (domain ends must differ)."; return; }
+      const t = (x - d0) / (d1 - d0), tc = cl ? Math.max(0, Math.min(1, t)) : t, y = r0 + tc * (r1 - r0), f = v => Math.round(v * 1000) / 1000;
+      box.querySelector("#sout").innerHTML = `1. How far through the domain? t = (${f(x)} − ${f(d0)}) / (${f(d1)} − ${f(d0)}) = <b>${f(t)}</b>${t < 0 || t > 1 ? (cl ? " → outside [0, 1], clamp makes it " + f(tc) : " → outside the domain, so it extrapolates") : ""}<br>2. Go that far through the range: ${f(r0)} + ${f(tc)} × (${f(r1)} − ${f(r0)}) = <b>${f(y)}</b><br><span class="small muted">invert(${f(y)}) runs it backwards and gives ${f(d0 + tc * (d1 - d0))}.</span>`; };
+    setTimeout(() => { box.querySelectorAll("input").forEach(i => i.oninput = draw); draw(); });
+  }
+  return box;
+}
+function learnTutorial(c, body){
+  const T = window.TUTORIAL || [];
+  body.innerHTML = `<p class="small muted" style="margin:0 0 8px">Start at lesson 1 if D3 feels like a black box. Every code box is live — change it and press Run (⌘/Ctrl + Enter).</p>`;
+  T.forEach((l, i) => { const det = document.createElement("details"); det.className = "note"; if (i === (learn.open || 0)) det.open = true;
+    det.innerHTML = `<summary>${esc(l.t)}</summary><div class="nb">${l.h}</div>`;
+    const nb = det.querySelector(".nb"); let built = false;
+    const build = () => { if (built || !det.open) return; built = true; (l.demos || []).forEach(dm => nb.appendChild(demoEl(dm))); };
+    det.addEventListener("toggle", () => { if (det.open) learn.open = i; build(); }); body.appendChild(det); build(); });
 }
 
 // ---------- Finals Run ----------
